@@ -85,15 +85,15 @@ export default function BalpradaAyurvedicHospitalKanthReviews() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Every review is one person&apos;s experience, and the
+                      Every review is one person's experience, and the
                       outcome of Ayurvedic care depends on the condition, its
-                      stage, the patient&apos;s discipline with diet and
+                      stage, the patient's discipline with diet and
                       medicines, and regular follow-up, so no review should be
                       taken as a guarantee.
                     </li>
                     <li>
                       It helps to look for patterns across reviews, such as
-                      repeated mention of the staff&apos;s behaviour, the
+                      repeated mention of the staff's behaviour, the
                       knowledge of the vaidya or the calm environment, instead of
                       focusing on one single comment.
                     </li>
@@ -148,8 +148,8 @@ export default function BalpradaAyurvedicHospitalKanthReviews() {
                     </li>
                     <li>
                       Families from Kanth who value medicines prepared under the
-                      hospital&apos;s own supervision can take comfort in this
-                      feedback, though they should still follow the vaidya&apos;s
+                      hospital's own supervision can take comfort in this
+                      feedback, though they should still follow the vaidya's
                       advice carefully.
                     </li>
                   </ul>
@@ -347,14 +347,14 @@ export default function BalpradaAyurvedicHospitalKanthReviews() {
                       Sensitive supportive care is offered for strength and
                       recovery, diet guidance and stress support during serious
                       illness, always alongside the treatment advised by the
-                      patient&apos;s specialist.
+                      patient's specialist.
                     </li>
                   </ul>
                 </div>
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    3. Diabetes, Thyroid, Heart and Women&apos;s Wellness
+                    3. Diabetes, Thyroid, Heart and Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -472,7 +472,7 @@ export default function BalpradaAyurvedicHospitalKanthReviews() {
                       people and those without support, Navtarun Ashram for
                       children in need, residential school support and Gaushala
                       seva, which patients see as proof of the
-                      institution&apos;s sincere seva spirit.
+                      institution's sincere seva spirit.
                     </li>
                   </ul>
                 </div>

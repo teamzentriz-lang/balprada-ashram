@@ -82,7 +82,7 @@ export default function BalpradaAyurvedicHospital() {
                   Villages like Guarau, situated within Bilari tehsil, have traditionally depended on informal healers or long trips to Moradabad for genuine Ayurvedic treatment — both of which come with real limitations in consistency and follow-up care.
                 </li>
                 <li>
-                  Balprada Hospital&apos;s Ayurvedic facility is positioned to serve this exact gap, giving residents access to trained doctors, proper diagnostic conversations, and supervised therapy without the burden of long-distance travel.
+                  Balprada Hospital's Ayurvedic facility is positioned to serve this exact gap, giving residents access to trained doctors, proper diagnostic conversations, and supervised therapy without the burden of long-distance travel.
                 </li>
                 <li>
                   The hospital maintains the same standard of care for rural patients as it would for anyone visiting from Bilari town itself — there is no difference in the quality or seriousness of consultation based on where a patient travels from.
@@ -113,7 +113,7 @@ export default function BalpradaAyurvedicHospital() {
                   Joint and Muscular Pain Care – Focused treatment protocols for arthritis, back pain, and stiffness common among people engaged in physically demanding farm work.
                 </li>
                 <li>
-                  Women&apos;s Health Support – Ayurvedic approaches to menstrual irregularities, general hormonal balance, and postnatal recovery care.
+                  Women's Health Support – Ayurvedic approaches to menstrual irregularities, general hormonal balance, and postnatal recovery care.
                 </li>
                 <li>
                   Pediatric and Family Wellness – Gentle, age-appropriate Ayurvedic guidance for common childhood digestive and immunity concerns, always within safe, supervised limits.
@@ -135,13 +135,13 @@ export default function BalpradaAyurvedicHospital() {
                   Many patients from villages like Guarau live with long-term conditions such as diabetes, high blood pressure, or persistent joint pain that require ongoing management rather than a one-time cure.
                 </li>
                 <li>
-                  Balprada Hospital&apos;s Ayurvedic team works with these patients over time, adjusting herbal support, dietary guidance, and lifestyle recommendations as the condition evolves.
+                  Balprada Hospital's Ayurvedic team works with these patients over time, adjusting herbal support, dietary guidance, and lifestyle recommendations as the condition evolves.
                 </li>
                 <li>
                   Where appropriate, Ayurvedic management is used to complement — not replace — necessary conventional treatment, and patients are clearly advised when a condition needs coordinated care with general medicine.
                 </li>
                 <li>
-                  Regular, accessible follow-up (made realistic by the hospital&apos;s proximity to Guarau) allows doctors to track progress accurately instead of relying on infrequent, disconnected visits.
+                  Regular, accessible follow-up (made realistic by the hospital's proximity to Guarau) allows doctors to track progress accurately instead of relying on infrequent, disconnected visits.
                 </li>
                 <li>
                   Patients are also educated on early warning signs related to their specific condition, empowering them to seek timely care rather than waiting until a problem becomes severe.
@@ -165,7 +165,7 @@ export default function BalpradaAyurvedicHospital() {
                       Doctors begin with a detailed discussion covering symptoms, daily routine, occupation, diet, and any existing medical history.
                     </li>
                     <li>
-                      Traditional assessment techniques, including pulse diagnosis, are combined with a general health check to build a complete picture of the patient&apos;s condition.
+                      Traditional assessment techniques, including pulse diagnosis, are combined with a general health check to build a complete picture of the patient's condition.
                     </li>
                   </ul>
                 </div>
@@ -230,16 +230,16 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>
-                  Guarau&apos;s location within Bilari tehsil means Balprada Hospital is a realistic, short travel option compared to the alternative of reaching Moradabad city for similar Ayurvedic care.
+                  Guarau's location within Bilari tehsil means Balprada Hospital is a realistic, short travel option compared to the alternative of reaching Moradabad city for similar Ayurvedic care.
                 </li>
                 <li>
-                  The hospital&apos;s local presence reduces the logistical burden for elderly patients, pregnant women, or anyone unable to comfortably manage long travel for routine follow-ups.
+                  The hospital's local presence reduces the logistical burden for elderly patients, pregnant women, or anyone unable to comfortably manage long travel for routine follow-ups.
                 </li>
                 <li>
                   Patients from surrounding villages are welcomed with the same attention and care process as those from Bilari town, with no compromise on consultation quality based on distance traveled.
                 </li>
                 <li>
-                  For families without private transport, the hospital&apos;s accessible location within the broader Bilari area still represents a significantly shorter journey than city-based alternatives.
+                  For families without private transport, the hospital's accessible location within the broader Bilari area still represents a significantly shorter journey than city-based alternatives.
                 </li>
               </ul>
             </div>
@@ -261,7 +261,7 @@ export default function BalpradaAyurvedicHospital() {
                   Skin conditions such as chronic itching, rashes, or seasonal allergic reactions.
                 </li>
                 <li>
-                  Fatigue and low energy that hasn&apos;t improved with rest or basic home remedies.
+                  Fatigue and low energy that hasn't improved with rest or basic home remedies.
                 </li>
                 <li>
                   Diabetes and blood pressure concerns requiring supportive, long-term lifestyle-based management.
@@ -270,7 +270,7 @@ export default function BalpradaAyurvedicHospital() {
                   Stress, poor sleep, and general low mood affecting daily functioning.
                 </li>
                 <li>
-                  Women&apos;s health concerns, including irregular cycles and postnatal recovery support.
+                  Women's health concerns, including irregular cycles and postnatal recovery support.
                 </li>
                 <li>
                   General family wellness check-ins, particularly for elderly household members.
@@ -345,10 +345,10 @@ export default function BalpradaAyurvedicHospital() {
                   Simple home-based practices, such as specific self-massage techniques or basic dietary timing changes, are taught during consultations so patients can continue supporting their treatment between hospital visits.
                 </li>
                 <li>
-                  Family members are often included in these discussions, particularly when caring for elderly relatives or managing a child&apos;s health, ensuring the guidance is understood and followed correctly at home.
+                  Family members are often included in these discussions, particularly when caring for elderly relatives or managing a child's health, ensuring the guidance is understood and followed correctly at home.
                 </li>
                 <li>
-                  This practical, grounded approach is part of why patients from Guarau and similar villages find Ayurvedic treatment at Balprada Hospital easier to sustain compared to advice that doesn&apos;t account for their day-to-day reality.
+                  This practical, grounded approach is part of why patients from Guarau and similar villages find Ayurvedic treatment at Balprada Hospital easier to sustain compared to advice that doesn't account for their day-to-day reality.
                 </li>
               </ul>
             </div>
@@ -364,21 +364,21 @@ export default function BalpradaAyurvedicHospital() {
                   Bring along any prior test reports, prescriptions, or medical documents, even if related to allopathic treatment, so the doctor gets a full and accurate picture of your health history.
                 </li>
                 <li>
-                  Write down the main symptoms you&apos;re experiencing, when they began, and anything that seems to make them better or worse — this speeds up the consultation and improves accuracy of diagnosis.
+                  Write down the main symptoms you're experiencing, when they began, and anything that seems to make them better or worse — this speeds up the consultation and improves accuracy of diagnosis.
                 </li>
                 <li>
-                  If you&apos;re currently on any medication, including for chronic conditions like diabetes or blood pressure, mention this clearly so it can be factored into the treatment plan safely.
+                  If you're currently on any medication, including for chronic conditions like diabetes or blood pressure, mention this clearly so it can be factored into the treatment plan safely.
                 </li>
                 <li>
                   Plan your visit with enough time for a thorough first consultation rather than rushing between other commitments, since a detailed initial assessment sets the foundation for effective treatment.
                 </li>
                 <li>
-                  If possible, bring a family member along for elderly patients or when discussing a child&apos;s health, so home-based guidance is understood clearly by everyone involved in ongoing care.
+                  If possible, bring a family member along for elderly patients or when discussing a child's health, so home-based guidance is understood clearly by everyone involved in ongoing care.
                 </li>
               </ul>
             </div>
 
-          
+
 
             {/* Section 14 — CTA (Guarau-focused, same structure) */}
             <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">
@@ -394,7 +394,7 @@ export default function BalpradaAyurvedicHospital() {
                   The initial visit includes detailed case discussion, personalized treatment planning, and clear guidance on costs and expected timelines.
                 </li>
                 <li>
-                  For regular follow-ups, the hospital&apos;s location within Bilari tehsil makes ongoing care practical for rural families.
+                  For regular follow-ups, the hospital's location within Bilari tehsil makes ongoing care practical for rural families.
                 </li>
               </ul>
 

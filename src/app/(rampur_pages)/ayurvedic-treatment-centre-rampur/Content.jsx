@@ -15,7 +15,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
     },
     {
       q: "Q3. Which conditions are treated?",
-      a: "Kidney, liver, cancer support, heart, diabetes, thyroid and women&apos;s health concerns.",
+      a: "Kidney, liver, cancer support, heart, diabetes, thyroid and women's health concerns.",
     },
     {
       q: "Q4. Are medicines prepared at Balprada?",
@@ -39,7 +39,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
     },
     {
       q: "Q9. Can I continue my current medicines?",
-      a: "Yes. Never stop prescribed medicines without your treating doctor&apos;s advice.",
+      a: "Yes. Never stop prescribed medicines without your treating doctor's advice.",
     },
   ];
 
@@ -108,7 +108,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
                     </li>
                     <li>
                       Today the centre carries 35 years of experience and
-                      continues the founder&apos;s belief that positivity gives
+                      continues the founder's belief that positivity gives
                       patients the courage to face difficult circumstances and
                       stay disciplined during long treatment.
                     </li>
@@ -234,7 +234,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
                     <li>
                       Sensitive Ayurvedic supportive care for strength, energy,
                       diet and emotional balance during serious illness,
-                      offered as support alongside the patient&apos;s primary
+                      offered as support alongside the patient's primary
                       oncology treatment and never as a replacement for it.
                     </li>
                     <li>
@@ -275,7 +275,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
@@ -329,7 +329,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple, nature-led practices and
                       supportive routines that fit easily into everyday life.
                     </li>
@@ -405,7 +405,7 @@ export default function BalpradaAyurvedicTreatmentCentre() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, so the plan fits your condition, strength and
                       daily routine.

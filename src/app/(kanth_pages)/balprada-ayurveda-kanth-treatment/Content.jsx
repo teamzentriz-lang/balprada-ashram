@@ -70,7 +70,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
                       treatment reaches the cause and not just the complaint.
                     </li>
                     <li>
-                      The founder&apos;s belief that staying positive gives
+                      The founder's belief that staying positive gives
                       courage in difficult circumstances remains part of the
                       culture, and patients are treated with patience, respect
                       and a calm voice.
@@ -85,7 +85,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Kanth lies in Moradabad district, and Balprada&apos;s main
+                      Kanth lies in Moradabad district, and Balprada's main
                       branch also stands in Moradabad district, so patients can
                       reach a long-established Ayurvedic chikitsalaya without
                       travelling to a far-off city.
@@ -296,7 +296,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
                       Supportive care is offered for strength and recovery, diet
                       guidance and stress support during serious illness, and it
                       works alongside the treatment advised by the
-                      patient&apos;s specialist.
+                      patient's specialist.
                     </li>
                   </ul>
                 </div>
@@ -323,7 +323,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -544,7 +544,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Call or message on WhatsApp before leaving Kanth, so the
-                      team can confirm timing, the doctor&apos;s availability at
+                      team can confirm timing, the doctor's availability at
                       your chosen branch and anything you should carry.
                     </li>
                   </ul>
@@ -588,7 +588,7 @@ export default function BalpradaAyurvedaKanthTreatment() {
                     <li>
                       Progress is reviewed regularly so that the guidance remains
                       practical and responsible, and the plan is adjusted as the
-                      patient&apos;s condition changes.
+                      patient's condition changes.
                     </li>
                   </ul>
                 </div>

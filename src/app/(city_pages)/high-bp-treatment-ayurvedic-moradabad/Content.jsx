@@ -15,7 +15,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
     },
     {
       q: "Should I stop my BP tablets?",
-      a: "No. Never stop them without your doctor&apos;s advice.",
+      a: "No. Never stop them without your doctor's advice.",
     },
     {
       q: "What should I bring for consultation?",
@@ -86,7 +86,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
                 <li>
                   Ayurvedic care here is supportive and individual. It does not
                   promise a permanent cure, and prescribed blood pressure tablets
-                  should never be stopped without your doctor&apos;s advice.
+                  should never be stopped without your doctor's advice.
                 </li>
               </ul>
             </section>
@@ -207,7 +207,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Blood Pressure Care
+                Balprada's Approach to Blood Pressure Care
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -247,7 +247,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
                 <li>
                   Heart and metabolic care combines diet, physical activity,
                   stress management, Ayurvedic consultation and regular
-                  monitoring, with plans tailored to each patient&apos;s health
+                  monitoring, with plans tailored to each patient's health
                   status.
                 </li>
               </ul>
@@ -302,7 +302,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -499,7 +499,7 @@ export default function HighBPTreatmentAyurvedicInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Gradual, sustainable weight management is an important part of
-                  blood pressure care, and Balprada&apos;s approach focuses on
+                  blood pressure care, and Balprada's approach focuses on
                   metabolism, habits and realistic routines.
                 </li>
                 <li>

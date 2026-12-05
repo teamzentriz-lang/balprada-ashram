@@ -160,7 +160,7 @@ export default function BalpradaAyurvedaClinicKanth() {
                     <li>
                       A free OPD consultation is available on the 15th of every
                       month, which gives new patients an easy way to meet the
-                      vaidya and understand the clinic&apos;s approach.
+                      vaidya and understand the clinic's approach.
                     </li>
                     <li>
                       The website does not list further details about the free
@@ -299,7 +299,7 @@ export default function BalpradaAyurvedaClinicKanth() {
                     </li>
                     <li>
                       Prescribed medicines and dialysis should continue until the
-                      patient&apos;s own doctor advises any change.
+                      patient's own doctor advises any change.
                     </li>
                   </ul>
                 </div>
@@ -333,7 +333,7 @@ export default function BalpradaAyurvedaClinicKanth() {
                     <li>
                       Strength and recovery, diet guidance, stress support and
                       regular consultation are offered alongside the
-                      patient&apos;s primary medical treatment and never in its
+                      patient's primary medical treatment and never in its
                       place.
                     </li>
                   </ul>
@@ -362,7 +362,7 @@ export default function BalpradaAyurvedaClinicKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -432,7 +432,7 @@ export default function BalpradaAyurvedaClinicKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity, and guided meditation supports emotional
                       steadiness and restful sleep.
                     </li>
@@ -572,7 +572,7 @@ export default function BalpradaAyurvedaClinicKanth() {
                     <li>
                       Balprada Jansewa Sansthan runs Vridhashram, Navtarun Ashram,
                       residential school support and Gaushala seva, showing the
-                      institution&apos;s seva spirit beyond the clinic.
+                      institution's seva spirit beyond the clinic.
                     </li>
                   </ul>
                 </div>

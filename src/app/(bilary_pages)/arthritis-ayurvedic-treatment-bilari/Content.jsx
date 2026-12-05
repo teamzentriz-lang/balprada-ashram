@@ -19,7 +19,7 @@ export default function ArthritisAyurvedicTreatmentInBilari() {
     },
     {
       q: "Can I stop my arthritis medicines?",
-      a: "No, please never stop prescribed medicines without your doctor&apos;s advice. Ayurvedic care is offered as support alongside them.",
+      a: "No, please never stop prescribed medicines without your doctor's advice. Ayurvedic care is offered as support alongside them.",
     },
     {
       q: "Is physiotherapy available at Balprada?",

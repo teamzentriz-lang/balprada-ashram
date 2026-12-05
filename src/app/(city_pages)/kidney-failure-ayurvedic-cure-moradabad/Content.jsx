@@ -15,7 +15,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
     },
     {
       q: "Should I stop dialysis or allopathic medicines?",
-      a: "No. Never stop them without your nephrologist&apos;s advice.",
+      a: "No. Never stop them without your nephrologist's advice.",
     },
     {
       q: "What should I bring for consultation?",
@@ -110,7 +110,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                   or repeated kidney problems.
                 </li>
                 <li>
-                  The stage, the cause and the patient&apos;s age all shape what
+                  The stage, the cause and the patient's age all shape what
                   care is suitable, so no two kidney patients should follow the
                   same plan.
                 </li>
@@ -162,7 +162,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Kidney Failure
+                Balprada's Approach to Kidney Failure
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -180,7 +180,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                   starts from facts and not assumptions.
                 </li>
                 <li>
-                  Dialysis status, current tablets and the nephrologist&apos;s
+                  Dialysis status, current tablets and the nephrologist's
                   advice are noted so the Ayurvedic plan stays safe and practical.
                 </li>
               </ul>
@@ -200,7 +200,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                   and responsible as reports and symptoms change.
                 </li>
                 <li>
-                  Follow-up depends on the patient&apos;s condition, and the team
+                  Follow-up depends on the patient's condition, and the team
                   may review reports, symptoms, diet and how the patient responds
                   to medicine over time.
                 </li>
@@ -212,7 +212,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s mission is to provide reliable Ayurvedic care
+                  Balprada's mission is to provide reliable Ayurvedic care
                   for chronic and serious conditions through consultation,
                   self-prepared medicines, lifestyle guidance and compassionate
                   service.
@@ -257,7 +257,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -361,8 +361,8 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                   and current reports.
                 </li>
                 <li>
-                  Balprada&apos;s consultation includes diet guidance that fits
-                  the patient&apos;s reports and local food habits, so the plan is
+                  Balprada's consultation includes diet guidance that fits
+                  the patient's reports and local food habits, so the plan is
                   realistic for Indian homes.
                 </li>
                 <li>
@@ -382,7 +382,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                 </li>
                 <li>
                   Gentle yoga and breathing practices may be suggested where
-                  strength and the doctor&apos;s advice allow.
+                  strength and the doctor's advice allow.
                 </li>
                 <li>
                   Avoid packaged snacks, excess salt, heavy fried food, alcohol,
@@ -453,7 +453,7 @@ export default function KidneyFailureAyurvedicTreatmentInMoradabad() {
                   disciplined with diet, medicines and follow-up.
                 </li>
                 <li>
-                  Balprada&apos;s Jansewa work, described as service beyond
+                  Balprada's Jansewa work, described as service beyond
                   treatment, reflects the same spirit of dignity and compassionate
                   support. For help or eligibility details, contact the team
                   directly.

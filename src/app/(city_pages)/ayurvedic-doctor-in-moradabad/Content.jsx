@@ -77,19 +77,19 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Choosing the right ayurvedic doctor in Moradabad is not just about finding someone who prescribes herbal medicine — it is about finding a vaidya who takes time to understand history, reports, lifestyle, and the person behind the illness</li>
                 <li>At Balprada Ayurvedic Hospital &amp; Research Center, this personal, seva-driven approach has guided patient care since 1991</li>
-                <li>With 35 years of experience, two branches in the Moradabad region, and an ashram-based healing environment, Balprada&apos;s vaidyas continue the tradition of disciplined, honest, and compassionate ayurvedic consultation</li>
+                <li>With 35 years of experience, two branches in the Moradabad region, and an ashram-based healing environment, Balprada's vaidyas continue the tradition of disciplined, honest, and compassionate ayurvedic consultation</li>
               </ul>
             </div>
 
             {/* Section 2 — Why Patients Trust */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Patients in Moradabad Trust Balprada&apos;s Ayurvedic Doctors
+                Why Patients in Moradabad Trust Balprada's Ayurvedic Doctors
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Vaidyas at Balprada carry forward the seva sankalp started by Sw. Vaidya Vijay Pal Singh Ji in 1991</li>
-                <li>Every consultation begins with a genuine review of the patient&apos;s history, current medication, and existing reports before any suggestion is made</li>
+                <li>Every consultation begins with a genuine review of the patient's history, current medication, and existing reports before any suggestion is made</li>
                 <li>Doctors here rely on in-house, self-prepared herbal medicines rather than mass-produced or outsourced formulations</li>
                 <li>Consultations happen in a calm, ashram-based setting rather than a rushed hospital corridor</li>
                 <li>Vaidya ji personally visits the Moradabad branch on Sundays, giving patients direct access to experienced guidance</li>
@@ -106,12 +106,12 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Personal, Unhurried Consultation</strong> — Time is given to understand the patient&apos;s full condition, not just the immediate symptom</li>
-                <li><strong>Medicine Prepared In-House</strong> — Doctors prescribe formulations made within Balprada&apos;s own setup, keeping quality consistent and traceable</li>
+                <li><strong>Personal, Unhurried Consultation</strong> — Time is given to understand the patient's full condition, not just the immediate symptom</li>
+                <li><strong>Medicine Prepared In-House</strong> — Doctors prescribe formulations made within Balprada's own setup, keeping quality consistent and traceable</li>
                 <li><strong>Diet and Routine Guidance</strong> — Every prescription is paired with practical diet and daily routine (dinacharya) advice</li>
                 <li><strong>Long-Term View of Healing</strong> — Chronic conditions like kidney and liver disease are approached with patience and discipline, not shortcuts</li>
-                <li><strong>Seva-First Attitude</strong> — The doctor&apos;s role is treated as an extension of service to the community, not only a professional duty</li>
-                <li><strong>Research-Oriented Mindset</strong> — Treatment approaches are reviewed and refined as part of Balprada&apos;s ongoing ayurvedic research work</li>
+                <li><strong>Seva-First Attitude</strong> — The doctor's role is treated as an extension of service to the community, not only a professional duty</li>
+                <li><strong>Research-Oriented Mindset</strong> — Treatment approaches are reviewed and refined as part of Balprada's ongoing ayurvedic research work</li>
               </ul>
             </div>
 
@@ -152,7 +152,7 @@ export default function BalpradaAyurvedicHospital() {
                     Cancer Supportive Consultation
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Sensitive, doctor-led supportive care alongside a patient&apos;s ongoing cancer treatment</li>
+                    <li>Sensitive, doctor-led supportive care alongside a patient's ongoing cancer treatment</li>
                     <li>Diet and strength-building guidance suited to the treatment stage</li>
                     <li>Emotional steadiness support for both patients and their families</li>
                     <li>Attention to energy levels and recovery pace throughout the journey</li>
@@ -173,10 +173,10 @@ export default function BalpradaAyurvedicHospital() {
 
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">
-                    Women&apos;s Health Consultation
+                    Women's Health Consultation
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Private, sensitive consultations for women&apos;s health concerns</li>
+                    <li>Private, sensitive consultations for women's health concerns</li>
                     <li>Doctor-guided support for hormonal balance</li>
                     <li>Menstrual health guidance rooted in ayurvedic principles</li>
                     <li>Care for general weakness and low energy in women patients</li>
@@ -193,8 +193,8 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Step 1: Detailed Review</strong> — The doctor goes through the patient&apos;s concern, history, reports, and current medicines</li>
-                <li><strong>Step 2: Personalized Plan</strong> — A care plan is built using Balprada&apos;s own medicines, diet correction, and lifestyle guidance</li>
+                <li><strong>Step 1: Detailed Review</strong> — The doctor goes through the patient's concern, history, reports, and current medicines</li>
+                <li><strong>Step 2: Personalized Plan</strong> — A care plan is built using Balprada's own medicines, diet correction, and lifestyle guidance</li>
                 <li><strong>Step 3: Supportive Therapies</strong> — Yoga, naturopathy, panchakarma, or physiotherapy are added to the plan where appropriate</li>
                 <li><strong>Step 4: Ongoing Follow-Up</strong> — Regular review appointments let the doctor track progress and adjust the treatment as needed</li>
                 <li>Patients travelling from outside Moradabad can plan their visit around the free OPD offered on the 15th of every month</li>
@@ -204,15 +204,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 6 — Legacy */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                The Legacy Behind Balprada&apos;s Ayurvedic Doctors
+                The Legacy Behind Balprada's Ayurvedic Doctors
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada was founded in 1991 by Sw. Vaidya Vijay Pal Singh Ji with the object of serving humanity and contributing to a better nation</li>
-                <li>The founder&apos;s philosophy continues to guide how doctors approach patients today — with patience, honesty, and a service-first attitude</li>
-                <li>Over 35 years, the institution has grown from a single vaidya&apos;s seva into a full ayurvedic chikitsalaya with research, herbal wellness, and pathology support</li>
+                <li>The founder's philosophy continues to guide how doctors approach patients today — with patience, honesty, and a service-first attitude</li>
+                <li>Over 35 years, the institution has grown from a single vaidya's seva into a full ayurvedic chikitsalaya with research, herbal wellness, and pathology support</li>
                 <li>The founder often reminded patients that staying positive gives courage to face even the most difficult health circumstances — a philosophy doctors still carry into every consultation</li>
-                <li>Today&apos;s doctors are entrusted with continuing this legacy while also expanding it through research and wider community service (jansewa)</li>
+                <li>Today's doctors are entrusted with continuing this legacy while also expanding it through research and wider community service (jansewa)</li>
               </ul>
             </div>
 
@@ -223,12 +223,12 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurveda treats diet (ahara) and daily routine (dinacharya) as equally important as medicine, and Balprada&apos;s doctors follow this closely</li>
+                <li>Ayurveda treats diet (ahara) and daily routine (dinacharya) as equally important as medicine, and Balprada's doctors follow this closely</li>
                 <li>For kidney and liver patients, food choices directly affect how well the body responds to herbal treatment</li>
                 <li>Doctors often recommend organic food, which is why Balprada maintains its own organic food guidance alongside consultation</li>
-                <li>A fixed daily routine — sleep, meals, and activity — is seen as essential for supporting the body&apos;s natural healing capacity</li>
+                <li>A fixed daily routine — sleep, meals, and activity — is seen as essential for supporting the body's natural healing capacity</li>
                 <li>Patients who follow both medicine and lifestyle guidance consistently are more likely to see steady, long-term improvement</li>
-                <li>This is one reason why the doctor&apos;s role at Balprada extends beyond prescription into ongoing lifestyle coaching</li>
+                <li>This is one reason why the doctor's role at Balprada extends beyond prescription into ongoing lifestyle coaching</li>
               </ul>
             </div>
 
@@ -256,7 +256,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma</strong> — planned by the doctor according to individual assessment for cleansing and recovery</li>
                 <li><strong>Yoga</strong> — recommended alongside medicine to build strength, discipline, and calm</li>
-                <li><strong>Naturopathy</strong> — used to support the body&apos;s own healing capacity through simple, nature-led practices</li>
+                <li><strong>Naturopathy</strong> — used to support the body's own healing capacity through simple, nature-led practices</li>
                 <li><strong>Meditation</strong> — guided sessions recommended for emotional steadiness during long treatment journeys</li>
                 <li><strong>Physiotherapy</strong> — professional support for safe movement and recovery where needed</li>
                 <li><strong>Balprada Pathology Lab</strong> — enables the doctor to review blood, urine, and diagnostic reports on-site before finalizing a plan</li>
@@ -282,7 +282,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 11 — Common Signs */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Common Signs It&apos;s Time to See an Ayurvedic Doctor
+                Common Signs It's Time to See an Ayurvedic Doctor
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">

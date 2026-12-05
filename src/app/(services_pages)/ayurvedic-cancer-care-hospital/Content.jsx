@@ -88,8 +88,8 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Symptom Management Support: Ayurvedic formulations and guidance aimed at easing common treatment-related discomforts such as nausea, fatigue, and loss of appetite.</li>
                 <li>Nutritional Guidance: Personalised, easily digestible diet plans designed to help patients maintain strength and body weight during treatment cycles.</li>
-                <li>Gentle Detoxification Support: Mild, physician-supervised procedures aimed at supporting the body&apos;s natural elimination process, adapted for patients undergoing active treatment.</li>
-                <li>Immunity and Strength Support: Herbal formulations traditionally used to support the body&apos;s resilience and overall stamina during a demanding treatment schedule.</li>
+                <li>Gentle Detoxification Support: Mild, physician-supervised procedures aimed at supporting the body's natural elimination process, adapted for patients undergoing active treatment.</li>
+                <li>Immunity and Strength Support: Herbal formulations traditionally used to support the body's resilience and overall stamina during a demanding treatment schedule.</li>
                 <li>Emotional and Counselling Support: Guidance sessions to help patients and family members cope with the emotional aspects of a cancer diagnosis and treatment journey.</li>
                 <li>Post-Treatment Recovery Care: Continued Ayurvedic support after the completion of oncology treatment to help the body recover and rebuild strength.</li>
               </ul>
@@ -106,10 +106,10 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients recovering after cancer surgery who need nutritional and strength-building support.</li>
                 <li>Individuals in the post-treatment recovery phase looking for a structured approach to rebuild energy and immunity.</li>
                 <li>Family members seeking guidance on diet and lifestyle adjustments to support a loved one through treatment.</li>
-                <li>Patients looking for a complementary care option to use alongside their existing oncology treatment plan, with their oncologist&apos;s knowledge.</li>
+                <li>Patients looking for a complementary care option to use alongside their existing oncology treatment plan, with their oncologist's knowledge.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 5 — The Ayurvedic Approach Followed */}
@@ -119,11 +119,11 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Individual Assessment: Every patient&apos;s Prakriti (body constitution), current treatment stage, and specific symptoms are carefully assessed before designing a care plan.</li>
-                <li>Coordination with Oncology Team: Wherever possible, our physicians review the patient&apos;s ongoing oncology treatment details to ensure the supportive plan is safe and complementary.</li>
+                <li>Individual Assessment: Every patient's Prakriti (body constitution), current treatment stage, and specific symptoms are carefully assessed before designing a care plan.</li>
+                <li>Coordination with Oncology Team: Wherever possible, our physicians review the patient's ongoing oncology treatment details to ensure the supportive plan is safe and complementary.</li>
                 <li>Gradual, Gentle Intervention: Given the sensitivity of cancer treatment, all Ayurvedic interventions are introduced gradually and monitored closely for tolerance.</li>
                 <li>Focus on Comfort, Not Cure Claims: The emphasis throughout remains on symptom relief, nutritional support, and improved comfort rather than disease reversal claims.</li>
-                <li>Continuous Monitoring: Regular follow-up visits allow the care plan to be adjusted based on the patient&apos;s response and changing treatment schedule.</li>
+                <li>Continuous Monitoring: Regular follow-up visits allow the care plan to be adjusted based on the patient's response and changing treatment schedule.</li>
               </ul>
             </div>
 
@@ -151,10 +151,10 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Formulations traditionally used to support appetite and digestion during treatment, selected based on individual tolerance.</li>
-                <li>Nutrient-dense, easily digestible meal guidance designed around the patient&apos;s current treatment schedule and energy levels.</li>
-                <li>Herbs traditionally associated with supporting general strength and vitality, introduced cautiously and only where appropriate for the patient&apos;s condition.</li>
+                <li>Nutrient-dense, easily digestible meal guidance designed around the patient's current treatment schedule and energy levels.</li>
+                <li>Herbs traditionally associated with supporting general strength and vitality, introduced cautiously and only where appropriate for the patient's condition.</li>
                 <li>Hydration and gut-health guidance to help manage common digestive side effects of cancer treatment.</li>
-                <li>All herbal recommendations are reviewed for safety alongside the patient&apos;s ongoing oncology medications before being introduced.</li>
+                <li>All herbal recommendations are reviewed for safety alongside the patient's ongoing oncology medications before being introduced.</li>
               </ul>
             </div>
 
@@ -170,7 +170,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>In-house pathology and diagnostic support for monitoring general health parameters during the care journey.</li>
                 <li>Dedicated consultation sessions that allow adequate time for patients and families to discuss concerns.</li>
                 <li>Nutrition counselling support integrated directly into the treatment planning process.</li>
-                <li>Continuity of care through scheduled follow-ups aligned with the patient&apos;s oncology treatment calendar.</li>
+                <li>Continuity of care through scheduled follow-ups aligned with the patient's oncology treatment calendar.</li>
               </ul>
             </div>
 
@@ -182,10 +182,10 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Detailed Health Discussion: A thorough conversation about the current diagnosis, treatment stage, symptoms, and any ongoing medications.</li>
-                <li>Review of Medical Records: Existing oncology reports and treatment plans are reviewed to understand the patient&apos;s current status.</li>
-                <li>Prakriti and Symptom Assessment: Understanding the patient&apos;s body constitution and specific discomforts to design an appropriate supportive plan.</li>
+                <li>Review of Medical Records: Existing oncology reports and treatment plans are reviewed to understand the patient's current status.</li>
+                <li>Prakriti and Symptom Assessment: Understanding the patient's body constitution and specific discomforts to design an appropriate supportive plan.</li>
                 <li>Care Plan Explanation: A clear discussion of what supportive measures are recommended and how they fit alongside the existing treatment.</li>
-                <li>Follow-Up Scheduling: Setting up a realistic follow-up schedule based on the patient&apos;s treatment calendar and response to care.</li>
+                <li>Follow-Up Scheduling: Setting up a realistic follow-up schedule based on the patient's treatment calendar and response to care.</li>
               </ul>
             </div>
 
@@ -197,9 +197,9 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Cancer treatment affects not just the patient but the entire family, and clear guidance can ease a lot of uncertainty.</li>
-                <li>Our physicians take time to explain dietary do&apos;s and don&apos;ts in simple, practical terms that families can follow at home.</li>
+                <li>Our physicians take time to explain dietary do's and don'ts in simple, practical terms that families can follow at home.</li>
                 <li>Guidance is also provided on creating a supportive home environment that helps the patient rest and recover between hospital visits.</li>
-                <li>Families are encouraged to ask questions freely, as understanding the supportive care plan helps them stay actively involved in the patient&apos;s comfort and recovery.</li>
+                <li>Families are encouraged to ask questions freely, as understanding the supportive care plan helps them stay actively involved in the patient's comfort and recovery.</li>
                 <li>Emotional support sessions are also made available for family members who may be experiencing stress or caregiver fatigue.</li>
               </ul>
             </div>
@@ -211,11 +211,11 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>No Ayurvedic formulation is introduced without reviewing the patient&apos;s current oncology treatment and medication list.</li>
+                <li>No Ayurvedic formulation is introduced without reviewing the patient's current oncology treatment and medication list.</li>
                 <li>Detox-related procedures are avoided or heavily modified during periods of low immunity, such as immediately after chemotherapy sessions.</li>
                 <li>Patients are always advised to continue their prescribed oncology treatment schedule without interruption.</li>
                 <li>Any unexpected reaction or discomfort is reported to the treating oncologist promptly, in coordination with our physicians.</li>
-                <li>Herbal recommendations are reviewed periodically as the patient&apos;s treatment stage and blood parameters change.</li>
+                <li>Herbal recommendations are reviewed periodically as the patient's treatment stage and blood parameters change.</li>
               </ul>
             </div>
 
@@ -227,11 +227,11 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Before Treatment Begins: Supportive care can help build baseline strength, improve digestion, and prepare the body for the demands of upcoming treatment cycles.</li>
-                <li>During Active Treatment: The focus shifts to managing side effects such as nausea, fatigue, and appetite loss, while closely monitoring the patient&apos;s tolerance to any herbal support.</li>
+                <li>During Active Treatment: The focus shifts to managing side effects such as nausea, fatigue, and appetite loss, while closely monitoring the patient's tolerance to any herbal support.</li>
                 <li>Between Treatment Cycles: This period is often used to rebuild strength, improve nutrition, and support the immune system before the next cycle begins.</li>
                 <li>After Treatment Completion: Supportive care continues to help the body recover, rebuild stamina, and gradually return to normal daily function.</li>
                 <li>Long-Term Wellness Follow-Up: Even after active treatment ends, periodic consultations can help patients maintain general health and catch any new concerns early.</li>
-                <li>Throughout every stage, the supportive plan is adjusted in line with the patient&apos;s oncologist-guided treatment calendar rather than following a fixed timeline.</li>
+                <li>Throughout every stage, the supportive plan is adjusted in line with the patient's oncologist-guided treatment calendar rather than following a fixed timeline.</li>
               </ul>
             </div>
 

@@ -75,7 +75,7 @@ export default function BalpradaHighBPTreatment() {
                   correction and monitored care. Every plan is personalised, no
                   outcome is promised, and Ayurvedic guidance is meant to
                   complement, never replace, prescribed medicines or your own
-                  doctor&apos;s advice.
+                  doctor's advice.
                 </li>
               </ul>
             </section>
@@ -304,7 +304,7 @@ export default function BalpradaHighBPTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s yoga programme includes breath and
+                      Balprada's yoga programme includes breath and
                       posture practice, routine building and stress support,
                       and it is coordinated with the wider treatment plan after
                       an individual assessment.
@@ -337,7 +337,7 @@ export default function BalpradaHighBPTreatment() {
                     </li>
                     <li>
                       Panchakarma is planned only when the doctor finds it
-                      suitable for the patient&apos;s condition and strength,
+                      suitable for the patient's condition and strength,
                       and the frequency is decided after assessment.
                     </li>
                   </ul>

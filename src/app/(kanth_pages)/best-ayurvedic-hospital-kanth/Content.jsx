@@ -7,7 +7,7 @@ export default function BestAyurvedicHospitalKanth() {
   const faqs = [
     {
       q: "Q1. Which is the best Ayurvedic hospital in Kanth?",
-      a: "The best choice depends on the patient&apos;s condition, so use the questions above. Balprada, serving since 1991, welcomes patients from Kanth at its Moradabad district branches.",
+      a: "The best choice depends on the patient's condition, so use the questions above. Balprada, serving since 1991, welcomes patients from Kanth at its Moradabad district branches.",
     },
     {
       q: "Q2. Does Balprada have a branch in Kanth?",
@@ -63,13 +63,13 @@ export default function BestAyurvedicHospitalKanth() {
                 <li>
                   Balprada has served patients since 1991, and it offers
                   Ayurvedic care for kidney, liver, cancer-related support,
-                  heart, diabetes, thyroid and women&apos;s health concerns
+                  heart, diabetes, thyroid and women's health concerns
                   through a Main Branch in Tehsil Bilari and a Moradabad Branch
                   on Delhi Road.
                 </li>
                 <li>
                   The website does not list a branch in Kanth, so patients should
-                  check the route on the website&apos;s map links and call before
+                  check the route on the website's map links and call before
                   travelling.
                 </li>
               </ul>
@@ -231,7 +231,7 @@ export default function BestAyurvedicHospitalKanth() {
                 <li>
                   Chronic conditions need patience, so Balprada schedules regular
                   follow-up to review reports, symptoms, diet and response to
-                  medicines, and to adjust the guidance when the patient&apos;s
+                  medicines, and to adjust the guidance when the patient's
                   needs change.
                 </li>
                 <li>
@@ -288,7 +288,7 @@ export default function BestAyurvedicHospitalKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment, never in place
+                      patient's primary medical treatment, never in place
                       of it.
                     </li>
                     <li>
@@ -309,7 +309,7 @@ export default function BestAyurvedicHospitalKanth() {
                       Care for blood pressure, diabetes, obesity and stress
                       combines food habits, movement, stress management,
                       Ayurvedic consultation and regular monitoring, personalised
-                      to the patient&apos;s health status.
+                      to the patient's health status.
                     </li>
                     <li>
                       Patients should continue prescribed blood pressure and
@@ -335,7 +335,7 @@ export default function BestAyurvedicHospitalKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -381,7 +381,7 @@ export default function BestAyurvedicHospitalKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s Organic Food page lists naturally grown
+                      Balprada's Organic Food page lists naturally grown
                       items such as barley daliya, multigrain atta, fresh amla,
                       raw honey, whole grains and pulses, and fresh turmeric and
                       herbs.
@@ -414,7 +414,7 @@ export default function BestAyurvedicHospitalKanth() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Learning from Balprada&apos;s Insights
+                Learning from Balprada's Insights
               </h2>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">

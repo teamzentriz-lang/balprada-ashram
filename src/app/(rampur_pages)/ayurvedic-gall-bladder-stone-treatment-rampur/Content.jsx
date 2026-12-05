@@ -15,7 +15,7 @@ export default function BalpradaGallBladderStoneTreatment() {
     },
     {
       q: "Q3. Is surgery always needed for gallstones?",
-      a: "Not always, but symptomatic or complicated cases often need a surgeon&apos;s opinion. Discuss it openly with your doctors.",
+      a: "Not always, but symptomatic or complicated cases often need a surgeon's opinion. Discuss it openly with your doctors.",
     },
     {
       q: "Q4. How long does care usually take?",
@@ -291,7 +291,7 @@ export default function BalpradaGallBladderStoneTreatment() {
                     <li>
                       Panchakarma-based approaches and meditation are planned
                       only after assessment, and only if they suit the
-                      patient&apos;s condition and strength.
+                      patient's condition and strength.
                     </li>
                   </ul>
                 </div>

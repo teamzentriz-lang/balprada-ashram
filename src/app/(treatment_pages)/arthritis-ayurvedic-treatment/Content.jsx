@@ -129,7 +129,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                 </li>
                 <li>
                   <span className="font-semibold">Rheumatoid arthritis:</span>{" "}
-                  an autoimmune condition where the body&apos;s immune system
+                  an autoimmune condition where the body's immune system
                   mistakenly attacks the joint lining.
                 </li>
                 <li>
@@ -255,7 +255,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic care for arthritis is planned around each
-                patient&apos;s specific type, severity and overall health
+                patient's specific type, severity and overall health
                 condition.
               </p>
 
@@ -267,7 +267,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors review the patient&apos;s history, joint
+                      Our doctors review the patient's history, joint
                       symptoms, pattern of pain and any existing diagnostic
                       reports or blood tests.
                     </li>
@@ -282,7 +282,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the specific
+                      patient's constitution (Prakriti) and the specific
                       type of arthritis involved.
                     </li>
                   </ul>
@@ -323,21 +323,21 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                     <li>
                       Select Panchakarma therapies, such as medicated oil
                       massage and herbal fomentation, may be recommended based
-                      on the patient&apos;s condition.
+                      on the patient's condition.
                     </li>
                     <li>
                       Therapies are planned individually, with attention to the
-                      specific joints affected and the patient&apos;s overall
+                      specific joints affected and the patient's overall
                       strength.
                     </li>
                     <li>
                       These procedures traditionally aim to reduce stiffness,
-                      ease discomfort and support the body&apos;s natural
+                      ease discomfort and support the body's natural
                       detoxification process.
                     </li>
                     <li>
                       The type and intensity of therapy are adjusted as the
-                      patient&apos;s symptoms and mobility improve over time.
+                      patient's symptoms and mobility improve over time.
                     </li>
                   </ul>
                 </div>
@@ -377,7 +377,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Specific yoga postures and gentle stretching exercises are
-                      recommended based on the patient&apos;s affected joints
+                      recommended based on the patient's affected joints
                       and tolerance.
                     </li>
                     <li>
@@ -488,7 +488,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                 <li>
                   Herbal recommendations vary from patient to patient based on
                   their constitution and the type of arthritis. Herbs should
-                  always be taken under a qualified vaidya&apos;s guidance for
+                  always be taken under a qualified vaidya's guidance for
                   safe and effective results.
                 </li>
               </ul>
@@ -527,7 +527,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                 </li>
                 <li>
                   Prioritize adequate rest and quality sleep to support the
-                  body&apos;s natural healing process.
+                  body's natural healing process.
                 </li>
                 <li>
                   Avoid self-medication with over-the-counter painkillers
@@ -585,9 +585,9 @@ export default function BalpradaArthritisAyurvedicTreatment() {
               </ul>
             </div>
 
-            
 
-        
+
+
 
             {/* Section 13 — CTA */}
             <div className="mb-12 rounded-2xl bg-[#F8F4EA] p-8 text-black">
@@ -723,7 +723,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
             </div>
           </div>
 
-          
+
 
           {/* Sidebar */}
           <div className="order-2 w-full lg:w-[380px] xl:w-[420px]">

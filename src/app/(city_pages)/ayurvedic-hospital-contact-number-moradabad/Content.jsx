@@ -64,7 +64,7 @@ export default function BalpradaContactNumber() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>If you are looking for the ayurvedic hospital contact number in Moradabad, Balprada Ayurvedic Hospital &amp; Research Center offers multiple ways to connect — phone, WhatsApp and email.</li>
                 <li>Balprada has built 35 years of trusted Ayurveda, research and compassionate care, and easy access to its team is an important part of that trust.</li>
-                <li>Whether you are booking your first consultation, asking about OPD timing, or checking on treatment availability, the hospital&apos;s contact channels are designed to be simple and responsive.</li>
+                <li>Whether you are booking your first consultation, asking about OPD timing, or checking on treatment availability, the hospital's contact channels are designed to be simple and responsive.</li>
                 <li>This guide brings together all the ways to reach Balprada, along with what to expect when you call, message or visit.</li>
                 <li>Having accurate contact details on hand saves time, especially for patients travelling from outside Moradabad for consultation.</li>
                 <li>For many families, the first phone call to a hospital sets the tone for the entire treatment journey, which is why Balprada keeps its contact process straightforward and easy to follow.</li>
@@ -75,7 +75,7 @@ export default function BalpradaContactNumber() {
             {/* Section 2 — Main Branch Contact */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Main Branch Contact Details
+                Balprada's Main Branch Contact Details
               </h2>
 
 
@@ -93,7 +93,7 @@ export default function BalpradaContactNumber() {
             {/* Section 3 — Moradabad Branch Contact */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Moradabad Branch Contact Details
+                Balprada's Moradabad Branch Contact Details
               </h2>
 
 
@@ -172,7 +172,7 @@ export default function BalpradaContactNumber() {
                 <li>This is particularly useful for patients unsure about which branch or treatment path suits their concern.</li>
                 <li>Calling ahead to confirm free OPD timing is recommended, since consultation hours are generally 10:00 AM to 2:00 PM.</li>
                 <li>Free OPD sessions are a good starting point before committing to a longer-term Ayurvedic treatment plan.</li>
-                <li>For patients still deciding between different Ayurvedic hospitals, this free consultation offers a practical way to experience Balprada&apos;s approach before making a decision.</li>
+                <li>For patients still deciding between different Ayurvedic hospitals, this free consultation offers a practical way to experience Balprada's approach before making a decision.</li>
               </ul>
             </div>
 
@@ -189,7 +189,7 @@ export default function BalpradaContactNumber() {
                 <li>Keep previous medical reports and current medication details ready to mention during your call or WhatsApp message.</li>
                 <li>Decide whether you are looking for a single consultation or a longer stay at the ashram, as this affects which branch and timing suits you best.</li>
                 <li>If travelling from outside Moradabad, ask about the best time to visit to avoid unnecessary waiting.</li>
-                <li>Prepare a short list of questions in advance so you don&apos;t forget to ask something important during the call, especially if you are contacting the hospital for the first time.</li>
+                <li>Prepare a short list of questions in advance so you don't forget to ask something important during the call, especially if you are contacting the hospital for the first time.</li>
               </ul>
             </div>
 
@@ -225,7 +225,7 @@ export default function BalpradaContactNumber() {
                 <li><strong>Cancer Supportive Care</strong> enquiries, for strength, diet guidance and emotional support during treatment.</li>
                 <li><strong>Heart and Lifestyle Care</strong> enquiries, addressing blood pressure, diabetes, obesity and related concerns.</li>
                 <li><strong>Diabetes and Thyroid Care</strong> enquiries, for blood sugar and thyroid balance support.</li>
-                <li><strong>Women&apos;s Wellness</strong> enquiries, covering hormonal balance, menstrual health and weakness.</li>
+                <li><strong>Women's Wellness</strong> enquiries, covering hormonal balance, menstrual health and weakness.</li>
                 <li>Mentioning your specific concern when you call helps the team direct you to the right doctor and treatment pathway from the start.</li>
               </ul>
             </div>
@@ -234,14 +234,14 @@ export default function BalpradaContactNumber() {
             {/* Section 11 — Directions */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Directions to Balprada&apos;s Branches
+                Directions to Balprada's Branches
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>The main branch is located in Village Bhidwari, under Tehsil Bilari in Moradabad district, and can be located using the address details shared above.</li>
                 <li>The Moradabad branch is located in Sector-13, New Moradabad, along Delhi Road, making it accessible for patients within the city.</li>
-                <li>Calling ahead before visiting either branch is recommended, particularly for the Moradabad branch where the vaidya&apos;s Sunday availability affects scheduling.</li>
+                <li>Calling ahead before visiting either branch is recommended, particularly for the Moradabad branch where the vaidya's Sunday availability affects scheduling.</li>
                 <li>Both branches are reachable by road, and patients travelling from other districts are encouraged to confirm directions over a phone call in advance.</li>
                 <li>Confirming directions beforehand is especially useful for first-time visitors unfamiliar with the local landmarks near either branch.</li>
               </ul>
@@ -257,7 +257,7 @@ export default function BalpradaContactNumber() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Call during consultation hours between 10:00 AM and 2:00 PM for the quickest response.</li>
-                <li>If a call isn&apos;t answered immediately, follow up with a WhatsApp message so your enquiry isn&apos;t missed.</li>
+                <li>If a call isn't answered immediately, follow up with a WhatsApp message so your enquiry isn't missed.</li>
                 <li>Keep your message clear and specific — mention your concern, preferred branch and possible visiting dates.</li>
                 <li>For non-urgent queries, email is a convenient option that allows the team to respond in detail.</li>
                 <li>Save both branch numbers separately so you always reach the right location for your specific need.</li>
@@ -277,7 +277,7 @@ export default function BalpradaContactNumber() {
                 <li>Two branch locations reduce travel time for patients based in different parts of Moradabad and nearby areas.</li>
                 <li>Consistent OPD timing across the week, along with a monthly free consultation, makes planning a visit straightforward.</li>
                 <li>Clear communication about vaidya availability, especially at the Moradabad branch, helps patients avoid unnecessary travel.</li>
-                <li>This accessibility reflects the hospital&apos;s broader approach of building trust through 35 years of consistent, patient-focused service.</li>
+                <li>This accessibility reflects the hospital's broader approach of building trust through 35 years of consistent, patient-focused service.</li>
                 <li>Ultimately, easy access to the right contact point is what allows patients to move from enquiry to consultation without unnecessary delay.</li>
               </ul>
             </div>

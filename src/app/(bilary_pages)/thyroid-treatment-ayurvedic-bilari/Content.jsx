@@ -11,7 +11,7 @@ export default function ThyroidAyurvedicTreatmentInBilari() {
     },
     {
       q: "Can I stop my thyroid tablets if my TSH becomes normal?",
-      a: "No, please never stop prescribed tablets without your doctor&apos;s advice. A normal TSH often means the medicine is working.",
+      a: "No, please never stop prescribed tablets without your doctor's advice. A normal TSH often means the medicine is working.",
     },
     {
       q: "Which reports should I bring to the first visit?",
@@ -348,7 +348,7 @@ export default function ThyroidAyurvedicTreatmentInBilari() {
                   Thyroid tablets should be taken on an empty stomach as
                   prescribed, with a gap before food or tea. Calcium, iron
                   tablets and some foods can reduce absorption, so timing should
-                  follow your doctor&apos;s advice.
+                  follow your doctor's advice.
                 </li>
                 <li>
                   Raw cabbage, cauliflower, broccoli and soy in large amounts may
@@ -401,7 +401,7 @@ export default function ThyroidAyurvedicTreatmentInBilari() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Balprada offers yoga and meditation guidance suited to each
-                  patient&apos;s strength and condition. Gentle practices such as
+                  patient's strength and condition. Gentle practices such as
                   Surya Namaskar, Sarvangasana variations, Matsyasana and
                   Bhujangasana are traditionally linked with thyroid health, but
                   they should be done only as advised.

@@ -50,7 +50,7 @@ export default function AyurvedicHospitalNearMe247() {
       <section className="px-6 py-16">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
           <div className="order-1 flex-1">
-            
+
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
@@ -162,8 +162,8 @@ export default function AyurvedicHospitalNearMe247() {
                   helps working people and families travelling from a distance.
                 </li>
                 <li>
-                  Because the website&apos;s footer and branch hours are worded
-                  differently, confirm the day&apos;s timing by phone before you
+                  Because the website's footer and branch hours are worded
+                  differently, confirm the day's timing by phone before you
                   leave home.
                 </li>
               </ul>
@@ -283,7 +283,7 @@ export default function AyurvedicHospitalNearMe247() {
                 </li>
                 <li>
                   Share the full address with your driver or map app, and confirm
-                  the doctor&apos;s availability first.
+                  the doctor's availability first.
                 </li>
               </ul>
             </section>
@@ -303,7 +303,7 @@ export default function AyurvedicHospitalNearMe247() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch, and
+                  with the patient's name, concern and preferred branch, and
                   the team can guide you on the next step.
                 </li>
                 <li>
@@ -444,7 +444,7 @@ export default function AyurvedicHospitalNearMe247() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Wellness
+                Women's Wellness
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -528,7 +528,7 @@ export default function AyurvedicHospitalNearMe247() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Call the branch to confirm the date, timing and doctor&apos;s
+                  Call the branch to confirm the date, timing and doctor's
                   availability.
                 </li>
                 <li>
@@ -601,7 +601,7 @@ export default function AyurvedicHospitalNearMe247() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -616,7 +616,7 @@ export default function AyurvedicHospitalNearMe247() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>
@@ -711,7 +711,7 @@ export default function AyurvedicHospitalNearMe247() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   If you are researching at night, use the online form or send a
-                  WhatsApp message with the patient&apos;s details, so the team
+                  WhatsApp message with the patient's details, so the team
                   can see it when the clinic opens.
                 </li>
                 <li>
@@ -760,7 +760,7 @@ export default function AyurvedicHospitalNearMe247() {
                 </li>
                 <li>
                   Families from nearby villages and towns can choose a day that
-                  suits the patient&apos;s health and travel.
+                  suits the patient's health and travel.
                 </li>
                 <li>
                   Sunday vaidya availability at the Moradabad Branch gives city
@@ -808,7 +808,7 @@ export default function AyurvedicHospitalNearMe247() {
                 </li>
                 <li>
                   The Treatments page explains kidney, liver, cancer support,
-                  heart, diabetes, thyroid and women&apos;s care.
+                  heart, diabetes, thyroid and women's care.
                 </li>
                 <li>
                   The Pathology Lab, Facilities and Ashram pages show how care

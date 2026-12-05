@@ -50,7 +50,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
       <section className="px-6 py-16">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
           <div className="order-1 flex-1">
-            
+
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
@@ -144,7 +144,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
                 </li>
               </ul>
 
-              
+
             </section>
 
             <section className="mb-12">
@@ -324,7 +324,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Wellness
+                Women's Wellness
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -393,7 +393,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Open the Book Appointment page on balpradaindia.com and enter
-                  the patient&apos;s details.
+                  the patient's details.
                 </li>
                 <li>
                   Choose a Preferred Branch, either the Main Branch or the
@@ -401,7 +401,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
                 </li>
                 <li>
                   Select a Health Concern such as kidney, liver, cancer support,
-                  heart, diabetes and thyroid, women&apos;s health or other, then
+                  heart, diabetes and thyroid, women's health or other, then
                   press Submit Request.
                 </li>
               </ul>
@@ -416,7 +416,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch for a
+                  with the patient's name, concern and preferred branch for a
                   quick start.
                 </li>
                 <li>
@@ -478,7 +478,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
                 </li>
                 <li>
                   Free OPD consultation is available on the 15th of every month,
-                  and calling ahead helps confirm that day&apos;s flow.
+                  and calling ahead helps confirm that day's flow.
                 </li>
                 <li>
                   Sunday vaidya availability applies to the Moradabad Branch, so
@@ -551,7 +551,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -583,7 +583,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>
@@ -620,12 +620,12 @@ export default function AyurvedicHospitalForMumbaiPatients() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s social service arm works in elder care, the
+                  Balprada's social service arm works in elder care, the
                   Navtarun Ashram, residential support initiatives and
                   Gaushala-based service.
                 </li>
                 <li>
-                  This service-first spirit is part of the institution&apos;s
+                  This service-first spirit is part of the institution's
                   identity and reflects the seva sankalp on which it was founded.
                 </li>
                 <li>
@@ -681,11 +681,11 @@ export default function AyurvedicHospitalForMumbaiPatients() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Confirm the branch, the date and the doctor&apos;s availability
+                  Confirm the branch, the date and the doctor's availability
                   by phone or WhatsApp.
                 </li>
                 <li>
-                  Save the team&apos;s number,{" "}
+                  Save the team's number,{" "}
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
@@ -729,7 +729,7 @@ export default function AyurvedicHospitalForMumbaiPatients() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   The Treatments page explains kidney, liver, cancer support,
-                  heart, diabetes, thyroid and women&apos;s care.
+                  heart, diabetes, thyroid and women's care.
                 </li>
                 <li>
                   The OPD page lists timings, and the FAQ page answers common

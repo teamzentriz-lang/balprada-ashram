@@ -156,7 +156,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                Because liver failure affects the whole body, it&apos;s important to understand the complications that can arise so care can be planned proactively.
+                Because liver failure affects the whole body, it's important to understand the complications that can arise so care can be planned proactively.
               </p>
 
 
@@ -214,10 +214,10 @@ export default function BalpradaAyurvedicHospital() {
                     1. Detailed Consultation and Assessment
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Our doctors carefully review the patient&apos;s medical history, current reports, ongoing medication and the stage or type of liver failure.</li>
+                    <li>Our doctors carefully review the patient's medical history, current reports, ongoing medication and the stage or type of liver failure.</li>
                     <li>Assessment includes evaluating digestion, appetite, energy levels, sleep patterns and any associated complications.</li>
                     <li>Existing diagnostic reports are reviewed before suggesting any Ayurvedic support plan, ensuring the care is safe and appropriate.</li>
-                    <li>A personalized plan is prepared based on the individual&apos;s condition, rather than a generic protocol.</li>
+                    <li>A personalized plan is prepared based on the individual's condition, rather than a generic protocol.</li>
                   </ul>
                 </div>
 
@@ -228,7 +228,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Balprada prepares its own herbal medicines to maintain consistent quality, purity and dosage.</li>
-                    <li>Formulations are selected based on the patient&apos;s constitution (Prakriti), current symptoms and the stage of their condition.</li>
+                    <li>Formulations are selected based on the patient's constitution (Prakriti), current symptoms and the stage of their condition.</li>
                     <li>Herbal support is typically aimed at easing digestive discomfort, supporting appetite and helping manage associated weakness.</li>
                     <li>All medicines are administered under the close supervision of experienced vaidyas and are monitored regularly.</li>
                   </ul>
@@ -240,7 +240,7 @@ export default function BalpradaAyurvedicHospital() {
                     3. Diet and Nutrition Guidance
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>A liver-friendly, easily digestible diet plan is recommended, tailored to the patient&apos;s condition and tolerance.</li>
+                    <li>A liver-friendly, easily digestible diet plan is recommended, tailored to the patient's condition and tolerance.</li>
                     <li>Emphasis is placed on light, warm, freshly prepared food that is gentle on digestion.</li>
                     <li>Salt intake is often restricted where fluid retention or swelling is present, as advised by the treating doctor.</li>
                     <li>Guidance is provided on suitable protein sources, hydration and portion sizes based on the stage of liver function.</li>
@@ -256,7 +256,7 @@ export default function BalpradaAyurvedicHospital() {
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Gentle, carefully selected supportive therapies may be considered for suitable patients, based on their overall strength and stability.</li>
                     <li>Intensive Panchakarma procedures are approached with caution and are recommended only after thorough evaluation, since many liver failure patients require a gentler approach.</li>
-                    <li>The focus remains on comfort, symptom relief and supporting the body&apos;s remaining natural functions.</li>
+                    <li>The focus remains on comfort, symptom relief and supporting the body's remaining natural functions.</li>
                   </ul>
                 </div>
 
@@ -267,7 +267,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Gentle yoga and breathing exercises are recommended where tolerated, to support relaxation and general well-being.</li>
-                    <li>Naturopathy-based routines emphasize rest, light movement and stress reduction suited to the patient&apos;s current strength.</li>
+                    <li>Naturopathy-based routines emphasize rest, light movement and stress reduction suited to the patient's current strength.</li>
                     <li>A disciplined daily routine (Dinacharya), including consistent meal timing and adequate rest, is encouraged.</li>
                     <li>Emotional and mental well-being is supported through meditation and the calm, service-oriented ashram environment.</li>
                   </ul>
@@ -279,7 +279,7 @@ export default function BalpradaAyurvedicHospital() {
                     6. Regular Monitoring and Follow-Up
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Ongoing follow-up consultations help the team track the patient&apos;s progress and adjust care as needed.</li>
+                    <li>Ongoing follow-up consultations help the team track the patient's progress and adjust care as needed.</li>
                     <li>Patients are encouraged to continue their prescribed medical tests and share updated reports regularly.</li>
                     <li>Long-term discipline in diet, medicine and daily routine is emphasized as central to sustained supportive care.</li>
                   </ul>
@@ -331,7 +331,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Include easily digestible foods such as moong dal, soft khichdi, boiled vegetables and suitable seasonal fruits.</li>
                 <li>Reduce salt intake where swelling or fluid retention is present, as guided by the treating doctor.</li>
                 <li>Avoid alcohol completely, along with tobacco, self-prescribed supplements and unnecessary medications.</li>
-                <li>Maintain adequate but appropriate hydration, following the doctor&apos;s specific advice for fluid intake.</li>
+                <li>Maintain adequate but appropriate hydration, following the doctor's specific advice for fluid intake.</li>
                 <li>Keep fixed meal timings and avoid heavy, late-night eating.</li>
                 <li>Prioritize rest, quality sleep and stress management as essential parts of daily care.</li>
                 <li>Never self-medicate, including with over-the-counter painkillers, without checking with a doctor first.</li>

@@ -31,7 +31,7 @@ export default function AyurvedicHospitalKanthAddress() {
     },
     {
       q: "Can I see the location on a map?",
-      a: "Yes, the website&apos;s Contact page includes a Google Maps view for each branch.",
+      a: "Yes, the website's Contact page includes a Google Maps view for each branch.",
     },
     {
       q: "When is the free OPD?",
@@ -78,7 +78,7 @@ export default function AyurvedicHospitalKanthAddress() {
                   location before you leave home.
                 </li>
                 <li>
-                  Every detail comes from the hospital&apos;s own website, and
+                  Every detail comes from the hospital's own website, and
                   nothing here is guessed, so patients should still call ahead to
                   confirm availability.
                 </li>
@@ -209,7 +209,7 @@ export default function AyurvedicHospitalKanthAddress() {
                   Moradabad, Uttar Pradesh 244001 gives the city and PIN code.
                 </li>
                 <li>
-                  The branch&apos;s published note is Sunday vaidya availability,
+                  The branch's published note is Sunday vaidya availability,
                   with a request to call before visiting.
                 </li>
                 <li>
@@ -255,7 +255,7 @@ export default function AyurvedicHospitalKanthAddress() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The hospital&apos;s Contact page includes a Google Maps view
+                  The hospital's Contact page includes a Google Maps view
                   for each branch, so you can see the location before you travel.
                 </li>
                 <li>
@@ -436,7 +436,7 @@ export default function AyurvedicHospitalKanthAddress() {
                   Consultation with experienced Ayurvedic doctors and vaidyas.
                 </li>
                 <li>
-                  In-house herbal medicines prepared by Balprada&apos;s pharmacy
+                  In-house herbal medicines prepared by Balprada's pharmacy
                   arm.
                 </li>
                 <li>
@@ -506,7 +506,7 @@ export default function AyurvedicHospitalKanthAddress() {
                   hyperthyroidism.
                 </li>
                 <li>
-                  Women&apos;s wellness, including hormonal balance, menstrual
+                  Women's wellness, including hormonal balance, menstrual
                   health and weakness.
                 </li>
                 <li>
@@ -585,7 +585,7 @@ export default function AyurvedicHospitalKanthAddress() {
                   current medication.
                 </li>
                 <li>
-                  An Ayurvedic plan is prepared using Balprada&apos;s medicines,
+                  An Ayurvedic plan is prepared using Balprada's medicines,
                   diet discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -607,7 +607,7 @@ export default function AyurvedicHospitalKanthAddress() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s social service includes a Vridhashram for
+                  Balprada's social service includes a Vridhashram for
                   elderly and unsupported people and the Navtarun Ashram for
                   children in need.
                 </li>

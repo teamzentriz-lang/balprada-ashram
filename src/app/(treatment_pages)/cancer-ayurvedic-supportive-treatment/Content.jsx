@@ -89,19 +89,19 @@ export default function BalpradaCancerSupportiveTreatment() {
                 </li>
                 <li>
                   It is designed to work in coordination with, not in place of,
-                  a patient&apos;s ongoing medical and oncology care.
+                  a patient's ongoing medical and oncology care.
                 </li>
                 <li>
                   The goal is to support strength, appetite, digestion, sleep
                   and overall quality of life throughout the treatment journey.
                 </li>
                 <li>
-                  Ayurveda&apos;s holistic approach considers the whole person —
+                  Ayurveda's holistic approach considers the whole person —
                   body, mind and daily routine — alongside the specific illness
                   being treated.
                 </li>
                 <li>
-                  Every patient&apos;s needs are different, so supportive care
+                  Every patient's needs are different, so supportive care
                   is planned individually based on the type of cancer, stage of
                   treatment and current symptoms.
                 </li>
@@ -153,7 +153,7 @@ export default function BalpradaCancerSupportiveTreatment() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Balprada&apos;s supportive care is built around the everyday
+                Balprada's supportive care is built around the everyday
                 challenges patients commonly face during cancer treatment.
               </p>
 
@@ -211,12 +211,12 @@ export default function BalpradaCancerSupportiveTreatment() {
                 </li>
                 <li>
                   The approach is gentle and individualized, recognizing that
-                  each patient&apos;s strength, treatment stage and tolerance are
+                  each patient's strength, treatment stage and tolerance are
                   different.
                 </li>
                 <li>
                   Ayurvedic supportive care is always planned to complement,
-                  never interfere with, a patient&apos;s prescribed oncology
+                  never interfere with, a patient's prescribed oncology
                   treatment.
                 </li>
               </ul>
@@ -284,7 +284,7 @@ export default function BalpradaCancerSupportiveTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, cancer supportive care is planned thoughtfully,
-                with close attention to each patient&apos;s treatment stage,
+                with close attention to each patient's treatment stage,
                 strength and specific needs.
               </p>
 
@@ -295,7 +295,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors take time to understand the patient&apos;s
+                      Our doctors take time to understand the patient's
                       diagnosis, treatment stage, current medications and
                       specific concerns.
                     </li>
@@ -309,7 +309,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                     </li>
                     <li>
                       A personalized supportive care plan is created, always
-                      designed to work alongside the patient&apos;s oncology
+                      designed to work alongside the patient's oncology
                       treatment.
                     </li>
                   </ul>
@@ -335,7 +335,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                     </li>
                     <li>
                       All herbal care is introduced only after understanding the
-                      patient&apos;s current oncology treatment plan, and is
+                      patient's current oncology treatment plan, and is
                       closely monitored by experienced vaidyas.
                     </li>
                   </ul>
@@ -358,7 +358,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                     </li>
                     <li>
                       Emphasis is placed on warm, freshly prepared,
-                      easy-to-digest meals suited to each patient&apos;s
+                      easy-to-digest meals suited to each patient's
                       tolerance.
                     </li>
                     <li>
@@ -379,7 +379,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                     </li>
                     <li>
                       Guidance focuses on realistic daily routines that respect
-                      the patient&apos;s current strength and treatment schedule.
+                      the patient's current strength and treatment schedule.
                     </li>
                     <li>
                       Rest, nutrition and gentle activity are balanced carefully
@@ -421,7 +421,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Simple, adapted yoga practices are offered where suitable,
-                      based on the patient&apos;s strength and treatment stage.
+                      based on the patient's strength and treatment stage.
                     </li>
                     <li>
                       Breathing exercises are used to support relaxation, better
@@ -520,9 +520,9 @@ export default function BalpradaCancerSupportiveTreatment() {
 
               <p className="mt-4 text-gray-700">
                 Every herbal recommendation is reviewed carefully against the
-                patient&apos;s ongoing oncology treatment. No supportive herb
+                patient's ongoing oncology treatment. No supportive herb
                 should ever be self-administered without a qualified
-                vaidya&apos;s direct evaluation and, ideally, in coordination
+                vaidya's direct evaluation and, ideally, in coordination
                 with the treating oncologist.
               </p>
             </section>
@@ -585,7 +585,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                 </li>
                 <li>
                   Experienced doctors who evaluate each case sensitively, with
-                  attention to the patient&apos;s full treatment context.
+                  attention to the patient's full treatment context.
                 </li>
                 <li>
                   Peaceful, ashram-based healing environment that offers
@@ -597,7 +597,7 @@ export default function BalpradaCancerSupportiveTreatment() {
                 </li>
                 <li>
                   A structured, coordinated care process that respects and works
-                  alongside each patient&apos;s oncology treatment.
+                  alongside each patient's oncology treatment.
                 </li>
                 <li>
                   Free OPD consultation available on the 15th of every month.
@@ -626,7 +626,7 @@ export default function BalpradaCancerSupportiveTreatment() {
               <p className="mb-6 text-black">
                 Contact Balprada Ayurvedic Hospital &amp; Research Center to
                 discuss supportive Ayurvedic care, treatment-stage needs and
-                coordination with the patient&apos;s ongoing oncology treatment.
+                coordination with the patient's ongoing oncology treatment.
               </p>
 
               <div className="mb-6 space-y-5">

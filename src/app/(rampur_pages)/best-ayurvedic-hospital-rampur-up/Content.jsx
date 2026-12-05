@@ -15,7 +15,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
     },
     {
       q: "Q3. What conditions does Balprada support?",
-      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women&apos;s health concerns.",
+      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women's health concerns.",
     },
     {
       q: "Q4. Is OPD consultation free?",
@@ -39,7 +39,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
     },
     {
       q: "Q9. Does Balprada offer panchakarma therapy?",
-      a: "Yes. Panchakarma is planned individually after assessment, according to the patient&apos;s condition and strength.",
+      a: "Yes. Panchakarma is planned individually after assessment, according to the patient's condition and strength.",
     },
     {
       q: "Q10. Are pathology tests available?",
@@ -115,7 +115,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                       ashram-based social service.
                     </li>
                     <li>
-                      The Balprada family continues the founder&apos;s belief
+                      The Balprada family continues the founder's belief
                       that positivity, discipline and compassion are essential
                       parts of recovery.
                     </li>
@@ -196,7 +196,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                         Free OPD and Open Seven Days:
                       </span>{" "}
                       A free OPD consultation is available on the 15th of every
-                      month, reflecting Balprada&apos;s service-first spirit.
+                      month, reflecting Balprada's service-first spirit.
                     </li>
                     <li>
                       The ashram and clinic remain open seven days a week, so
@@ -218,7 +218,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                       cared for.
                     </li>
                     <li>
-                      Balprada&apos;s jansewa mission means the focus stays on
+                      Balprada's jansewa mission means the focus stays on
                       service, patient comfort and responsible guidance rather
                       than quick promises.
                     </li>
@@ -262,7 +262,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                 </li>
                 <li>
                   <span className="font-semibold">
-                    Women&apos;s health concerns:
+                    Women's health concerns:
                   </span>{" "}
                   hormonal imbalance, irregular cycles and persistent weakness
                   are addressed privately and respectfully.
@@ -346,7 +346,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                     <li>
                       Services include strength and recovery support, diet
                       guidance and stress support, offered as supportive care
-                      alongside the patient&apos;s primary oncology treatment.
+                      alongside the patient's primary oncology treatment.
                     </li>
                   </ul>
                 </div>
@@ -386,7 +386,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
@@ -448,7 +448,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Naturopathy uses simple, nature-led practices and
-                      supportive routines that work with the body&apos;s
+                      supportive routines that work with the body's
                       natural healing capacity.
                     </li>
                     <li>
@@ -485,7 +485,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                       long-term healing away from daily stress.
                     </li>
                     <li>
-                      Balprada&apos;s organic food focus supports clean,
+                      Balprada's organic food focus supports clean,
                       wholesome eating as part of recovery.
                     </li>
                   </ul>
@@ -517,7 +517,7 @@ export default function BalpradaBestAyurvedicHospitalRampur() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable.
                     </li>

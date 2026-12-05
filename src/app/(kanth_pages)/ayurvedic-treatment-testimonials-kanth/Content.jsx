@@ -165,7 +165,7 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
               <div className="space-y-8 text-gray-700">
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    1. The Vaidya&apos;s Guidance
+                    1. The Vaidya's Guidance
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -186,7 +186,7 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Patients mention genuine and authentic herbal preparations,
-                      and the institution&apos;s traditional and patent Ayurvedic
+                      and the institution's traditional and patent Ayurvedic
                       medicines are prepared by Balprada Herbal Wellness Private
                       Limited.
                     </li>
@@ -258,9 +258,9 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, adjusted to the patient&apos;s age, strength and
+                      suitable, adjusted to the patient's age, strength and
                       condition.
                     </li>
                   </ul>
@@ -294,7 +294,7 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
                     <li>
                       Regular follow-up lets the team review reports, symptoms,
                       diet and response to medicines, and adjust guidance as the
-                      patient&apos;s needs change.
+                      patient's needs change.
                     </li>
                   </ul>
                 </div>
@@ -349,7 +349,7 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                   </ul>
                 </div>
@@ -364,14 +364,14 @@ export default function AyurvedicTreatmentTestimonialsKanth() {
                       Care combines daily routines, food discipline, physical
                       activity, stress management and monitored follow-up, and
                       prescribed medicines should be changed only under the
-                      treating doctor&apos;s guidance.
+                      treating doctor's guidance.
                     </li>
                   </ul>
                 </div>
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">

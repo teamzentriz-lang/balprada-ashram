@@ -59,7 +59,7 @@ export default function BalpradaAyurvedicHospital() {
               </h1>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The liver is one of the body&apos;s hardest-working organs, and once it starts showing signs of strain, families often look for a liver treatment hospital in Moradabad that treats the condition with patience rather than shortcuts</li>
+                <li>The liver is one of the body's hardest-working organs, and once it starts showing signs of strain, families often look for a liver treatment hospital in Moradabad that treats the condition with patience rather than shortcuts</li>
                 <li>Balprada Ayurvedic Hospital &amp; Research Center has supported patients dealing with fatty liver, jaundice, and weak digestion since 1991, combining ayurvedic consultation, in-house herbal medicine, diet correction, and an ashram-based environment built for steady, long-term recovery</li>
               </ul>
             </div>
@@ -71,7 +71,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>35 years of ayurvedic experience in liver and digestive care, dating back to the hospital&apos;s founding in 1991</li>
+                <li>35 years of ayurvedic experience in liver and digestive care, dating back to the hospital's founding in 1991</li>
                 <li>Every liver case begins with a detailed, personal consultation rather than a fixed or generic prescription</li>
                 <li>In-house, self-prepared herbal medicines allow doctors to maintain consistent quality across every liver treatment plan</li>
                 <li>An on-site pathology lab supports the blood and diagnostic testing often needed to track liver function over time</li>
@@ -95,7 +95,7 @@ export default function BalpradaAyurvedicHospital() {
                     Fatty Liver
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Ayurvedic consultation and lifestyle correction aimed at supporting the liver&apos;s natural function</li>
+                    <li>Ayurvedic consultation and lifestyle correction aimed at supporting the liver's natural function</li>
                     <li>Herbal medicine combined with diet guidance to help reduce excess fat accumulation over time</li>
                     <li>Attention to related factors such as weight, diabetes, and daily activity levels</li>
                     <li>Ongoing monitoring to track how well the current approach is working for the patient</li>
@@ -108,7 +108,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
                     <li>Ayurvedic evaluation of jaundice symptoms alongside careful review of existing reports</li>
-                    <li>Herbal and dietary support aimed at assisting the liver&apos;s recovery process</li>
+                    <li>Herbal and dietary support aimed at assisting the liver's recovery process</li>
                     <li>Close monitoring during the treatment period, since jaundice can vary widely in severity</li>
                     <li>Guidance on rest, hydration, and food choices suited to the recovery phase</li>
                   </ul>
@@ -136,7 +136,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurveda views the liver as central to digestion, metabolism, and the body&apos;s overall detoxification process</li>
+                <li>Ayurveda views the liver as central to digestion, metabolism, and the body's overall detoxification process</li>
                 <li>Poor diet, excess fried or processed food, irregular eating habits, and unmanaged weight are commonly seen as contributing factors to liver strain</li>
                 <li>Ayurvedic approaches to liver care generally emphasize dietary discipline, digestive support, and gentle detoxification guidance</li>
                 <li>Herbs traditionally associated with liver support are used only after personalized assessment, not as a one-size-fits-all formula</li>
@@ -152,10 +152,10 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Step 1: Detailed Consultation</strong> — The doctor reviews the patient&apos;s liver-related history, symptoms, and any existing reports</li>
+                <li><strong>Step 1: Detailed Consultation</strong> — The doctor reviews the patient's liver-related history, symptoms, and any existing reports</li>
                 <li><strong>Step 2: Diagnostic Support</strong> — The in-house pathology lab helps confirm relevant liver function markers where needed</li>
                 <li><strong>Step 3: Personalized Ayurvedic Plan</strong> — Herbal medicine, diet correction, and lifestyle guidance are combined into a single plan</li>
-                <li><strong>Step 4: Supportive Therapies</strong> — Yoga, naturopathy, or physiotherapy may be added depending on the patient&apos;s overall condition</li>
+                <li><strong>Step 4: Supportive Therapies</strong> — Yoga, naturopathy, or physiotherapy may be added depending on the patient's overall condition</li>
                 <li><strong>Step 5: Ongoing Follow-Up</strong> — Regular review appointments track progress and allow the plan to be adjusted as needed</li>
               </ul>
             </div>
@@ -170,7 +170,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Balprada Pathology Lab</strong> — enables regular tracking of liver-related blood markers without visiting multiple facilities</li>
                 <li><strong>Diet Guidance</strong> — structured food planning suited to liver patients, including fat, sugar, and portion correction</li>
                 <li><strong>Yoga</strong> — gentle practices recommended to support digestion, circulation, and overall balance</li>
-                <li><strong>Naturopathy</strong> — nature-led practices used to support the body&apos;s own healing capacity alongside medicine</li>
+                <li><strong>Naturopathy</strong> — nature-led practices used to support the body's own healing capacity alongside medicine</li>
                 <li><strong>Physiotherapy</strong> — recommended where mobility or associated concerns need attention alongside liver care</li>
                 <li><strong>Organic Food</strong> — supports the dietary discipline that is central to every liver treatment plan at the ashram</li>
               </ul>
@@ -234,7 +234,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Families often describe the follow-up guidance as giving them a clear structure for diet, daily habits, and future consultations</li>
                 <li>Many patients highlight the calm, ashram-based environment as helpful during the stress of managing a liver condition</li>
-                <li>The team&apos;s availability and willingness to explain each step is frequently mentioned as reassuring for both patients and families</li>
+                <li>The team's availability and willingness to explain each step is frequently mentioned as reassuring for both patients and families</li>
                 <li>Continued support after the first visit is seen as a key difference compared to a one-time consultation elsewhere</li>
               </ul>
             </div>
@@ -242,15 +242,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 11 — Legacy */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Legacy in Liver and Chronic Care
+                Balprada's Legacy in Liver and Chronic Care
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada was founded in 1991 by Sw. Vaidya Vijay Pal Singh Ji with the object of serving humanity and contributing to a better nation</li>
                 <li>Liver and kidney treatment have remained core focus areas of the hospital since its earliest years</li>
                 <li>Over 35 years, the institution has grown into a complete ayurvedic chikitsalaya with research, herbal wellness, pathology support, and ashram-based care</li>
-                <li>The founder&apos;s seva-first philosophy continues to guide how liver patients are treated — with patience and honesty rather than false promises</li>
-                <li>Today&apos;s doctors carry this legacy forward while drawing on ongoing research to refine liver care approaches</li>
+                <li>The founder's seva-first philosophy continues to guide how liver patients are treated — with patience and honesty rather than false promises</li>
+                <li>Today's doctors carry this legacy forward while drawing on ongoing research to refine liver care approaches</li>
               </ul>
             </div>
 

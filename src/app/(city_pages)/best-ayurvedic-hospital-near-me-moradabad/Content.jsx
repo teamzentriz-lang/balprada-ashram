@@ -63,7 +63,7 @@ export default function BalpradaBestAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Searching for the best Ayurvedic hospital near you in Moradabad usually means looking for a place that offers real medical guidance, not just herbal remedies sold without proper consultation.</li>
                 <li>Balprada Ayurvedic Hospital &amp; Research Center has spent 35 years building trusted Ayurveda, research and compassionate care for patients across Moradabad and nearby regions.</li>
-                <li>The hospital&apos;s approach blends traditional Ayurvedic knowledge with in-house herbal medicines, experienced doctors and a structured, ashram-based healing environment.</li>
+                <li>The hospital's approach blends traditional Ayurvedic knowledge with in-house herbal medicines, experienced doctors and a structured, ashram-based healing environment.</li>
                 <li>With two branches serving the district, Balprada is positioned as an accessible option for patients searching for dependable Ayurvedic care close to home.</li>
                 <li>This article walks through what makes a hospital genuinely stand out as the &quot;best&quot; option nearby, and how Balprada fits that description in practice.</li>
               </ul>
@@ -91,14 +91,14 @@ export default function BalpradaBestAyurvedicHospital() {
             {/* Section 3 — 35-Year Legacy */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s 35-Year Legacy in Ayurvedic Care
+                Balprada's 35-Year Legacy in Ayurvedic Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The hospital&apos;s foundation is built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji, a philosophy of service that still guides how patients are treated today.</li>
-                <li>Thirty-five years of continuous operation means Balprada&apos;s doctors and vaidyas have handled a wide range of health concerns across generations of patients.</li>
-                <li>The hospital&apos;s guiding intention — that all may be happy, healthy and free from suffering — is reflected in the way consultations are conducted, with patience and attentiveness.</li>
+                <li>The hospital's foundation is built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji, a philosophy of service that still guides how patients are treated today.</li>
+                <li>Thirty-five years of continuous operation means Balprada's doctors and vaidyas have handled a wide range of health concerns across generations of patients.</li>
+                <li>The hospital's guiding intention — that all may be happy, healthy and free from suffering — is reflected in the way consultations are conducted, with patience and attentiveness.</li>
                 <li>This long-standing legacy is passed on through experienced vaidyas who continue the same disciplined, compassionate approach to care.</li>
                 <li>For families comparing multiple Ayurvedic centers nearby, this kind of sustained history is often a meaningful point of difference.</li>
               </ul>
@@ -116,7 +116,7 @@ export default function BalpradaBestAyurvedicHospital() {
                 <li><strong>Main Branch:</strong> Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau, Tehsil Bilari, District Moradabad, Uttar Pradesh 244415, open daily from 10:00 AM to 2:00 PM.</li>
                 <li><strong>Moradabad Branch:</strong> F-19, Sector-13, New Moradabad, Delhi Road, Moradabad, Uttar Pradesh 244001, with the vaidya available on Sundays.</li>
                 <li>Both branches can be reached by phone or WhatsApp for appointment booking, questions about treatment, or general enquiries.</li>
-                <li>The main branch&apos;s ashram setting suits patients looking for a more immersive healing stay, while the Moradabad branch works well for quicker, city-based consultations.</li>
+                <li>The main branch's ashram setting suits patients looking for a more immersive healing stay, while the Moradabad branch works well for quicker, city-based consultations.</li>
                 <li>Having two locations reduces travel time for patients across different parts of the district, which matters when treatment involves multiple follow-up visits.</li>
               </ul>
             </div>
@@ -135,7 +135,7 @@ export default function BalpradaBestAyurvedicHospital() {
                 <li><strong>Cancer Supportive Care:</strong> sensitive Ayurvedic support for strength and recovery, diet guidance and emotional stress support.</li>
                 <li><strong>Heart and Lifestyle Care:</strong> integrated support for blood pressure, diabetes, obesity and related lifestyle concerns.</li>
                 <li><strong>Diabetes and Thyroid Care:</strong> personalised guidance for blood sugar, hypothyroidism, hyperthyroidism and metabolic balance.</li>
-                <li><strong>Women&apos;s Wellness:</strong> private, sensitive care for hormonal balance, menstrual health and general weakness.</li>
+                <li><strong>Women's Wellness:</strong> private, sensitive care for hormonal balance, menstrual health and general weakness.</li>
                 <li>Each treatment area follows the same structured process of consultation, planning, supportive facilities and follow-up.</li>
               </ul>
             </div>
@@ -150,7 +150,7 @@ export default function BalpradaBestAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>A documented four-step care process — consultation, Ayurvedic plan, supportive facilities and follow-up — that keeps treatment structured rather than improvised.</li>
-                <li>In-house herbal medicines prepared under the hospital&apos;s own quality standards, rather than outsourced formulations.</li>
+                <li>In-house herbal medicines prepared under the hospital's own quality standards, rather than outsourced formulations.</li>
                 <li>An on-site pathology lab that allows diagnostic testing to be coordinated directly with the treatment plan.</li>
                 <li>A wide facility base, including panchakarma, yoga, naturopathy, meditation and physiotherapy, addressing the whole person rather than isolated symptoms.</li>
                 <li>Monthly free OPD consultation on the 15th, making quality Ayurvedic guidance more accessible to the wider community.</li>
@@ -167,8 +167,8 @@ export default function BalpradaBestAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Consultation:</strong> the doctor carefully reviews the patient&apos;s concern, history, existing reports and current medication before recommending a plan.</li>
-                <li><strong>Ayurvedic Plan:</strong> treatment is built using Balprada&apos;s own in-house medicines, combined with diet discipline and lifestyle correction where appropriate.</li>
+                <li><strong>Consultation:</strong> the doctor carefully reviews the patient's concern, history, existing reports and current medication before recommending a plan.</li>
+                <li><strong>Ayurvedic Plan:</strong> treatment is built using Balprada's own in-house medicines, combined with diet discipline and lifestyle correction where appropriate.</li>
                 <li><strong>Supportive Facilities:</strong> yoga, naturopathy, panchakarma and pathology testing are brought in to make the treatment journey more complete.</li>
                 <li><strong>Follow-up:</strong> regular check-ins allow the team to track progress, refine the plan and support consistency over the long term.</li>
                 <li>This structured pathway is a major reason patients describe Balprada as treating the whole person rather than just addressing a single complaint.</li>
@@ -186,7 +186,7 @@ export default function BalpradaBestAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Panchakarma therapies, planned according to individual assessment, to support cleansing, balance and recovery.</li>
                 <li>Yoga sessions that help patients build strength, balance and calm throughout their treatment journey.</li>
-                <li>Naturopathy practices that work with the body&apos;s natural healing capacity through simple, guided routines.</li>
+                <li>Naturopathy practices that work with the body's natural healing capacity through simple, guided routines.</li>
                 <li>Guided meditation and breath awareness to support emotional steadiness during a difficult health period.</li>
                 <li>Physiotherapy support for safe movement, mobility and recovery alongside the wider treatment plan.</li>
                 <li>An in-house pathology lab offering reliable blood, urine and diagnostic testing without needing to visit a separate facility.</li>
@@ -222,7 +222,7 @@ export default function BalpradaBestAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Patients have described the follow-up guidance as giving them a clear structure for diet, daily habits, medicines and future consultations after returning home.</li>
                 <li>Families have mentioned that the Balprada team explained Ayurvedic care, daily routine and food guidance in a calm, practical way.</li>
-                <li>Visitors have highlighted the team&apos;s attentiveness through consultations, medicines, meals and the recommended routine, describing the overall experience as comfortable and supportive.</li>
+                <li>Visitors have highlighted the team's attentiveness through consultations, medicines, meals and the recommended routine, describing the overall experience as comfortable and supportive.</li>
                 <li>These consistent themes reflect a care philosophy the hospital has followed for over three decades, rather than a recently adopted approach.</li>
               </ul>
             </div>
@@ -253,10 +253,10 @@ export default function BalpradaBestAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Consider your specific health concern and check whether it falls within Balprada&apos;s treatment areas, such as kidney, liver, heart, cancer support, diabetes, thyroid or women&apos;s wellness.</li>
+                <li>Consider your specific health concern and check whether it falls within Balprada's treatment areas, such as kidney, liver, heart, cancer support, diabetes, thyroid or women's wellness.</li>
                 <li>Think about whether you would benefit from a short consultation or a longer, ashram-based stay for a more immersive treatment experience.</li>
                 <li>Weigh the convenience of the two branch locations against your own travel distance and schedule.</li>
-                <li>Use the free OPD consultation on the 15th of every month as a low-commitment way to experience the hospital&apos;s approach firsthand.</li>
+                <li>Use the free OPD consultation on the 15th of every month as a low-commitment way to experience the hospital's approach firsthand.</li>
                 <li>Speak directly with the team about your concern before deciding, so you have a clear picture of what treatment would involve.</li>
               </ul>
             </div>

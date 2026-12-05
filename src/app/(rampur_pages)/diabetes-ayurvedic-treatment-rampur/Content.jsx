@@ -7,11 +7,11 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
   const faqs = [
     {
       q: "Q1. Can Ayurveda cure diabetes?",
-      a: "No. Ayurvedic care at Balprada is supportive and works alongside your doctor&apos;s treatment, never in place of it.",
+      a: "No. Ayurvedic care at Balprada is supportive and works alongside your doctor's treatment, never in place of it.",
     },
     {
       q: "Q2. Should I stop insulin or tablets?",
-      a: "Never. Stopping or reducing diabetes medicines without your doctor&apos;s advice can be dangerous.",
+      a: "Never. Stopping or reducing diabetes medicines without your doctor's advice can be dangerous.",
     },
     {
       q: "Q3. What does Balprada offer for diabetes?",
@@ -65,7 +65,7 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
                   Diabetes is one of the most common long-term health
                   conditions in Uttar Pradesh, and many families in Rampur look
                   for gentle Ayurvedic support that can work alongside their
-                  doctor&apos;s treatment and help them build lasting
+                  doctor's treatment and help them build lasting
                   discipline around food, routine and stress.
                 </li>
                 <li>
@@ -78,7 +78,7 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
                   Our care is supportive and personalised. It combines
                   consultation, in-house Ayurvedic medicines, diet guidance,
                   yoga and regular follow-up, and it is always planned with
-                  your diabetes doctor&apos;s advice in mind.
+                  your diabetes doctor's advice in mind.
                 </li>
                 <li>
                   This page explains how diabetes affects the body, which
@@ -279,7 +279,7 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
                       sugar, and support better sleep and energy.
                     </li>
                     <li>
-                      Balprada&apos;s founder emphasised positivity as part of
+                      Balprada's founder emphasised positivity as part of
                       recovery, and our team supports patients and families
                       with patience, encouragement and hope.
                     </li>
@@ -391,7 +391,7 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, while respecting every instruction from your
                       diabetes doctor.
@@ -529,7 +529,7 @@ export default function BalpradaDiabetesAyurvedicTreatment() {
                     <li>
                       Gentle yoga and guided meditation build calm and
                       discipline, while naturopathy offers simple, nature-led
-                      routines that work with the body&apos;s natural healing
+                      routines that work with the body's natural healing
                       capacity.
                     </li>
                   </ul>

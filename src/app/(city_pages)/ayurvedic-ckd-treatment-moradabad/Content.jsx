@@ -15,7 +15,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
     },
     {
       q: "Should I stop my allopathic medicines or dialysis?",
-      a: "No. Never stop prescribed treatment on your own. Discuss any change with your nephrologist and Balprada&apos;s vaidya.",
+      a: "No. Never stop prescribed treatment on your own. Discuss any change with your nephrologist and Balprada's vaidya.",
     },
     {
       q: "Which reports should I bring?",
@@ -143,7 +143,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Signs That Need a Doctor&apos;s Review
+                Signs That Need a Doctor's Review
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -166,7 +166,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Ayurvedic CKD Treatment
+                Balprada's Approach to Ayurvedic CKD Treatment
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -222,7 +222,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                 </li>
                 <li>
                   Medicines should be taken only as advised by the treating
-                  vaidya, because the right choice depends on the patient&apos;s
+                  vaidya, because the right choice depends on the patient's
                   reports, current medication and overall condition.
                 </li>
                 <li>
@@ -260,7 +260,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -318,8 +318,8 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                   disease and current reports.
                 </li>
                 <li>
-                  Balprada&apos;s consultation includes diet guidance that fits
-                  the patient&apos;s reports and local food habits, so the plan is
+                  Balprada's consultation includes diet guidance that fits
+                  the patient's reports and local food habits, so the plan is
                   realistic for Indian households.
                 </li>
                 <li>
@@ -340,7 +340,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                 </li>
                 <li>
                   Light movement, gentle yoga and breathing practices may be
-                  suggested where the patient&apos;s strength and doctor&apos;s
+                  suggested where the patient's strength and doctor's
                   advice allow.
                 </li>
                 <li>
@@ -385,7 +385,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Balprada Labs provides blood, urine and diagnostic testing
-                  support, which helps doctors understand the patient&apos;s
+                  support, which helps doctors understand the patient's
                   condition and review progress with more clarity.
                 </li>
                 <li>
@@ -395,7 +395,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                 <li>
                   Urine Routine and Microscopy, Diabetes Profile, Complete Blood
                   Count and Lipid Profile are other frequently requested tests
-                  that may support a kidney patient&apos;s overall review.
+                  that may support a kidney patient's overall review.
                 </li>
               </ul>
 
@@ -449,7 +449,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Naturopathy works with the body&apos;s natural healing capacity
+                  Naturopathy works with the body's natural healing capacity
                   through simple, nature-led practices and supportive routines.
                 </li>
                 <li>
@@ -519,7 +519,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                 </li>
                 <li>
                   How will the Ayurvedic plan fit with my current medicines,
-                  dialysis schedule or nephrologist&apos;s advice?
+                  dialysis schedule or nephrologist's advice?
                 </li>
                 <li>
                   How often should I come for follow-up, and which symptoms mean I
@@ -549,7 +549,7 @@ export default function AyurvedicCKDTreatmentInMoradabad() {
                   surroundings.
                 </li>
                 <li>
-                  The Jansewa spirit of seva is part of the hospital&apos;s
+                  The Jansewa spirit of seva is part of the hospital's
                   identity, and visitors describe the staff as humble, kind and
                   helpful.
                 </li>

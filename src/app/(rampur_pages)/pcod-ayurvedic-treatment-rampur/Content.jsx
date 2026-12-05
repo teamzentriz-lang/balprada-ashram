@@ -7,7 +7,7 @@ export default function BalpradaPCODTreatment() {
   const faqs = [
     {
       q: "Q1. Can Ayurveda cure PCOD?",
-      a: "No. Ayurvedic care is supportive and works alongside your doctor&apos;s treatment, never in place of it.",
+      a: "No. Ayurvedic care is supportive and works alongside your doctor's treatment, never in place of it.",
     },
     {
       q: "Q2. Can PCOD affect pregnancy?",
@@ -15,11 +15,11 @@ export default function BalpradaPCODTreatment() {
     },
     {
       q: "Q3. Should I stop my hormonal tablets?",
-      a: "Never. Change medicines only on your doctor&apos;s advice.",
+      a: "Never. Change medicines only on your doctor's advice.",
     },
     {
       q: "Q4. Is consultation private?",
-      a: "Yes. Women&apos;s consultations are conducted respectfully and privately.",
+      a: "Yes. Women's consultations are conducted respectfully and privately.",
     },
     {
       q: "Q5. Does Balprada have a clinic in Rampur?",
@@ -44,7 +44,7 @@ export default function BalpradaPCODTreatment() {
           <div className="order-1 flex-1">
             <section className="mb-12">
               <h1 className="mb-4 font-serif text-3xl text-gray-900">
-                PCOD Ayurvedic Treatment in Rampur – Supportive Women&apos;s
+                PCOD Ayurvedic Treatment in Rampur – Supportive Women's
                 Wellness Care at Balprada Ayurvedic Hospital
               </h1>
 
@@ -58,11 +58,11 @@ export default function BalpradaPCODTreatment() {
                   changes and worry about the future, and many women and
                   families in Rampur, Uttar Pradesh look for gentle, private
                   Ayurvedic support that works alongside proper tests and their
-                  doctor&apos;s advice.
+                  doctor's advice.
                 </li>
                 <li>
                   Balprada Ayurvedic Hospital &amp; Research Center has offered
-                  Ayurvedic care since 1991, and our Women&apos;s Wellness
+                  Ayurvedic care since 1991, and our Women's Wellness
                   programme provides private, sensitive and personalised care
                   for hormonal balance, menstrual health and weakness.
                 </li>
@@ -70,7 +70,7 @@ export default function BalpradaPCODTreatment() {
                   Our care is supportive and personalised. It combines
                   respectful consultation, in-house Ayurvedic medicines, diet
                   guidance, yoga and regular follow-up, and it is always
-                  planned with your gynaecologist&apos;s advice in mind.
+                  planned with your gynaecologist's advice in mind.
                 </li>
                 <li>
                   This page explains what PCOD is, which signs need medical
@@ -89,7 +89,7 @@ export default function BalpradaPCODTreatment() {
                 <li>
                   PCOD needs proper diagnosis, usually with examination, blood
                   tests and an ultrasound, so Ayurveda should never replace a
-                  gynaecologist&apos;s assessment or medicines that have been
+                  gynaecologist's assessment or medicines that have been
                   prescribed.
                 </li>
                 <li>
@@ -306,7 +306,7 @@ export default function BalpradaPCODTreatment() {
                       stress and hormones influence each other.
                     </li>
                     <li>
-                      Balprada&apos;s founder emphasised positivity as part of
+                      Balprada's founder emphasised positivity as part of
                       recovery, and our team supports women and families with
                       patience, kindness and encouragement.
                     </li>
@@ -331,7 +331,7 @@ export default function BalpradaPCODTreatment() {
                     <li>
                       Do not stop prescribed hormonal tablets, thyroid medicines
                       or diabetes medicines on your own, and change them only
-                      on your doctor&apos;s advice.
+                      on your doctor's advice.
                     </li>
                     <li>
                       If you are trying to conceive or are pregnant, inform
@@ -360,7 +360,7 @@ export default function BalpradaPCODTreatment() {
                   long-term wellbeing.
                 </li>
                 <li>
-                  Women&apos;s wellness care for hormonal balance, menstrual
+                  Women's wellness care for hormonal balance, menstrual
                   health and general weakness, including support for tiredness
                   and low energy.
                 </li>
@@ -393,7 +393,7 @@ export default function BalpradaPCODTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, while respecting the advice of your
                       gynaecologist.
@@ -531,7 +531,7 @@ export default function BalpradaPCODTreatment() {
                     <li>
                       Gentle yoga and guided meditation build calm and
                       discipline, while naturopathy offers simple, nature-led
-                      routines that work with the body&apos;s natural healing
+                      routines that work with the body's natural healing
                       capacity.
                     </li>
                   </ul>

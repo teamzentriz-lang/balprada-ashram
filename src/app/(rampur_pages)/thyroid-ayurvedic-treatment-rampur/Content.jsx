@@ -11,7 +11,7 @@ export default function BalpradaThyroidTreatment() {
     },
     {
       q: "Q2. Should I stop my thyroid tablets?",
-      a: "No. Change prescribed medicines only under your treating doctor&apos;s guidance.",
+      a: "No. Change prescribed medicines only under your treating doctor's guidance.",
     },
     {
       q: "Q3. Is the care different for low and high thyroid?",
@@ -193,7 +193,7 @@ export default function BalpradaThyroidTreatment() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Autoimmune conditions, where the body&apos;s own defence
+                  Autoimmune conditions, where the body's own defence
                   system affects the thyroid, are among the most common causes
                   of both low and high thyroid function. A family history of
                   thyroid disease increases the likelihood.
@@ -229,7 +229,7 @@ export default function BalpradaThyroidTreatment() {
                   but swelling in the neck has been discussed under the idea of
                   galaganda, and the broader picture of low or high metabolism
                   is understood through digestive strength (agni), kapha, vata
-                  and pitta balance, and the health of the body&apos;s tissues.
+                  and pitta balance, and the health of the body's tissues.
                 </li>
                 <li>
                   Low thyroid patterns with heaviness, weight gain and
@@ -257,7 +257,7 @@ export default function BalpradaThyroidTreatment() {
                 <li>
                   Thyroid medicines are usually prescribed at a carefully
                   adjusted dose, and stopping or changing them without your
-                  doctor&apos;s advice can cause symptoms to return or become
+                  doctor's advice can cause symptoms to return or become
                   worse. Please continue all prescribed tablets unless your
                   physician tells you otherwise.
                 </li>
@@ -350,7 +350,7 @@ export default function BalpradaThyroidTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s yoga programme includes breath and
+                      Balprada's yoga programme includes breath and
                       posture practice, routine building and stress support,
                       and it is coordinated with the wider treatment plan after
                       an individual assessment.
@@ -407,7 +407,7 @@ export default function BalpradaThyroidTreatment() {
                       include fibre-rich food and light, easily digested meals,
                       while those with high thyroid function may need adequate
                       nourishing meals and enough fluids, according to the
-                      doctor&apos;s assessment.
+                      doctor's assessment.
                     </li>
                   </ul>
                 </div>
@@ -470,7 +470,7 @@ export default function BalpradaThyroidTreatment() {
                 <li>
                   Thyroid care is usually a long-term journey, and progress is
                   measured through how you feel, your reports and your
-                  doctor&apos;s review. Improvement often comes from steady
+                  doctor's review. Improvement often comes from steady
                   habits, correct medicines and patience, and it differs from
                   person to person.
                 </li>

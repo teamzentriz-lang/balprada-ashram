@@ -125,7 +125,7 @@ export default function BalpradaParalysisTreatment() {
                       rehabilitation and strong family support.
                     </li>
                     <li>
-                      Facial paralysis, often called Bell&apos;s palsy, causes
+                      Facial paralysis, often called Bell's palsy, causes
                       drooping on one side of the face. Monoplegia affects only
                       one limb and may follow nerve injury or other
                       neurological conditions.
@@ -243,9 +243,9 @@ export default function BalpradaParalysisTreatment() {
                     </li>
                     <li>
                       Food habits, sleep, bowel and bladder function, stress
-                      levels and the family&apos;s caregiving situation are
+                      levels and the family's caregiving situation are
                       also discussed, so the care plan remains practical and
-                      realistic for the patient&apos;s home environment.
+                      realistic for the patient's home environment.
                     </li>
                   </ul>
                 </div>
@@ -279,7 +279,7 @@ export default function BalpradaParalysisTreatment() {
                       Panchakarma at Balprada is planned to support cleansing,
                       balance and recovery according to individual assessment.
                       Traditional procedures are suggested only when the doctor
-                      finds them suitable for the patient&apos;s condition and
+                      finds them suitable for the patient's condition and
                       strength.
                     </li>
                     <li>
@@ -297,7 +297,7 @@ export default function BalpradaParalysisTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s physiotherapy facility supports mobility
+                      Balprada's physiotherapy facility supports mobility
                       assessment, guided rehabilitation, and strength and
                       recovery work. Regular, supervised exercise helps keep
                       joints flexible, muscles active and movement safer.
@@ -319,7 +319,7 @@ export default function BalpradaParalysisTreatment() {
                       Where suitable, gentle yoga, breath awareness and
                       naturopathy-based routines can help build discipline,
                       flexibility and calm. Simple practices are adapted to the
-                      patient&apos;s ability, even for those who can only
+                      patient's ability, even for those who can only
                       practise while seated or assisted.
                     </li>
                     <li>
@@ -418,7 +418,7 @@ export default function BalpradaParalysisTreatment() {
                 </li>
                 <li>
                   The speed of improvement depends on the cause, how early
-                  rehabilitation begins, the patient&apos;s age, other health
+                  rehabilitation begins, the patient's age, other health
                   conditions, and how consistently medicines, exercises and
                   diet are followed at home. Two patients with similar reports
                   may therefore recover at very different paces.
@@ -592,7 +592,7 @@ export default function BalpradaParalysisTreatment() {
                         Carry all scan reports, blood tests, discharge
                         summaries and current prescriptions, and arrange a
                         caregiver who can accompany the patient and understand
-                        the doctor&apos;s instructions clearly.
+                        the doctor's instructions clearly.
                       </li>
                     </ul>
                   </div>

@@ -204,7 +204,7 @@ export default function BalpradaGallbladderStoneTreatment() {
                 <li>
                   Ayurvedic supportive care is best suited for manageable,
                   non-emergency cases and for ongoing digestive support
-                  alongside a doctor&apos;s guidance.
+                  alongside a doctor's guidance.
                 </li>
               </ul>
             </div>
@@ -212,12 +212,12 @@ export default function BalpradaGallbladderStoneTreatment() {
             {/* Section 5 — Ayurvedic Approach */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                Balprada&apos;s Ayurvedic Approach to Gallbladder Stone Care
+                Balprada's Ayurvedic Approach to Gallbladder Stone Care
               </h2>
 
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
-                  Detailed consultation to understand the patient&apos;s
+                  Detailed consultation to understand the patient's
                   Prakriti (constitution), symptoms, reports and current
                   medication.
                 </li>
@@ -226,7 +226,7 @@ export default function BalpradaGallbladderStoneTreatment() {
                   of bile imbalance.
                 </li>
                 <li>
-                  Personalized herbal medicine plan prepared using Balprada&apos;s
+                  Personalized herbal medicine plan prepared using Balprada's
                   in-house Ayurvedic formulations.
                 </li>
                 <li>
@@ -318,7 +318,7 @@ export default function BalpradaGallbladderStoneTreatment() {
                 </li>
                 <li>
                   Every Panchakarma recommendation is made only after the
-                  treating doctor&apos;s evaluation of the patient&apos;s
+                  treating doctor's evaluation of the patient's
                   condition and suitability.
                 </li>
               </ul>
@@ -381,14 +381,14 @@ export default function BalpradaGallbladderStoneTreatment() {
                 </li>
                 <li>
                   Yoga asanas that support digestive movement, practiced under
-                  guidance and suited to the individual&apos;s condition.
+                  guidance and suited to the individual's condition.
                 </li>
                 <li>
                   Pranayama and breathing practices to support overall balance
                   and reduce stress.
                 </li>
                 <li>
-                  Maintaining regular sleep timings to support the body&apos;s
+                  Maintaining regular sleep timings to support the body's
                   natural digestive rhythm.
                 </li>
                 <li>
@@ -409,7 +409,7 @@ export default function BalpradaGallbladderStoneTreatment() {
 
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
-                  35 years of experience in Ayurvedic care since the hospital&apos;s
+                  35 years of experience in Ayurvedic care since the hospital's
                   founding in 1991.
                 </li>
                 <li>
@@ -455,12 +455,12 @@ export default function BalpradaGallbladderStoneTreatment() {
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
                   <span className="font-semibold">Consultation –</span> The
-                  doctor reviews the patient&apos;s concern, history, reports
+                  doctor reviews the patient's concern, history, reports
                   and current medication before suggesting next steps.
                 </li>
                 <li>
                   <span className="font-semibold">Ayurvedic Plan –</span> Care
-                  is planned using Balprada&apos;s Ayurvedic medicines, diet
+                  is planned using Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -478,9 +478,9 @@ export default function BalpradaGallbladderStoneTreatment() {
               </ul>
             </div>
 
-            
 
-            
+
+
 
             {/* Section 15 — CTA */}
             <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">

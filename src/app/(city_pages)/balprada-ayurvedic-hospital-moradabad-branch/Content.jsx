@@ -59,7 +59,7 @@ export default function BalpradaAyurvedicHospital() {
 
             {/* Section 1 — Introduction */}
             <div className="mb-12">
-              
+
 
 
               <h2 className="text-2xl font-serif mb-4 text-gray-900 mt-6">
@@ -68,10 +68,10 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The Balprada Ayurvedic Hospital Moradabad branch is a key part of the hospital&apos;s network, offering patients within the city an accessible point of contact for Ayurvedic consultation and care.</li>
+                <li>The Balprada Ayurvedic Hospital Moradabad branch is a key part of the hospital's network, offering patients within the city an accessible point of contact for Ayurvedic consultation and care.</li>
                 <li>Balprada Ayurvedic Hospital &amp; Research Center has built 35 years of trusted Ayurveda, research and compassionate care, and the Moradabad branch extends this legacy directly into the city.</li>
                 <li>Located in Sector-13, New Moradabad, this branch is designed for patients who want quality Ayurvedic guidance without travelling to the main ashram-based center.</li>
-                <li>This article covers everything you need to know about the Moradabad branch — its location, timing, services and how it fits into Balprada&apos;s overall care approach.</li>
+                <li>This article covers everything you need to know about the Moradabad branch — its location, timing, services and how it fits into Balprada's overall care approach.</li>
                 <li>Whether you are visiting for the first time or planning a follow-up consultation, understanding how this branch operates helps you plan your visit better.</li>
               </ul>
             </div>
@@ -104,7 +104,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>The vaidya is available at the Moradabad branch specifically on Sundays, making this an important detail to plan around before visiting.</li>
                 <li>Patients are advised to call or WhatsApp before visiting, especially if their visit depends on meeting the vaidya directly.</li>
-                <li>General consultation timing across Balprada&apos;s branches typically runs from 10:00 AM to 2:00 PM.</li>
+                <li>General consultation timing across Balprada's branches typically runs from 10:00 AM to 2:00 PM.</li>
                 <li>Confirming vaidya availability in advance helps avoid a wasted trip, particularly for patients travelling from other parts of the district.</li>
                 <li>This structured availability reflects how Balprada organises its team across both branches to serve patients efficiently.</li>
               </ul>
@@ -123,7 +123,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Email:</strong> <a href="mailto:balpradaindia@gmail.com" className="text-blue-600 hover:underline">balpradaindia@gmail.com</a>, shared across both Balprada branches for consistent communication.</li>
                 <li>Patients can also reach the main branch at 8126364606 for WhatsApp appointment booking if needed.</li>
                 <li>Having the correct branch-specific number saves time when booking appointments or asking about vaidya availability.</li>
-                <li>Clear contact channels reflect Balprada&apos;s broader approach of making Ayurvedic care accessible and easy to reach.</li>
+                <li>Clear contact channels reflect Balprada's broader approach of making Ayurvedic care accessible and easy to reach.</li>
               </ul>
             </div>
 
@@ -137,9 +137,9 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Not every patient can travel to the main ashram-based center in Village Bhidwari, especially for quick consultations or follow-up visits.</li>
-                <li>The Moradabad branch offers a convenient, city-based alternative that still carries Balprada&apos;s 35 years of Ayurvedic experience and treatment philosophy.</li>
+                <li>The Moradabad branch offers a convenient, city-based alternative that still carries Balprada's 35 years of Ayurvedic experience and treatment philosophy.</li>
                 <li>For patients managing ongoing treatment, having a nearby branch reduces travel time for regular follow-up visits.</li>
-                <li>The branch also serves as an accessible starting point for new patients who want to understand Balprada&apos;s approach before considering a longer ashram stay.</li>
+                <li>The branch also serves as an accessible starting point for new patients who want to understand Balprada's approach before considering a longer ashram stay.</li>
                 <li>This dual-branch structure allows Balprada to serve both city-based and ashram-focused patients without compromising on care quality.</li>
               </ul>
             </div>
@@ -158,7 +158,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Cancer Supportive Care:</strong> sensitive Ayurvedic support for strength, diet guidance and emotional wellbeing during serious illness.</li>
                 <li><strong>Heart and Lifestyle Care:</strong> support for blood pressure, diabetes, obesity and related lifestyle concerns.</li>
                 <li><strong>Diabetes and Thyroid Care:</strong> personalised guidance for blood sugar, hypothyroidism, hyperthyroidism and metabolic balance.</li>
-                <li><strong>Women&apos;s Wellness:</strong> private, sensitive care for hormonal balance, menstrual health and general weakness.</li>
+                <li><strong>Women's Wellness:</strong> private, sensitive care for hormonal balance, menstrual health and general weakness.</li>
                 <li>Patients can discuss their specific concern when contacting the branch to understand how their treatment would be structured.</li>
               </ul>
             </div>
@@ -167,16 +167,16 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 7 — Care Process */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                How the Moradabad Branch Fits Into Balprada&apos;s Care Process
+                How the Moradabad Branch Fits Into Balprada's Care Process
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Consultation:</strong> even at the Moradabad branch, the process begins with a thorough review of the patient&apos;s concern, history, reports and current medication.</li>
-                <li><strong>Ayurvedic Plan:</strong> treatment is based on Balprada&apos;s in-house medicines, combined with diet discipline and lifestyle correction where suitable.</li>
+                <li><strong>Consultation:</strong> even at the Moradabad branch, the process begins with a thorough review of the patient's concern, history, reports and current medication.</li>
+                <li><strong>Ayurvedic Plan:</strong> treatment is based on Balprada's in-house medicines, combined with diet discipline and lifestyle correction where suitable.</li>
                 <li><strong>Supportive Facilities:</strong> patients may be guided toward yoga, naturopathy, panchakarma or pathology testing as part of a more complete treatment journey, coordinated with the main branch where needed.</li>
                 <li><strong>Follow-up:</strong> regular follow-up visits help track progress and refine the treatment plan over time.</li>
-                <li>This ensures that patients visiting the Moradabad branch receive the same structured, doctor-led approach that defines Balprada&apos;s overall philosophy.</li>
+                <li>This ensures that patients visiting the Moradabad branch receive the same structured, doctor-led approach that defines Balprada's overall philosophy.</li>
               </ul>
             </div>
 
@@ -193,7 +193,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>The Moradabad branch is more suited to quicker consultations and follow-up visits for patients who live within the city.</li>
                 <li>Vaidya availability differs between branches, with the Moradabad branch offering Sunday access specifically.</li>
                 <li>Both branches share the same underlying treatment philosophy, in-house medicine standards and structured care process.</li>
-                <li>Choosing between the two often comes down to convenience, travel distance and whether a longer stay is part of the patient&apos;s treatment plan.</li>
+                <li>Choosing between the two often comes down to convenience, travel distance and whether a longer stay is part of the patient's treatment plan.</li>
               </ul>
             </div>
 
@@ -210,7 +210,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Clear communication about diet, daily routine and medicine usage as part of your care plan.</li>
                 <li>Guidance on whether additional facilities, such as panchakarma or naturopathy, would benefit your specific condition.</li>
                 <li>The option to coordinate further treatment at the main ashram branch if a more immersive care plan is recommended.</li>
-                <li>A consistent standard of care that reflects Balprada&apos;s 35 years of experience, regardless of which branch you visit.</li>
+                <li>A consistent standard of care that reflects Balprada's 35 years of experience, regardless of which branch you visit.</li>
               </ul>
             </div>
 
@@ -223,7 +223,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Confirm the vaidya&apos;s availability in advance, especially if your visit depends on a Sunday consultation.</li>
+                <li>Confirm the vaidya's availability in advance, especially if your visit depends on a Sunday consultation.</li>
                 <li>Carry previous medical reports and a list of current medicines to your appointment.</li>
                 <li>Prepare a clear, concise description of your health concern to make the consultation more efficient.</li>
                 <li>Call ahead if you are travelling from outside the city, to avoid any scheduling mismatch.</li>
@@ -243,7 +243,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Convenient city location along Delhi Road in Sector-13, New Moradabad.</li>
                 <li>Access to the same trusted Ayurvedic treatment philosophy that has guided Balprada for 35 years.</li>
                 <li>A practical option for patients who want quality care without committing to an extended ashram stay.</li>
-                <li>Coordinated access to the main branch&apos;s broader facilities when a more complete treatment plan is needed.</li>
+                <li>Coordinated access to the main branch's broader facilities when a more complete treatment plan is needed.</li>
                 <li>A reliable point of contact for ongoing follow-up visits without long travel times.</li>
               </ul>
             </div>
@@ -276,7 +276,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-black mb-6">
-                Patients interested in exploring Ayurvedic treatment for their health concerns can visit Balprada Ayurvedic Hospital &amp; Research Center&apos;s Moradabad branch. The consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring extended ashram-based care, the hospital coordinates with the main branch in Village Bhidwari.
+                Patients interested in exploring Ayurvedic treatment for their health concerns can visit Balprada Ayurvedic Hospital &amp; Research Center's Moradabad branch. The consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring extended ashram-based care, the hospital coordinates with the main branch in Village Bhidwari.
               </p>
 
 

@@ -94,10 +94,10 @@ export default function BalpradaHospitalKanth() {
                       service.
                     </li>
                     <li>
-                      The institution&apos;s motto reads, &quot;May all be happy,
+                      The institution's motto reads, &quot;May all be happy,
                       may all be healthy, may all see what is auspicious, and may
                       no one suffer,&quot; and it explains why service sits at
-                      the centre of the hospital&apos;s identity.
+                      the centre of the hospital's identity.
                     </li>
                   </ul>
                 </div>
@@ -176,7 +176,7 @@ export default function BalpradaHospitalKanth() {
                     <li>
                       Kidney and urinary care, liver and digestive care, cancer
                       supportive care, heart and lifestyle care, diabetes and
-                      thyroid care, and women&apos;s wellness are the listed care
+                      thyroid care, and women's wellness are the listed care
                       areas.
                     </li>
                     <li>
@@ -230,7 +230,7 @@ export default function BalpradaHospitalKanth() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Balprada Herbal Wellness Private Limited prepares the
-                      institution&apos;s traditional and patent Ayurvedic
+                      institution's traditional and patent Ayurvedic
                       medicines, and patients should take them only as explained
                       by the vaidya.
                     </li>
@@ -254,7 +254,7 @@ export default function BalpradaHospitalKanth() {
                     <li>
                       Ayurvedic consultation and lifestyle care are offered for
                       kidney failure, kidney stones and persistent swelling, with
-                      attention to diet and the patient&apos;s reports.
+                      attention to diet and the patient's reports.
                     </li>
                     <li>
                       Patients must never stop prescribed medicines or dialysis
@@ -290,7 +290,7 @@ export default function BalpradaHospitalKanth() {
                     <li>
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance and stress support, and it is
-                      planned alongside the patient&apos;s primary medical
+                      planned alongside the patient's primary medical
                       treatment.
                     </li>
                   </ul>
@@ -313,7 +313,7 @@ export default function BalpradaHospitalKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">

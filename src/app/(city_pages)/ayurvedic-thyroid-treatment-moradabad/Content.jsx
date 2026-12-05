@@ -15,7 +15,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
     },
     {
       q: "Should I stop my thyroid tablets?",
-      a: "No. Never stop or change them without your doctor&apos;s advice.",
+      a: "No. Never stop or change them without your doctor's advice.",
     },
     {
       q: "What should I bring for consultation?",
@@ -85,7 +85,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                 <li>
                   Ayurvedic care here is supportive and individual. It does not
                   promise a permanent cure, and thyroid medicines are changed only
-                  under the treating doctor&apos;s guidance.
+                  under the treating doctor's guidance.
                 </li>
               </ul>
             </section>
@@ -102,7 +102,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   The thyroid releases hormones that set the pace of the
-                  body&apos;s metabolism, affecting how quickly the body uses
+                  body's metabolism, affecting how quickly the body uses
                   energy and how the heart, digestion and nerves work.
                 </li>
                 <li>
@@ -110,7 +110,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                   measures TSH, T3 and T4.
                 </li>
                 <li>
-                  When hormone levels are too low or too high, the body&apos;s
+                  When hormone levels are too low or too high, the body's
                   rhythm shifts, and symptoms can appear slowly over months.
                 </li>
               </ul>
@@ -130,7 +130,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                   or difficulty with weight can lead patients to the doctor.
                 </li>
                 <li>
-                  Balprada&apos;s consultation considers low energy, weight
+                  Balprada's consultation considers low energy, weight
                   changes, digestion, daily routine and thyroid reports while
                   planning supportive care.
                 </li>
@@ -151,7 +151,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                   levels can affect the heart.
                 </li>
                 <li>
-                  Balprada&apos;s approach involves a careful review of thyroid
+                  Balprada's approach involves a careful review of thyroid
                   reports, heart rate, sleep, appetite and current medicines to
                   guide responsible support.
                 </li>
@@ -216,7 +216,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                 </li>
                 <li>
                   Balprada states that medicines are changed only under the
-                  treating doctor&apos;s guidance, and patients should follow this
+                  treating doctor's guidance, and patients should follow this
                   principle at home.
                 </li>
                 <li>
@@ -228,7 +228,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Thyroid Care
+                Balprada's Approach to Thyroid Care
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -322,7 +322,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -458,7 +458,7 @@ export default function AyurvedicThyroidTreatmentInMoradabad() {
                 </li>
                 <li>
                   Test requirements and reporting time can vary, so follow the
-                  lab&apos;s or treating doctor&apos;s instructions.
+                  lab's or treating doctor's instructions.
                 </li>
               </ul>
 

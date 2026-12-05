@@ -11,7 +11,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
     },
     {
       q: "Q2. Should I stop dialysis or my medicines?",
-      a: "Never. Stopping dialysis or prescribed medicines without your treating doctor&apos;s advice can be dangerous.",
+      a: "Never. Stopping dialysis or prescribed medicines without your treating doctor's advice can be dangerous.",
     },
     {
       q: "Q3. Can Ayurveda help patients on dialysis?",
@@ -83,7 +83,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
                 </li>
                 <li>
                   Ayurvedic care at Balprada is supportive. It is planned
-                  alongside your nephrologist&apos;s advice and never asks you
+                  alongside your nephrologist's advice and never asks you
                   to stop dialysis or prescribed medicines on your own.
                 </li>
               </ul>
@@ -144,7 +144,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
                   medical treatment.
                 </li>
                 <li>
-                  Balprada&apos;s doctors review your reports and current
+                  Balprada's doctors review your reports and current
                   medicines first, then explain clearly what supportive care
                   can offer and when hospital treatment must continue.
                 </li>
@@ -204,7 +204,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
                       Patients are asked to share every tablet, injection and
                       supplement they take so that Ayurvedic care is planned
                       responsibly without clashing with their
-                      nephrologist&apos;s treatment.
+                      nephrologist's treatment.
                     </li>
                     <li>
                       Patients are encouraged to keep their regular doctor
@@ -309,7 +309,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, while respecting any fluid, salt or protein
                       limits set by your treating doctor.
@@ -372,7 +372,7 @@ export default function BalpradaDialysisAlternativeAyurvedicCare() {
                 <li>
                   Fluid intake needs individual guidance. Many dialysis
                   patients must limit fluids, so never increase or reduce water
-                  intake without your doctor&apos;s approval.
+                  intake without your doctor's approval.
                 </li>
                 <li>
                   Avoid fried, oily, packaged and heavy foods that burden

@@ -75,7 +75,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
                 <li>
                   Note your main health concern, because clinics often describe
                   their work by condition, such as kidney, liver, diabetes or
-                  women&apos;s health.
+                  women's health.
                 </li>
                 <li>
                   Decide how far you are willing to travel, since some Ayurvedic
@@ -119,7 +119,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
                   town, and compare the clinics that appear.
                 </li>
                 <li>
-                  Open each clinic&apos;s own website, if it has one, and look for
+                  Open each clinic's own website, if it has one, and look for
                   addresses, timings, doctor names and contact numbers.
                 </li>
                 <li>
@@ -141,7 +141,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
                   Ask your regular doctor whether they are comfortable with you
                   consulting an Ayurvedic doctor alongside current treatment.
                 </li>
-                <li>Remember that one person&apos;s experience does not predict yours.</li>
+                <li>Remember that one person's experience does not predict yours.</li>
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
@@ -154,7 +154,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
                   doctor is available.
                 </li>
                 <li>
-                  Ask about the doctor&apos;s experience and registration, because
+                  Ask about the doctor's experience and registration, because
                   a responsible clinic will answer clearly.
                 </li>
                 <li>
@@ -410,7 +410,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
               </ul>
             </section>
 
-            
+
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Health Concerns Balprada Supports
@@ -480,7 +480,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Wellness
+                Women's Wellness
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -581,7 +581,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Open the Book Appointment page on balpradaindia.com and enter
-                  the patient&apos;s details.
+                  the patient's details.
                 </li>
                 <li>
                   Choose a Preferred Branch, either the Main Branch or the
@@ -603,7 +603,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch.
+                  with the patient's name, concern and preferred branch.
                 </li>
                 <li>
                   Call{" "}
@@ -676,7 +676,7 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Confirm the date, branch and doctor&apos;s availability by phone
+                  Confirm the date, branch and doctor's availability by phone
                   before you leave home.
                 </li>
                 <li>
@@ -716,11 +716,11 @@ export default function WhereToFindAyurvedicDoctorNearMe() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>

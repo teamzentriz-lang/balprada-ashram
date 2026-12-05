@@ -23,7 +23,7 @@ export default function AyurvedicHospitalKanthReviews() {
     },
     {
       q: "Which conditions can I consult for?",
-      a: "You can consult for kidney, liver, heart, diabetes, thyroid, women&apos;s health and cancer supportive care concerns.",
+      a: "You can consult for kidney, liver, heart, diabetes, thyroid, women's health and cancer supportive care concerns.",
     },
     {
       q: "What should I carry for the first visit?",
@@ -65,7 +65,7 @@ export default function AyurvedicHospitalKanthReviews() {
                   Families in Kanth and nearby areas of Moradabad district often
                   search for Ayurvedic hospital reviews before booking a
                   consultation, especially for long-standing concerns such as
-                  kidney, liver, heart, diabetes, thyroid or women&apos;s health
+                  kidney, liver, heart, diabetes, thyroid or women's health
                   issues.
                 </li>
                 <li>
@@ -81,7 +81,7 @@ export default function AyurvedicHospitalKanthReviews() {
                   Panchakarma and ashram-based care.
                 </li>
                 <li>
-                  Everything below is drawn from the hospital&apos;s own website
+                  Everything below is drawn from the hospital's own website
                   and its published patient feedback, so you can compare it with
                   your own experience on the day you visit.
                 </li>
@@ -289,7 +289,7 @@ export default function AyurvedicHospitalKanthReviews() {
                   hyperthyroidism.
                 </li>
                 <li>
-                  <span className="font-semibold">Women&apos;s Wellness:</span>{" "}
+                  <span className="font-semibold">Women's Wellness:</span>{" "}
                   private and sensitive care for hormonal balance, menstrual
                   health and weakness.
                 </li>
@@ -325,7 +325,7 @@ export default function AyurvedicHospitalKanthReviews() {
                 </li>
                 <li>
                   The ashram setting adds a quiet, positive environment,
-                  reflecting the founder&apos;s belief that staying positive
+                  reflecting the founder's belief that staying positive
                   gives courage to face difficult circumstances.
                 </li>
               </ul>
@@ -380,7 +380,7 @@ export default function AyurvedicHospitalKanthReviews() {
                 <li>
                   <span className="font-semibold">Naturopathy:</span> natural
                   therapies, detox support and lifestyle correction that work
-                  with the body&apos;s own healing capacity.
+                  with the body's own healing capacity.
                 </li>
                 <li>
                   <span className="font-semibold">Meditation:</span> guided
@@ -418,7 +418,7 @@ export default function AyurvedicHospitalKanthReviews() {
                   medical history, reports and current medication.
                 </li>
                 <li>
-                  Step two is the Ayurvedic plan, built around Balprada&apos;s
+                  Step two is the Ayurvedic plan, built around Balprada's
                   medicines, diet discipline and lifestyle correction where
                   suitable.
                 </li>
@@ -490,7 +490,7 @@ export default function AyurvedicHospitalKanthReviews() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s Jansewa work includes a Vridhashram for elderly
+                  Balprada's Jansewa work includes a Vridhashram for elderly
                   and unsupported people and the Navtarun Ashram for children in
                   need.
                 </li>
@@ -514,7 +514,7 @@ export default function AyurvedicHospitalKanthReviews() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Plan the visit within the 10:00 AM to 2:00 PM consultation
-                  window and call ahead to confirm the doctor&apos;s
+                  window and call ahead to confirm the doctor's
                   availability.
                 </li>
                 <li>

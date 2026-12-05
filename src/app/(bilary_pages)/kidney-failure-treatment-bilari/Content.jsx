@@ -68,7 +68,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   Ayurvedic care is provided in coordination with the
-                  patient&apos;s primary kidney specialist.
+                  patient's primary kidney specialist.
                 </li>
                 <li>
                   This page focuses specifically on kidney failure, its meaning,
@@ -113,7 +113,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   Patients at this stage are usually already under a
-                  nephrologist&apos;s care.
+                  nephrologist's care.
                 </li>
                 <li>
                   Treatment decisions, including dialysis planning, should
@@ -147,7 +147,7 @@ export default function KidneyFailureTreatmentBilari() {
                   phosphorus, and fluid intake.
                 </li>
                 <li>
-                  The diet plan is tailored to the patient&apos;s specific
+                  The diet plan is tailored to the patient's specific
                   laboratory values.
                 </li>
                 <li>
@@ -165,7 +165,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   <strong>Family guidance:</strong> Families are counselled on
-                  how to support the patient&apos;s diet and daily routine at
+                  how to support the patient's diet and daily routine at
                   home in Bilari.
                 </li>
                 <li>
@@ -177,7 +177,7 @@ export default function KidneyFailureTreatmentBilari() {
 
             <section className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
-                What Balprada&apos;s Approach Does Not Claim
+                What Balprada's Approach Does Not Claim
               </h2>
 
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
@@ -203,10 +203,10 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   The hospital is transparent that its role is to support the
-                  patient&apos;s comfort, nutrition, and overall management.
+                  patient's comfort, nutrition, and overall management.
                 </li>
                 <li>
-                  Supportive care is provided alongside the patient&apos;s
+                  Supportive care is provided alongside the patient's
                   primary medical team.
                 </li>
               </ul>
@@ -229,7 +229,7 @@ export default function KidneyFailureTreatmentBilari() {
                   reviewed.
                 </li>
                 <li>
-                  Laboratory review helps doctors understand the patient&apos;s
+                  Laboratory review helps doctors understand the patient's
                   current status.
                 </li>
                 <li>
@@ -241,7 +241,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   <strong>Coordination check:</strong> Physicians confirm what
-                  the patient&apos;s nephrologist has already advised.
+                  the patient's nephrologist has already advised.
                 </li>
                 <li>
                   This helps ensure Ayurvedic recommendations do not conflict
@@ -253,7 +253,7 @@ export default function KidneyFailureTreatmentBilari() {
                   lifestyle guidance.
                 </li>
                 <li>
-                  The plan is specific to the patient&apos;s stage and needs.
+                  The plan is specific to the patient's stage and needs.
                 </li>
               </ul>
             </section>
@@ -266,7 +266,7 @@ export default function KidneyFailureTreatmentBilari() {
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
                 <li>
                   Protein intake is carefully calculated based on the
-                  patient&apos;s specific stage.
+                  patient's specific stage.
                 </li>
                 <li>
                   Protein requirements differ significantly between
@@ -281,11 +281,11 @@ export default function KidneyFailureTreatmentBilari() {
                   reduced ability to regulate these minerals.
                 </li>
                 <li>
-                  Fluid intake guidance is based on the patient&apos;s urine
+                  Fluid intake guidance is based on the patient's urine
                   output and fluid retention symptoms.
                 </li>
                 <li>
-                  Fluid intake should always follow the treating doctor&apos;s
+                  Fluid intake should always follow the treating doctor's
                   specific instructions.
                 </li>
                 <li>
@@ -325,7 +325,7 @@ export default function KidneyFailureTreatmentBilari() {
                   earlier-stage kidney disease diets.
                 </li>
                 <li>
-                  The Ayurvedic physician stays informed about the patient&apos;s
+                  The Ayurvedic physician stays informed about the patient's
                   dialysis schedule.
                 </li>
                 <li>
@@ -334,7 +334,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   Family members are guided on how to help maintain the
-                  patient&apos;s strength and nutrition around dialysis
+                  patient's strength and nutrition around dialysis
                   sessions.
                 </li>
               </ul>
@@ -382,7 +382,7 @@ export default function KidneyFailureTreatmentBilari() {
                 </li>
                 <li>
                   Physicians experienced in coordinating supportive care with a
-                  patient&apos;s existing and more intensive medical treatment.
+                  patient's existing and more intensive medical treatment.
                 </li>
                 <li>
                   An in-house pathology lab for tracking relevant markers
@@ -493,7 +493,7 @@ export default function KidneyFailureTreatmentBilari() {
                   both patients and families.
                 </li>
                 <li>
-                  The hospital&apos;s team is available to explain the
+                  The hospital's team is available to explain the
                   condition and treatment plan clearly in plain language.
                 </li>
                 <li>
@@ -562,7 +562,7 @@ export default function KidneyFailureTreatmentBilari() {
                   requirements.
                 </li>
                 <li>
-                  At every stage, the nephrology or transplant team&apos;s
+                  At every stage, the nephrology or transplant team's
                   guidance takes precedence.
                 </li>
                 <li>

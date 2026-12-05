@@ -113,11 +113,11 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
                         balpradaindia@gmail.com
                       </a>
                       , and ask clearly whether indoor admission or a stay is
-                      possible for the patient&apos;s condition, and for how many
+                      possible for the patient's condition, and for how many
                       days.
                     </li>
                     <li>
-                      Mention the patient&apos;s age, main health concern, current
+                      Mention the patient's age, main health concern, current
                       medicines and whether the patient can walk and manage daily
                       needs, because the vaidya will use these details to advise
                       whether OPD care or a longer stay suits them better.
@@ -174,7 +174,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Understanding Balprada&apos;s Ashram-Based Care
+                Understanding Balprada's Ashram-Based Care
               </h2>
 
               <div className="space-y-8 text-gray-700">
@@ -211,7 +211,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
                     <li>
                       Food guidance is treated as part of the treatment, and the
                       vaidya reviews it again at each follow-up so that it stays
-                      suitable for the patient&apos;s strength and condition.
+                      suitable for the patient's strength and condition.
                     </li>
                   </ul>
                 </div>
@@ -297,7 +297,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
                     <li>
                       Balprada offers sensitive Ayurvedic supportive care for
                       strength, diet, energy and emotional balance during serious
-                      illness, alongside the patient&apos;s oncology treatment.
+                      illness, alongside the patient's oncology treatment.
                     </li>
                     <li>
                       Families receive diet guidance, recovery support and stress
@@ -328,7 +328,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -383,10 +383,10 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
                     <li>
                       Yoga builds balance, strength and discipline across body,
                       mind and breath, with gentle practices chosen to suit the
-                      patient&apos;s energy.
+                      patient's energy.
                     </li>
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple nature-led routines, and guided
                       meditation supports emotional steadiness and restful sleep.
                     </li>
@@ -457,7 +457,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, and the plan is explained clearly to the patient
                       and family.
@@ -488,7 +488,7 @@ export default function BalpradaAyurvedicHospitalAdmissionEnquiry() {
                     <li>
                       Regular follow-up lets the team review reports, symptoms,
                       diet and response to medicine, and the timing depends on
-                      the patient&apos;s condition.
+                      the patient's condition.
                     </li>
                   </ul>
                 </div>

@@ -11,7 +11,7 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
     },
     {
       q: "Q2. Which conditions do you treat?",
-      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women&apos;s health concerns.",
+      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women's health concerns.",
     },
     {
       q: "Q3. Do I need an appointment?",
@@ -71,7 +71,7 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
                   serious health concerns such as kidney problems, liver and
                   digestive disorders, cancer-related weakness, heart and blood
                   pressure concerns, diabetes, thyroid imbalance and
-                  women&apos;s health issues.
+                  women's health issues.
                 </li>
                 <li>
                   Every visit begins with listening: the vaidya reviews your
@@ -124,7 +124,7 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      The founder&apos;s message of staying positive in difficult
+                      The founder's message of staying positive in difficult
                       times is part of daily practice here, because hope,
                       discipline and a steady mind are treated as real support
                       during long treatment journeys.
@@ -194,7 +194,7 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
                       Balprada offers sensitive Ayurvedic supportive care for
                       strength, diet, energy and emotional balance during serious
                       illness, and it is meant to work alongside the
-                      patient&apos;s oncologist rather than replace it.
+                      patient's oncologist rather than replace it.
                     </li>
                     <li>
                       Families receive diet guidance, stress support and
@@ -245,7 +245,7 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -293,9 +293,9 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, and each plan is adjusted to the patient&apos;s
+                      suitable, and each plan is adjusted to the patient's
                       age, strength and condition.
                     </li>
                     <li>
@@ -360,11 +360,11 @@ export default function BalpradaAyurvedicHospitalForRampurPatients() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Panchakarma is a traditional cleansing and balancing
-                      approach planned according to each person&apos;s
+                      approach planned according to each person's
                       assessment, and recovery support is part of the programme.
                     </li>
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple, nature-led practices and
                       supportive routines.
                     </li>

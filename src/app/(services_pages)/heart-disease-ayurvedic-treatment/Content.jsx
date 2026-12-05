@@ -64,7 +64,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Heart-related concerns such as high blood pressure, elevated cholesterol, poor circulation, and general cardiac weakness are approached in Ayurveda through a structured, dosha-based understanding of how the heart functions within the body.</li>
-                <li>At Balprada Ayurvedic Hospital &amp; Research Center, this classical framework guides every treatment plan — combining herbal formulations, cleansing therapies, diet correction, and lifestyle discipline to support heart health as part of the body&apos;s complete balance.</li>
+                <li>At Balprada Ayurvedic Hospital &amp; Research Center, this classical framework guides every treatment plan — combining herbal formulations, cleansing therapies, diet correction, and lifestyle discipline to support heart health as part of the body's complete balance.</li>
                 <li>With 35 years of trusted Ayurvedic experience, in-house herbal medicines, and a peaceful ashram-based environment, Balprada applies this traditional methodology to support patients managing cardiac concerns alongside their existing cardiology care.</li>
               </ul>
             </div>
@@ -80,7 +80,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Avalambaka Kapha, located in the chest region, is understood to provide structural support and stability to the heart and lungs.</li>
                 <li>When these three functions fall out of balance, Ayurveda considers the heart more vulnerable to strain, irregular rhythm, poor circulation, and reduced resilience.</li>
                 <li>Classical texts describe a category of heart-related conditions collectively referred to as Hridroga, broadly linked to imbalances of Vata, Pitta, Kapha, or a combination of doshas.</li>
-                <li>This framework allows the Balprada care team to look beyond a single symptom and understand the deeper pattern of imbalance contributing to a patient&apos;s cardiac concern.</li>
+                <li>This framework allows the Balprada care team to look beyond a single symptom and understand the deeper pattern of imbalance contributing to a patient's cardiac concern.</li>
               </ul>
             </div>
 
@@ -91,10 +91,10 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The first step in Ayurvedic heart care is Nidan (diagnosis) — a detailed understanding of the patient&apos;s symptoms, digestive strength, body constitution, and lifestyle.</li>
+                <li>The first step in Ayurvedic heart care is Nidan (diagnosis) — a detailed understanding of the patient's symptoms, digestive strength, body constitution, and lifestyle.</li>
                 <li>The doctor reviews existing cardiology reports, current medication, blood pressure and cholesterol history, and any prior cardiac events before forming a treatment plan.</li>
-                <li>Pulse assessment (Nadi Pariksha) is traditionally used alongside modern reports to understand the patient&apos;s current dosha balance and overall vitality.</li>
-                <li>This combined approach — traditional assessment alongside the patient&apos;s existing medical reports — ensures the Ayurvedic plan is grounded in both classical understanding and the patient&apos;s actual clinical picture.</li>
+                <li>Pulse assessment (Nadi Pariksha) is traditionally used alongside modern reports to understand the patient's current dosha balance and overall vitality.</li>
+                <li>This combined approach — traditional assessment alongside the patient's existing medical reports — ensures the Ayurvedic plan is grounded in both classical understanding and the patient's actual clinical picture.</li>
               </ul>
             </div>
 
@@ -106,7 +106,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Where suitable, cleansing therapies are used to help clear Ama (metabolic toxins) that Ayurveda considers a contributing factor in circulatory strain and cholesterol-related imbalance.</li>
-                <li>Panchakarma-based procedures may be recommended based on individual assessment, always adjusted to the patient&apos;s cardiac status and overall strength.</li>
+                <li>Panchakarma-based procedures may be recommended based on individual assessment, always adjusted to the patient's cardiac status and overall strength.</li>
                 <li>Cleansing therapy for heart-related concerns is approached with particular caution, and is only recommended when the doctor determines it is safe and appropriate for the individual patient.</li>
               </ul>
             </div>
@@ -148,7 +148,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Diet guidance follows the classical principle of Pathya-Apathya — recommending foods and habits that support the heart (Pathya) while identifying those that aggravate imbalance (Apathya).</li>
                 <li>Patients are guided toward foods that support healthy circulation and reduce excess Kapha and Ama, along with clear direction on foods to limit or avoid.</li>
                 <li>Meal timing, portion discipline, and avoiding heavy or late-night eating are emphasized, since irregular habits are considered to strain digestive and cardiac balance together.</li>
-                <li>Daily routine guidance (Dinacharya) includes recommendations on sleep timing, gentle physical activity, and stress management suited to the patient&apos;s condition.</li>
+                <li>Daily routine guidance (Dinacharya) includes recommendations on sleep timing, gentle physical activity, and stress management suited to the patient's condition.</li>
               </ul>
             </div>
 
@@ -174,31 +174,31 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>All therapies are adjusted based on the patient&apos;s current cardiac status, and any therapy considered unsuitable for a specific condition is avoided.</li>
+                <li>All therapies are adjusted based on the patient's current cardiac status, and any therapy considered unsuitable for a specific condition is avoided.</li>
                 <li>Patients are always advised to continue their prescribed cardiac medication and regular monitoring alongside Ayurvedic support, not in place of it.</li>
                 <li>Cleansing therapies and certain herbal formulations require careful individual assessment, particularly for patients with a history of cardiac events.</li>
                 <li>Full medical history, including current medication and recent reports, must be shared with the doctor before any treatment begins.</li>
                 <li>Patients experiencing acute chest pain, breathlessness, or any emergency cardiac symptoms should seek immediate medical attention rather than relying on Ayurvedic guidance alone.</li>
-                <li>Any herbal formulation is reviewed for potential interaction with existing cardiac medication before being included in a patient&apos;s treatment plan.</li>
+                <li>Any herbal formulation is reviewed for potential interaction with existing cardiac medication before being included in a patient's treatment plan.</li>
               </ul>
             </div>
 
             {/* Section 10 — Why Patients Choose Balprada */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Patients Choose Balprada&apos;s Methodology-Based Approach
+                Why Patients Choose Balprada's Methodology-Based Approach
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>35 years of experience in Ayurvedic care, rooted in the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.</li>
                 <li>In-house herbal medicines, prepared with attention to classical formulation principles and consistent quality.</li>
-                <li>Doctors trained in classical diagnostic methods, combining traditional assessment with the patient&apos;s existing medical reports.</li>
+                <li>Doctors trained in classical diagnostic methods, combining traditional assessment with the patient's existing medical reports.</li>
                 <li>A peaceful ashram environment suited to patients who benefit from a calm, disciplined setting during their treatment journey.</li>
                 <li>Daily OPD availability, with the ashram and clinic open seven days a week for consultation and follow-up.</li>
                 <li>Free OPD consultation on the 15th of every month, offering an accessible starting point for patients exploring this approach.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 11 — How Cardiac Dosha Imbalance Shows Up */}
@@ -223,11 +223,11 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>While the diagnostic and treatment framework at Balprada follows classical Ayurvedic principles, the care team remains closely attentive to the patient&apos;s modern cardiology reports and test results.</li>
+                <li>While the diagnostic and treatment framework at Balprada follows classical Ayurvedic principles, the care team remains closely attentive to the patient's modern cardiology reports and test results.</li>
                 <li>Blood pressure readings, cholesterol panels, ECG findings, and other relevant reports are reviewed alongside traditional pulse assessment to build a complete picture.</li>
-                <li>This combined approach allows the Ayurvedic plan to be adjusted safely as the patient&apos;s cardiac status is monitored over time by their treating cardiologist.</li>
+                <li>This combined approach allows the Ayurvedic plan to be adjusted safely as the patient's cardiac status is monitored over time by their treating cardiologist.</li>
                 <li>Patients are encouraged to bring updated reports to each follow-up visit, so the Ayurvedic plan can evolve in step with any changes in their cardiac health.</li>
-                <li>This integration reflects Balprada&apos;s broader philosophy — using classical Ayurvedic wisdom to complement, not compete with, modern medical monitoring.</li>
+                <li>This integration reflects Balprada's broader philosophy — using classical Ayurvedic wisdom to complement, not compete with, modern medical monitoring.</li>
               </ul>
             </div>
 
@@ -238,10 +238,10 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The ultimate goal of this methodology is not only symptom management but building the heart&apos;s long-term resilience through sustained balance across Vata, Pitta, and Kapha.</li>
+                <li>The ultimate goal of this methodology is not only symptom management but building the heart's long-term resilience through sustained balance across Vata, Pitta, and Kapha.</li>
                 <li>Patients are guided to view treatment as an ongoing practice — consistent diet, herbal support, and lifestyle discipline — rather than a short course aimed at quick relief.</li>
-                <li>Periodic follow-up allows the care team to reassess dosha balance as the patient&apos;s condition evolves, adjusting herbal formulations and guidance accordingly.</li>
-                <li>Family involvement in understanding dietary changes is encouraged, since shared household eating habits significantly influence a patient&apos;s ability to maintain long-term discipline.</li>
+                <li>Periodic follow-up allows the care team to reassess dosha balance as the patient's condition evolves, adjusting herbal formulations and guidance accordingly.</li>
+                <li>Family involvement in understanding dietary changes is encouraged, since shared household eating habits significantly influence a patient's ability to maintain long-term discipline.</li>
                 <li>Patients are reminded that consistency over time, rather than short bursts of strict adherence, tends to produce the most stable and lasting results within this framework.</li>
               </ul>
             </div>

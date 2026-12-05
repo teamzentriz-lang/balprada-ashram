@@ -93,13 +93,13 @@ export default function BalpradaTehsilBilariHospital() {
                   or supervision.
                 </li>
                 <li>
-                  Balprada Hospital&apos;s positioning within Bilari makes it a
+                  Balprada Hospital's positioning within Bilari makes it a
                   realistic, central access point for patients from across the
                   tehsil, rather than serving only the immediate town
                   population.
                 </li>
                 <li>
-                  The hospital&apos;s Ayurvedic wing is designed with this wider
+                  The hospital's Ayurvedic wing is designed with this wider
                   catchment area in mind — from documentation and follow-up
                   systems to appointment flexibility for patients traveling
                   from outlying villages.
@@ -116,13 +116,13 @@ export default function BalpradaTehsilBilariHospital() {
             {/* Section 3 — Localities Served */}
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Localities and Villages Served by Balprada Hospital&apos;s
+                Localities and Villages Served by Balprada Hospital's
                 Ayurvedic Wing
               </h2>
 
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
-                  Bilari Town – The hospital&apos;s home base, offering the full
+                  Bilari Town – The hospital's home base, offering the full
                   range of Ayurvedic consultation, therapy, and follow-up
                   services.
                 </li>
@@ -144,7 +144,7 @@ export default function BalpradaTehsilBilariHospital() {
                 </li>
                 <li>
                   Other surrounding villages and hamlets within the tehsil –
-                  The hospital&apos;s central location within Bilari makes it a
+                  The hospital's central location within Bilari makes it a
                   practical option for smaller settlements throughout the
                   tehsil that lack any dedicated Ayurvedic facility of their
                   own.
@@ -166,7 +166,7 @@ export default function BalpradaTehsilBilariHospital() {
 
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
-                  Smaller villages within the tehsil typically don&apos;t have
+                  Smaller villages within the tehsil typically don't have
                   the population base to support a dedicated, fully staffed
                   Ayurvedic facility of their own, making a centrally located
                   hospital in Bilari town the practical solution for the wider
@@ -180,7 +180,7 @@ export default function BalpradaTehsilBilariHospital() {
                 </li>
                 <li>
                   It also allows for better continuity of patient records and
-                  follow-up, since a single hospital tracks a patient&apos;s
+                  follow-up, since a single hospital tracks a patient's
                   history over time rather than care being fragmented across
                   multiple informal providers.
                 </li>
@@ -225,17 +225,17 @@ export default function BalpradaTehsilBilariHospital() {
                 </li>
                 <li>
                   Skin, Allergy, and Respiratory Care – Targeted treatment for
-                  conditions common across the region&apos;s environmental and
+                  conditions common across the region's environmental and
                   seasonal patterns.
                 </li>
                 <li>
-                  Women&apos;s and Family Health Support – Ayurvedic guidance
+                  Women's and Family Health Support – Ayurvedic guidance
                   for menstrual health, postnatal recovery, and general family
                   wellness across age groups.
                 </li>
                 <li>
                   Preventive and Seasonal Wellness Programs – Guidance designed
-                  around the tehsil&apos;s seasonal health patterns, helping
+                  around the tehsil's seasonal health patterns, helping
                   patients reduce recurring flare-ups before they start.
                 </li>
               </ul>
@@ -257,7 +257,7 @@ export default function BalpradaTehsilBilariHospital() {
                 </li>
                 <li>
                   Clear documentation – Patient records are maintained
-                  properly so that repeat visits don&apos;t require patients to
+                  properly so that repeat visits don't require patients to
                   repeat their full history each time, saving time for those
                   traveling from further away.
                 </li>
@@ -284,7 +284,7 @@ export default function BalpradaTehsilBilariHospital() {
             {/* Section 7 — Healthcare Landscape */}
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                The Bigger Picture: Ayurveda&apos;s Role in Tehsil Bilari&apos;s
+                The Bigger Picture: Ayurveda's Role in Tehsil Bilari's
                 Healthcare Landscape
               </h2>
 
@@ -296,7 +296,7 @@ export default function BalpradaTehsilBilariHospital() {
                   principles through household traditions.
                 </li>
                 <li>
-                  Balprada Hospital&apos;s role is to formalize this existing
+                  Balprada Hospital's role is to formalize this existing
                   trust into a structured, medically sound treatment system,
                   rather than leaving patients to rely on informal or
                   inconsistent sources.
@@ -311,7 +311,7 @@ export default function BalpradaTehsilBilariHospital() {
                   The hospital also serves as a bridge between traditional and
                   modern healthcare approaches, guiding patients toward
                   conventional medical evaluation when a condition falls
-                  outside Ayurveda&apos;s appropriate scope.
+                  outside Ayurveda's appropriate scope.
                 </li>
                 <li>
                   Over time, this positions Balprada Hospital not just as a
@@ -358,7 +358,7 @@ export default function BalpradaTehsilBilariHospital() {
             {/* Section 9 — Common Health Concerns */}
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Common Health Concerns Across the Tehsil&apos;s Rural and
+                Common Health Concerns Across the Tehsil's Rural and
                 Semi-Urban Population
               </h2>
 
@@ -408,7 +408,7 @@ export default function BalpradaTehsilBilariHospital() {
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
                   For a tehsil covering multiple villages, coordination
-                  between the hospital and patients&apos; local support
+                  between the hospital and patients' local support
                   systems — family members, local health workers, and community
                   networks — plays an important role in sustaining treatment
                   adherence.
@@ -422,7 +422,7 @@ export default function BalpradaTehsilBilariHospital() {
                 </li>
                 <li>
                   Clear, written guidance is provided wherever possible, so
-                  that instructions aren&apos;t lost in translation between the
+                  that instructions aren't lost in translation between the
                   hospital visit and daily life back in the village.
                 </li>
                 <li>
@@ -459,7 +459,7 @@ export default function BalpradaTehsilBilariHospital() {
                   building long-term trust across such a diverse patient base.
                 </li>
                 <li>
-                  The hospital&apos;s role as a central healthcare resource is
+                  The hospital's role as a central healthcare resource is
                   likely to grow in importance as more families across the
                   tehsil seek reliable alternatives to informal or unsupervised
                   treatment options.

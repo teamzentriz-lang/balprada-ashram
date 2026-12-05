@@ -79,7 +79,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <p className="text-gray-700">
-                Choosing the right ayurvedic hospital means looking beyond advertisements and checking real history, real doctors, and real patient experience. Balprada&apos;s 35-year journey, in-house medicine preparation, and ashram-based seva model set it apart from newer, purely commercial ayurvedic clinics. The combination of consultation, medicine, diet, yoga, panchakarma, physiotherapy, and pathology under one roof reduces the need to visit multiple places.
+                Choosing the right ayurvedic hospital means looking beyond advertisements and checking real history, real doctors, and real patient experience. Balprada's 35-year journey, in-house medicine preparation, and ashram-based seva model set it apart from newer, purely commercial ayurvedic clinics. The combination of consultation, medicine, diet, yoga, panchakarma, physiotherapy, and pathology under one roof reduces the need to visit multiple places.
               </p>
             </div>
 
@@ -167,9 +167,9 @@ export default function BalpradaAyurvedicHospital() {
                     Cancer Supportive Care
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Sensitive, supportive ayurvedic care alongside a patient&apos;s primary cancer treatment</li>
+                    <li>Sensitive, supportive ayurvedic care alongside a patient's primary cancer treatment</li>
                     <li>Focus on building strength and supporting recovery through diet and herbal support</li>
-                    <li>Personalized diet guidance suited to the patient&apos;s condition and treatment stage</li>
+                    <li>Personalized diet guidance suited to the patient's condition and treatment stage</li>
                     <li>Emotional and stress support for patients and their families during a difficult phase</li>
                   </ul>
                 </div>
@@ -200,10 +200,10 @@ export default function BalpradaAyurvedicHospital() {
 
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">
-                    Women&apos;s Wellness
+                    Women's Wellness
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Private and sensitive ayurvedic consultation for women&apos;s health concerns</li>
+                    <li>Private and sensitive ayurvedic consultation for women's health concerns</li>
                     <li>Support for hormonal balance through natural medicine and diet</li>
                     <li>Guidance for menstrual health issues</li>
                     <li>Ayurvedic care for general weakness and low energy in women</li>
@@ -220,16 +220,16 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="text-gray-700 mb-4">
-                Balprada&apos;s approach to ayurvedic treatment goes beyond standard clinical practice, focusing on personalized care, quality control, and long-term healing.
+                Balprada's approach to ayurvedic treatment goes beyond standard clinical practice, focusing on personalized care, quality control, and long-term healing.
               </p>
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Every treatment plan begins with a personal consultation rather than a fixed, one-size-fits-all prescription</li>
-                <li>Medicines are prepared in-house, so the quality and sourcing of every herb and formulation stay within Balprada&apos;s own control</li>
+                <li>Medicines are prepared in-house, so the quality and sourcing of every herb and formulation stay within Balprada's own control</li>
                 <li>Diet and lifestyle correction are treated as part of the treatment, not as an afterthought mentioned only in passing</li>
                 <li>The ashram setting removes the noise and rush of a typical hospital corridor, giving patients space to focus on recovery</li>
                 <li>Follow-up is built into the process, so families are not left guessing what to do after the first visit</li>
-                <li>Research remains part of Balprada&apos;s identity, meaning treatment approaches are reviewed and refined rather than static</li>
+                <li>Research remains part of Balprada's identity, meaning treatment approaches are reviewed and refined rather than static</li>
                 <li>The seva-first philosophy means the focus stays on genuine healing and service to the community, alongside patient care</li>
               </ul>
             </div>
@@ -245,7 +245,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <p className="text-gray-700 mb-4">
-                Many patients travel from outside Moradabad and describe the ashram environment as calming during a difficult health journey. Vaidya ji&apos;s personal availability, especially at the Moradabad branch on Sundays, adds a human, approachable touch to the care process.
+                Many patients travel from outside Moradabad and describe the ashram environment as calming during a difficult health journey. Vaidya ji's personal availability, especially at the Moradabad branch on Sundays, adds a human, approachable touch to the care process.
               </p>
 
               <p className="text-gray-700">
@@ -266,7 +266,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li><strong>Panchakarma</strong> — planned according to individual assessment to support cleansing, balance, and recovery</li>
                 <li><strong>Yoga</strong> — combined with ayurveda to build discipline, strength, and calm across body and mind</li>
-                <li><strong>Naturopathy</strong> — working with the body&apos;s own healing capacity through simple, nature-led practices</li>
+                <li><strong>Naturopathy</strong> — working with the body's own healing capacity through simple, nature-led practices</li>
                 <li><strong>Meditation</strong> — guided sessions to support emotional steadiness and restorative rest during the healing journey</li>
                 <li><strong>Physiotherapy</strong> — professional support for safe movement, mobility, and recovery alongside the ayurvedic plan</li>
                 <li><strong>Balprada Pathology Lab</strong> — reliable blood, urine, and diagnostic testing under one roof for a more complete care journey</li>
@@ -297,7 +297,7 @@ export default function BalpradaAyurvedicHospital() {
                   <CheckCircle2 className="text-gray-900 mt-1 shrink-0" size={20} />
                   <div>
                     <p className="font-semibold text-gray-900">Step 2: Ayurvedic Plan</p>
-                    <p className="text-gray-700">Care is planned around Balprada&apos;s own ayurvedic medicines, diet discipline, and lifestyle correction.</p>
+                    <p className="text-gray-700">Care is planned around Balprada's own ayurvedic medicines, diet discipline, and lifestyle correction.</p>
                   </div>
                 </div>
 
@@ -366,7 +366,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="text-gray-700 mb-4">
-                Choosing the right ayurvedic hospital means looking beyond advertisements and checking real history, real doctors, and real patient experience. Balprada&apos;s 35-year journey, in-house medicine preparation, and ashram-based seva model set it apart from newer, purely commercial ayurvedic clinics.
+                Choosing the right ayurvedic hospital means looking beyond advertisements and checking real history, real doctors, and real patient experience. Balprada's 35-year journey, in-house medicine preparation, and ashram-based seva model set it apart from newer, purely commercial ayurvedic clinics.
               </p>
 
               <p className="text-gray-700">

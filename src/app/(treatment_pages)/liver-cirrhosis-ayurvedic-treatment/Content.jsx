@@ -69,7 +69,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Liver cirrhosis is a serious, progressive condition in which healthy liver tissue is gradually replaced by scar tissue, reducing the liver&apos;s ability to function normally.</li>
+                <li>Liver cirrhosis is a serious, progressive condition in which healthy liver tissue is gradually replaced by scar tissue, reducing the liver's ability to function normally.</li>
                 <li>At Balprada Ayurvedic Hospital &amp; Research Center, we offer supportive Ayurvedic care that works alongside modern medical management to help patients cope with symptoms, support liver function, and improve overall quality of life.</li>
                 <li>With 35 years of experience in Ayurveda, in-house herbal medicines, an experienced team of vaidyas, and a peaceful ashram-based environment, Balprada focuses on disciplined, personalized and compassionate care for every patient.</li>
               </ul>
@@ -172,7 +172,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mt-4">
-                Because complications can vary widely, every patient&apos;s care plan at Balprada is reviewed individually, with attention to the exact stage and associated symptoms.
+                Because complications can vary widely, every patient's care plan at Balprada is reviewed individually, with attention to the exact stage and associated symptoms.
               </p>
             </div>
 
@@ -203,7 +203,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-6">
-                At Balprada, Ayurvedic care for liver cirrhosis is planned as supportive, long-term management alongside a patient&apos;s ongoing medical treatment, never as a replacement for it.
+                At Balprada, Ayurvedic care for liver cirrhosis is planned as supportive, long-term management alongside a patient's ongoing medical treatment, never as a replacement for it.
               </p>
 
 
@@ -215,7 +215,7 @@ export default function BalpradaAyurvedicHospital() {
                     1. Detailed Consultation and Assessment
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Our doctors review the patient&apos;s medical history, current reports, medication and stage of liver condition.</li>
+                    <li>Our doctors review the patient's medical history, current reports, medication and stage of liver condition.</li>
                     <li>Assessment includes understanding digestion, appetite, sleep, energy levels and associated symptoms.</li>
                     <li>Reports from pathology or diagnostic tests are considered before suggesting any Ayurvedic support plan.</li>
                     <li>A personalized care plan is prepared rather than a generic, one-size-fits-all protocol.</li>
@@ -229,7 +229,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Balprada prepares its own herbal medicines to maintain consistent quality and dosage.</li>
-                    <li>Formulations are selected based on the patient&apos;s constitution (Prakriti), current symptoms and stage of condition.</li>
+                    <li>Formulations are selected based on the patient's constitution (Prakriti), current symptoms and stage of condition.</li>
                     <li>Medicines are typically aimed at supporting digestion, reducing fluid retention discomfort, and easing associated weakness.</li>
                     <li>All herbal support is given under the supervision of experienced vaidyas and is closely monitored.</li>
                   </ul>
@@ -241,7 +241,7 @@ export default function BalpradaAyurvedicHospital() {
                     3. Diet and Nutrition Guidance
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>A liver-friendly, easily digestible diet plan is suggested based on the individual&apos;s condition.</li>
+                    <li>A liver-friendly, easily digestible diet plan is suggested based on the individual's condition.</li>
                     <li>Emphasis is placed on foods that are light, warm and easy on digestion.</li>
                     <li>Guidance is given on limiting salt intake where fluid retention is a concern.</li>
                     <li>Patients are advised on suitable fruits, vegetables, grains and hydration habits.</li>
@@ -315,7 +315,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mt-4">
-                Herbal recommendations vary from patient to patient and should never be self-administered without a qualified vaidya&apos;s guidance, especially in a condition as serious as cirrhosis.
+                Herbal recommendations vary from patient to patient and should never be self-administered without a qualified vaidya's guidance, especially in a condition as serious as cirrhosis.
               </p>
             </div>
 
@@ -363,7 +363,7 @@ export default function BalpradaAyurvedicHospital() {
             </div>
 
 
-            
+
 
 
             {/* Section 12 — CTA */}

@@ -66,7 +66,7 @@ export default function BalpradaAyurvedicHospital() {
                   For patients in Bilari searching for a genuine ayurvedic chikitsalaya, Balprada Ayurvedic Hospital & Research Center in Moradabad offers this classical approach, backed by modern diagnostic support.
                 </li>
                 <li>
-                  This page explains how Balprada&apos;s chikitsalaya model works, the treatment methodology followed, and what patients from Bilari can expect from consultation to recovery.
+                  This page explains how Balprada's chikitsalaya model works, the treatment methodology followed, and what patients from Bilari can expect from consultation to recovery.
                 </li>
               </ul>
             </div>
@@ -82,7 +82,7 @@ export default function BalpradaAyurvedicHospital() {
                   A proper chikitsalaya follows the classical Ayurvedic framework of Nidan (diagnosis), Chikitsa (treatment), and Pathya (diet/lifestyle regulation) — not medicine alone.
                 </li>
                 <li>
-                  Diagnosis includes assessment of the patient&apos;s Prakriti (body constitution) and current Dosha imbalance (Vata, Pitta, Kapha), alongside modern lab findings where relevant.
+                  Diagnosis includes assessment of the patient's Prakriti (body constitution) and current Dosha imbalance (Vata, Pitta, Kapha), alongside modern lab findings where relevant.
                 </li>
                 <li>
                   Treatment is individualized — the same disease in two different patients may require different formulations based on their constitution and disease stage.
@@ -99,7 +99,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 3 — Balprada's Chikitsalaya Treatment Methodology */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Chikitsalaya Treatment Methodology
+                Balprada's Chikitsalaya Treatment Methodology
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
@@ -119,7 +119,7 @@ export default function BalpradaAyurvedicHospital() {
                   Pathya-Apathya (Diet Regulation): Patients receive a clear list of foods to include and avoid, tailored to their specific condition and Dosha imbalance.
                 </li>
                 <li>
-                  Anuvartan (Follow-Up): Progress is reviewed at set intervals, with the treatment plan adjusted based on the patient&apos;s actual response.
+                  Anuvartan (Follow-Up): Progress is reviewed at set intervals, with the treatment plan adjusted based on the patient's actual response.
                 </li>
               </ul>
             </div>
@@ -143,7 +143,7 @@ export default function BalpradaAyurvedicHospital() {
                       Herbal formulations aimed at supporting kidney function and slowing disease progression.
                     </li>
                     <li>
-                      Strict Pathya (diet) guidance based on the patient&apos;s kidney function level.
+                      Strict Pathya (diet) guidance based on the patient's kidney function level.
                     </li>
                     <li>
                       Regular monitoring through lab tests to track creatinine and related markers.
@@ -228,7 +228,7 @@ export default function BalpradaAyurvedicHospital() {
                       Classical detoxification procedures including Virechana, Basti, and Abhyanga.
                     </li>
                     <li>
-                      Recommended based on the patient&apos;s Dosha imbalance and treatment goals.
+                      Recommended based on the patient's Dosha imbalance and treatment goals.
                     </li>
                     <li>
                       Conducted under physician supervision in a dedicated therapy setup designed for multi-session care.
@@ -263,7 +263,7 @@ export default function BalpradaAyurvedicHospital() {
                   Chronic conditions like kidney and liver disease rarely respond to a single quick treatment — the Nidan-Chikitsa framework is built for sustained, root-cause management.
                 </li>
                 <li>
-                  Dosha-based personalization means treatment isn&apos;t a generic package; it&apos;s adjusted to how the imbalance shows up in each individual patient.
+                  Dosha-based personalization means treatment isn't a generic package; it's adjusted to how the imbalance shows up in each individual patient.
                 </li>
                 <li>
                   Pathya (diet regulation) is treated as equally important to medicine, addressing daily habits that often drive disease progression.
@@ -302,7 +302,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 7 — What Makes Balprada's Chikitsalaya Model Different */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Makes Balprada&apos;s Chikitsalaya Model Different
+                What Makes Balprada's Chikitsalaya Model Different
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
@@ -335,7 +335,7 @@ export default function BalpradaAyurvedicHospital() {
                   Carry previous medical records, prescriptions, and test reports to your first visit.
                 </li>
                 <li>
-                  Be ready to describe your symptoms in detail, including onset and any patterns you&apos;ve noticed, to support accurate Dosha assessment.
+                  Be ready to describe your symptoms in detail, including onset and any patterns you've noticed, to support accurate Dosha assessment.
                 </li>
                 <li>
                   Continue any prescribed allopathic medication unless your primary doctor advises otherwise.
@@ -357,13 +357,13 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>
-                  Formulations are selected based on the patient&apos;s Dosha imbalance, disease stage, and constitution, not a one-size-fits-all herbal mix.
+                  Formulations are selected based on the patient's Dosha imbalance, disease stage, and constitution, not a one-size-fits-all herbal mix.
                 </li>
                 <li>
                   Both classical (Shastriya) preparations and specially formulated combinations are used depending on the condition being treated.
                 </li>
                 <li>
-                  Medicines are prepared and dispensed through the hospital&apos;s own pharmacy, helping ensure consistency in quality and dosage across a patient&apos;s treatment course.
+                  Medicines are prepared and dispensed through the hospital's own pharmacy, helping ensure consistency in quality and dosage across a patient's treatment course.
                 </li>
                 <li>
                   Dosage and duration are adjusted over time based on follow-up assessment rather than fixed for the entire treatment period.
@@ -407,7 +407,7 @@ export default function BalpradaAyurvedicHospital() {
                   Beyond disease-specific Chikitsa, the hospital offers Prakriti-based lifestyle guidance for patients interested in preventive health.
                 </li>
                 <li>
-                  Seasonal routine adjustments (Ritucharya) are sometimes recommended to help patients maintain balance across changing weather, particularly relevant for Bilari&apos;s seasonal climate shifts.
+                  Seasonal routine adjustments (Ritucharya) are sometimes recommended to help patients maintain balance across changing weather, particularly relevant for Bilari's seasonal climate shifts.
                 </li>
                 <li>
                   Patients recovering from a treated condition are often given a maintenance plan to help prevent relapse.
@@ -429,10 +429,10 @@ export default function BalpradaAyurvedicHospital() {
                   &quot;Do I need to fast or prepare specially before my consultation?&quot; — Generally no special preparation is required for the initial consultation; the physician will advise if any specific tests need fasting beforehand.
                 </li>
                 <li>
-                  &quot;Will I be given a large number of medicines?&quot; — Formulations are kept as focused as possible on the patient&apos;s actual imbalance, rather than prescribing an unnecessarily large combination.
+                  &quot;Will I be given a large number of medicines?&quot; — Formulations are kept as focused as possible on the patient's actual imbalance, rather than prescribing an unnecessarily large combination.
                 </li>
                 <li>
-                  &quot;How is progress measured beyond how I feel?&quot; — Alongside the patient&apos;s reported symptoms, lab markers from the in-house pathology lab are used to objectively track improvement.
+                  &quot;How is progress measured beyond how I feel?&quot; — Alongside the patient's reported symptoms, lab markers from the in-house pathology lab are used to objectively track improvement.
                 </li>
                 <li>
                   &quot;Can I bring a family member to the consultation?&quot; — Yes, and it is often encouraged for elderly patients or those with chronic conditions, since family support plays a role in following diet and lifestyle guidance at home.
@@ -443,7 +443,7 @@ export default function BalpradaAyurvedicHospital() {
               </ul>
             </div>
 
-            
+
 
             {/* Section 14 — CTA (kept same structure, updated text to match chikitsalaya context) */}
             <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">

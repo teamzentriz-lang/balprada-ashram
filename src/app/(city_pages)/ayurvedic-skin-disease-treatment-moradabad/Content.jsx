@@ -412,7 +412,7 @@ export default function AyurvedicSkinDiseaseTreatmentInMoradabad() {
                   digestion and overall health.
                 </li>
                 <li>
-                  Balprada&apos;s in-house Ayurvedic medicines are used where
+                  Balprada's in-house Ayurvedic medicines are used where
                   suitable, with attention to quality.
                 </li>
                 <li>
@@ -506,7 +506,7 @@ export default function AyurvedicSkinDiseaseTreatmentInMoradabad() {
                   the elderly or pregnant women unless advised.
                 </li>
                 <li>
-                  Balprada&apos;s panchakarma facility supports cleansing, balance
+                  Balprada's panchakarma facility supports cleansing, balance
                   and recovery under supervision.
                 </li>
               </ul>
@@ -536,7 +536,7 @@ export default function AyurvedicSkinDiseaseTreatmentInMoradabad() {
                   after the main symptoms settle.
                 </li>
                 <li>
-                  They are chosen according to the patient&apos;s age, digestion
+                  They are chosen according to the patient's age, digestion
                   and condition.
                 </li>
               </ul>

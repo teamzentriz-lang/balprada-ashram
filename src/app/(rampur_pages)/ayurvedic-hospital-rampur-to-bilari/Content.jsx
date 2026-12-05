@@ -31,7 +31,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
     },
     {
       q: "Q7. Can I continue my regular medicines?",
-      a: "Yes. Change prescribed medicines only under your treating doctor&apos;s guidance.",
+      a: "Yes. Change prescribed medicines only under your treating doctor's guidance.",
     },
     {
       q: "Q8. Is overnight stay available?",
@@ -90,7 +90,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
                 <li>
                   Many patients are looking for care that goes beyond a short
                   prescription, with time for a proper consultation, a review of
-                  reports and clear guidance on food and routine. Balprada&apos;s
+                  reports and clear guidance on food and routine. Balprada's
                   approach begins with the complete health picture, including
                   symptoms, medical history, current treatment, food habits,
                   sleep, stress and daily routine.
@@ -138,7 +138,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
                     <li>
                       Patients on dialysis or specialist treatment should
                       continue it, and Ayurvedic care is offered only as
-                      supportive care alongside the treating doctor&apos;s plan.
+                      supportive care alongside the treating doctor's plan.
                     </li>
                   </ul>
                 </div>
@@ -187,7 +187,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    4. Cancer Supportive Care and Women&apos;s Wellness
+                    4. Cancer Supportive Care and Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -217,7 +217,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
                   Panchakarma therapies are planned to support cleansing,
                   balance and recovery according to individual assessment, and
                   they are suggested only when the doctor finds them suitable
-                  for the patient&apos;s condition and strength.
+                  for the patient's condition and strength.
                 </li>
                 <li>
                   Yoga and meditation support balance across body, mind and
@@ -389,7 +389,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s Ayurvedic medicines,
+                      Care is planned with Balprada's Ayurvedic medicines,
                       diet discipline and lifestyle correction where suitable,
                       along with clear instructions on timing and duration.
                     </li>
@@ -406,7 +406,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
                       Yoga, naturopathy, Panchakarma, physiotherapy and pathology
                       support may be added to make the care journey more
                       complete, depending on your condition and the
-                      doctor&apos;s advice.
+                      doctor's advice.
                     </li>
                   </ul>
                 </div>
@@ -537,7 +537,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
                   Ayurvedic appointment.
                 </li>
                 <li>
-                  The hospital&apos;s own guidance is that emergencies should go
+                  The hospital's own guidance is that emergencies should go
                   to urgent medical care first, and the team can help with
                   follow-up once the patient is stable.
                 </li>
@@ -551,7 +551,7 @@ export default function BalpradaAyurvedicHospitalRampurToBilari() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s wider ashram identity includes Jansewa, its
+                  Balprada's wider ashram identity includes Jansewa, its
                   community service work, and an Organic Food section with
                   Ayurvedic products such as herbal teas, spices, oils and
                   avaleh. Patients can ask about these products through the

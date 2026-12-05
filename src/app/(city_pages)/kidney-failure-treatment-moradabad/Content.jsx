@@ -92,7 +92,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>35 years of experience guiding patients through chronic and serious kidney conditions since the hospital&apos;s founding in 1991</li>
+                <li>35 years of experience guiding patients through chronic and serious kidney conditions since the hospital's founding in 1991</li>
                 <li>A personal, unhurried consultation process where the doctor reviews history, reports, and current medication in detail</li>
                 <li>In-house, self-prepared herbal medicines that allow consistent quality across every kidney failure treatment plan</li>
                 <li>An on-site pathology lab that supports ongoing monitoring of kidney-related blood and urine markers</li>
@@ -116,7 +116,7 @@ export default function BalpradaAyurvedicHospital() {
                     Detailed Assessment First
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Every case begins with a thorough review of the patient&apos;s symptoms, duration of illness, and any existing diagnosis</li>
+                    <li>Every case begins with a thorough review of the patient's symptoms, duration of illness, and any existing diagnosis</li>
                     <li>Previous reports, scans, and prescriptions are examined carefully before any new suggestion is made</li>
                     <li>The doctor also asks about diet, water intake, sleep, and daily routine, since these directly affect kidney strain</li>
                     <li>Family history and related conditions such as diabetes or high blood pressure are factored into the assessment</li>
@@ -128,8 +128,8 @@ export default function BalpradaAyurvedicHospital() {
                     Ayurvedic Medicine and Diet Correction
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Herbal medicine is prescribed based on the individual patient&apos;s condition rather than a fixed, universal formula</li>
-                    <li>Diet correction focuses on hydration, reduced salt intake, and food choices suited to the patient&apos;s specific stage of kidney function</li>
+                    <li>Herbal medicine is prescribed based on the individual patient's condition rather than a fixed, universal formula</li>
+                    <li>Diet correction focuses on hydration, reduced salt intake, and food choices suited to the patient's specific stage of kidney function</li>
                     <li>Patients are guided on foods and habits to avoid, since certain choices can place unnecessary strain on already weakened kidneys</li>
                     <li>Diabetes and blood pressure management are addressed alongside kidney care when they are contributing factors</li>
                   </ul>
@@ -204,9 +204,9 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Ayurvedic care at Balprada is designed to work alongside, not replace, necessary medical monitoring for serious kidney conditions</li>
                 <li>Patients under dialysis or other medical supervision are encouraged to inform the doctor so ayurvedic support can be planned safely around it</li>
-                <li>The focus is on supporting the body&apos;s overall balance, easing symptoms, and slowing further strain through diet and lifestyle discipline</li>
-                <li>Doctors emphasize that ayurvedic treatment works best as part of an honest, transparent conversation about the patient&apos;s full medical situation</li>
-                <li>This combined approach reflects Balprada&apos;s broader philosophy of treating the whole patient, not only the isolated condition</li>
+                <li>The focus is on supporting the body's overall balance, easing symptoms, and slowing further strain through diet and lifestyle discipline</li>
+                <li>Doctors emphasize that ayurvedic treatment works best as part of an honest, transparent conversation about the patient's full medical situation</li>
+                <li>This combined approach reflects Balprada's broader philosophy of treating the whole patient, not only the isolated condition</li>
               </ul>
             </div>
 
@@ -229,15 +229,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 9 — Legacy */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Legacy in Kidney and Chronic Care
+                Balprada's Legacy in Kidney and Chronic Care
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada was founded in 1991 by Sw. Vaidya Vijay Pal Singh Ji with the object of serving humanity and contributing to a better nation</li>
                 <li>Kidney and liver treatment have remained core focus areas of the hospital since its earliest years</li>
                 <li>Over 35 years, the institution has grown into a complete ayurvedic chikitsalaya with research, herbal wellness, pathology support, and ashram-based care</li>
-                <li>The founder&apos;s seva-first philosophy continues to guide how kidney failure patients are treated — with patience and honesty rather than false promises</li>
-                <li>Today&apos;s doctors carry this legacy forward while drawing on ongoing research to refine kidney failure care approaches</li>
+                <li>The founder's seva-first philosophy continues to guide how kidney failure patients are treated — with patience and honesty rather than false promises</li>
+                <li>Today's doctors carry this legacy forward while drawing on ongoing research to refine kidney failure care approaches</li>
               </ul>
             </div>
 

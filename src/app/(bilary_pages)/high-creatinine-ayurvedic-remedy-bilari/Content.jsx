@@ -86,7 +86,7 @@ export default function HighCreatinineAyurvedicTreatmentInBilari() {
                 <li>
                   Normal values differ with age, sex, muscle mass and the
                   laboratory. Many labs show a range of roughly 0.6 to 1.3 mg/dL,
-                  so your own report range and your doctor&apos;s opinion matter
+                  so your own report range and your doctor's opinion matter
                   more than any general number.
                 </li>
                 <li>
@@ -274,7 +274,7 @@ export default function HighCreatinineAyurvedicTreatmentInBilari() {
                 <li>
                   Herbs traditionally used for urinary and kidney support include
                   Punarnava, Gokshura, Varuna, Pashanbhed and Guduchi. The choice
-                  depends on the patient&apos;s reports, strength and stage, and
+                  depends on the patient's reports, strength and stage, and
                   unsuitable herbs are avoided in weak kidneys.
                 </li>
                 <li>
@@ -373,7 +373,7 @@ export default function HighCreatinineAyurvedicTreatmentInBilari() {
                 <li>
                   Simple breathing practices and meditation can help reduce
                   stress and support blood pressure. Balprada offers yoga and
-                  meditation guidance suited to each patient&apos;s strength and
+                  meditation guidance suited to each patient's strength and
                   condition.
                 </li>
                 <li>
@@ -404,7 +404,7 @@ export default function HighCreatinineAyurvedicTreatmentInBilari() {
                 <li>
                   Naturopathy, physiotherapy, yoga and meditation facilities can
                   support movement, sleep and emotional steadiness. They are
-                  linked to the main plan and adjusted to the patient&apos;s
+                  linked to the main plan and adjusted to the patient's
                   condition.
                 </li>
                 <li>

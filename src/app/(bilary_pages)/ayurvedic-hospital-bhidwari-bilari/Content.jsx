@@ -79,7 +79,7 @@ export default function BalpradaAyurvedicHospital() {
 
             <section className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
-                About Balprada Hospital&apos;s Ayurvedic Care
+                About Balprada Hospital's Ayurvedic Care
               </h2>
 
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
@@ -148,12 +148,12 @@ export default function BalpradaAyurvedicHospital() {
                 </li>
                 <li>
                   Doctor-led diagnosis ensures that therapy matches the
-                  patient&apos;s actual condition.
+                  patient's actual condition.
                 </li>
                 <li>
                   <strong>Continuity of care:</strong> Because the hospital
                   also has broader healthcare capabilities, patients with
-                  health concerns beyond Ayurveda&apos;s scope can be guided
+                  health concerns beyond Ayurveda's scope can be guided
                   appropriately.
                 </li>
                 <li>
@@ -271,7 +271,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Stress, anxiety, and sleep-related concerns.</li>
                 <li>Metabolic issues including weight management challenges.</li>
                 <li>
-                  Women&apos;s health concerns related to menstrual
+                  Women's health concerns related to menstrual
                   irregularities and general hormonal balance.
                 </li>
                 <li>
@@ -284,7 +284,7 @@ export default function BalpradaAyurvedicHospital() {
 
             <section className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
-                The Patient Journey at Balprada Hospital&apos;s Ayurvedic Wing
+                The Patient Journey at Balprada Hospital's Ayurvedic Wing
               </h2>
 
               <ul className="list-disc space-y-5 pl-5 text-gray-700">
@@ -312,7 +312,7 @@ export default function BalpradaAyurvedicHospital() {
                   <strong>Step 2: Personalized Treatment Planning</strong>
                   <ul className="mt-3 list-disc space-y-2 pl-5">
                     <li>
-                      Doctors design a plan based on the patient&apos;s
+                      Doctors design a plan based on the patient's
                       assessment.
                     </li>
                     <li>
@@ -339,7 +339,7 @@ export default function BalpradaAyurvedicHospital() {
                       Progress is reviewed periodically.
                     </li>
                     <li>
-                      The plan is adjusted if the patient&apos;s response calls
+                      The plan is adjusted if the patient's response calls
                       for a change in approach.
                     </li>
                   </ul>
@@ -381,20 +381,20 @@ export default function BalpradaAyurvedicHospital() {
                   therapy rooms rather than makeshift treatment setups.
                 </li>
                 <li>
-                  The hospital&apos;s broader medical presence means Ayurvedic
+                  The hospital's broader medical presence means Ayurvedic
                   patients are not treated in isolation.
                 </li>
                 <li>
-                  If a condition requires evaluation outside Ayurveda&apos;s
+                  If a condition requires evaluation outside Ayurveda's
                   scope, appropriate guidance is provided.
                 </li>
                 <li>
                   Treatment plans are individualized rather than following a
-                  fixed package regardless of the patient&apos;s actual
+                  fixed package regardless of the patient's actual
                   condition.
                 </li>
                 <li>
-                  The hospital&apos;s local presence near Bhidwari makes
+                  The hospital's local presence near Bhidwari makes
                   continuity of care realistic.
                 </li>
                 <li>
@@ -512,7 +512,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
                 <li>
-                  Balprada Hospital&apos;s presence near Bhidwari is not limited
+                  Balprada Hospital's presence near Bhidwari is not limited
                   to one-time treatment.
                 </li>
                 <li>

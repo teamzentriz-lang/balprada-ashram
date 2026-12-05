@@ -39,7 +39,7 @@ export default function BalpradaFattyLiverTreatment() {
     },
     {
       q: "Q9. How do I book an appointment?",
-      a: "Call or WhatsApp 8126364606 for the main branch, or 9410447000 for the Moradabad branch, or use the website&apos;s appointment page.",
+      a: "Call or WhatsApp 8126364606 for the main branch, or 9410447000 for the Moradabad branch, or use the website's appointment page.",
     },
   ];
 
@@ -78,7 +78,7 @@ export default function BalpradaFattyLiverTreatment() {
                 </li>
                 <li>
                   This page explains what fatty liver is, how Ayurveda views
-                  it, what Balprada&apos;s supportive plan includes and how
+                  it, what Balprada's supportive plan includes and how
                   patients from Rampur can reach the hospital.
                 </li>
               </ul>
@@ -105,7 +105,7 @@ export default function BalpradaFattyLiverTreatment() {
                       Doctors often describe it in grades, usually grade 1 to
                       grade 3, based on ultrasound findings, and the grade
                       helps explain how much fat is present but does not tell
-                      the whole story of a person&apos;s health.
+                      the whole story of a person's health.
                     </li>
                     <li>
                       Left unmanaged for years, fatty liver can progress to
@@ -134,7 +134,7 @@ export default function BalpradaFattyLiverTreatment() {
                       individuals.
                     </li>
                     <li>
-                      Balprada&apos;s liver care links liver health with
+                      Balprada's liver care links liver health with
                       weight, sugar balance and daily routine, so the plan
                       often looks at these connected areas together rather than
                       treating the liver in isolation.
@@ -211,7 +211,7 @@ export default function BalpradaFattyLiverTreatment() {
                       sugars properly.
                     </li>
                     <li>
-                      Balprada&apos;s Weak Digestion and Metabolic Imbalance
+                      Balprada's Weak Digestion and Metabolic Imbalance
                       care areas sit next to its fatty liver care for this
                       reason, since food timing, routine and suitable medicines
                       work on the same digestive foundation.
@@ -239,7 +239,7 @@ export default function BalpradaFattyLiverTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       The first step is a consultation in which the doctor
-                      listens to the patient&apos;s symptoms, eating pattern,
+                      listens to the patient's symptoms, eating pattern,
                       daily activity, sleep and family history, and asks about
                       diabetes, thyroid or cholesterol problems.
                     </li>
@@ -350,7 +350,7 @@ export default function BalpradaFattyLiverTreatment() {
                     <li>
                       These facilities work together with consultation and
                       medicines so that care covers body, mind and lifestyle,
-                      as described on the hospital&apos;s facilities page.
+                      as described on the hospital's facilities page.
                     </li>
                   </ul>
                 </div>
@@ -403,7 +403,7 @@ export default function BalpradaFattyLiverTreatment() {
                       the hospital sees as part of the healing environment.
                     </li>
                     <li>
-                      The founder&apos;s vision of seva continues to shape how
+                      The founder's vision of seva continues to shape how
                       patients are received, with careful listening and clear
                       explanation of the care plan.
                     </li>
@@ -450,7 +450,7 @@ export default function BalpradaFattyLiverTreatment() {
                     </li>
                     <li>
                       Families are advised to call before travelling,
-                      especially if they need a specific vaidya&apos;s
+                      especially if they need a specific vaidya's
                       availability.
                     </li>
                   </ul>

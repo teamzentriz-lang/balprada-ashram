@@ -58,7 +58,7 @@ export default function AyurvedicDoctorKanth() {
                   Balprada has served patients since 1991, and it offers
                   consultation, in-house herbal medicines, pathology tests, yoga,
                   naturopathy and panchakarma support, so that the
-                  doctor&apos;s advice is backed by tests, medicines and
+                  doctor's advice is backed by tests, medicines and
                   follow-up.
                 </li>
                 <li>
@@ -125,7 +125,7 @@ export default function AyurvedicDoctorKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    3. The Founder&apos;s Legacy
+                    3. The Founder's Legacy
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -216,7 +216,7 @@ export default function AyurvedicDoctorKanth() {
                     <li>
                       The plan may include Ayurvedic medicines, diet guidance,
                       lifestyle correction and supportive therapies, and it is
-                      adjusted to the patient&apos;s age, strength and overall
+                      adjusted to the patient's age, strength and overall
                       condition.
                     </li>
                     <li>
@@ -236,7 +236,7 @@ export default function AyurvedicDoctorKanth() {
                     <li>
                       Regular follow-up lets the doctor review reports, symptoms,
                       diet and response to medicines, and change the guidance
-                      when the patient&apos;s needs change.
+                      when the patient's needs change.
                     </li>
                   </ul>
                 </div>
@@ -298,7 +298,7 @@ export default function AyurvedicDoctorKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                     <li>
                       Patients should tell their oncologist about every herb or
@@ -345,12 +345,12 @@ export default function AyurvedicDoctorKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Women&apos;s health needs privacy, careful listening and
+                      Women's health needs privacy, careful listening and
                       individualised guidance, so the doctor offers sensitive
                       care for hormonal balance, menstrual health, weakness and
                       maternal wellness.
@@ -467,7 +467,7 @@ export default function AyurvedicDoctorKanth() {
                     </li>
                     <li>
                       All three run alongside the Ayurvedic consultation and are
-                      coordinated with the patient&apos;s overall treatment plan.
+                      coordinated with the patient's overall treatment plan.
                     </li>
                   </ul>
                 </div>
@@ -534,7 +534,7 @@ export default function AyurvedicDoctorKanth() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Following the Doctor&apos;s Advice at Home
+                Following the Doctor's Advice at Home
               </h2>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -563,7 +563,7 @@ export default function AyurvedicDoctorKanth() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Signs That Need a Doctor&apos;s Attention
+                Signs That Need a Doctor's Attention
               </h2>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">

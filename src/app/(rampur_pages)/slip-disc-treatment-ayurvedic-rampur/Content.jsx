@@ -71,7 +71,7 @@ export default function BalpradaSlipDiscTreatment() {
                   Our care for back and disc problems is supportive and
                   personalised. It combines consultation, in-house Ayurvedic
                   medicines, diet guidance, therapy and movement support, and
-                  it is always planned with your spine doctor&apos;s advice in
+                  it is always planned with your spine doctor's advice in
                   mind.
                 </li>
                 <li>
@@ -91,7 +91,7 @@ export default function BalpradaSlipDiscTreatment() {
                 <li>
                   A slip disc needs proper diagnosis, usually with examination
                   and an MRI or other scan, so Ayurveda should never replace a
-                  spine specialist&apos;s assessment or any surgery that has
+                  spine specialist's assessment or any surgery that has
                   been advised.
                 </li>
                 <li>
@@ -348,7 +348,7 @@ export default function BalpradaSlipDiscTreatment() {
                       <ul className="list-disc space-y-3 pl-5">
                         <li>
                           Naturopathy uses simple, nature-led practices and
-                          supportive routines that work with the body&apos;s
+                          supportive routines that work with the body's
                           natural healing capacity and fit comfortably with a
                           recovery plan.
                         </li>
@@ -399,7 +399,7 @@ export default function BalpradaSlipDiscTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and suitable therapy, while
                       respecting the advice of your spine specialist or
                       physiotherapist.

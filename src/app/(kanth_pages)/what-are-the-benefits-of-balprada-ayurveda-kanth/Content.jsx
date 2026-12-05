@@ -65,7 +65,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
                       The benefits described here are benefits of the way care is
                       planned and delivered at Balprada Ayurvedic Hospital &amp;
                       Research Center, and individual results always depend on
-                      the condition, its stage, the patient&apos;s discipline and
+                      the condition, its stage, the patient's discipline and
                       regular follow-up.
                     </li>
                   </ul>
@@ -154,7 +154,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
                     <li>
                       Kidney and urinary care covers kidney failure, kidney
                       stones, swelling and diabetes-linked kidney concerns, with
-                      lifestyle guidance built around the patient&apos;s reports.
+                      lifestyle guidance built around the patient's reports.
                     </li>
                     <li>
                       Liver and digestive care covers fatty liver, jaundice and
@@ -168,7 +168,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
                       specialist.
                     </li>
                     <li>
-                      Heart, blood pressure, diabetes, thyroid and women&apos;s
+                      Heart, blood pressure, diabetes, thyroid and women's
                       wellness care are also available, so a family can often
                       find guidance for several concerns in one place.
                     </li>
@@ -251,7 +251,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple, nature-led practices, detox
                       support and lifestyle correction that patients can continue
                       at home.
@@ -430,7 +430,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
                 <li>
                   Progress is reviewed regularly so that guidance stays practical
                   and responsible, and the plan can be adjusted according to the
-                  patient&apos;s response.
+                  patient's response.
                 </li>
                 <li>
                   Regular review keeps patients disciplined with medicines, food
@@ -513,7 +513,7 @@ export default function BenefitsOfBalpradaAyurvedaKanth() {
                     <li>
                       Patients who need supportive care for strength, diet,
                       energy and emotional balance, planned sensitively and
-                      honestly with their specialist&apos;s treatment kept in
+                      honestly with their specialist's treatment kept in
                       place.
                     </li>
                   </ul>

@@ -11,7 +11,7 @@ export default function BalpradaKidneyFailureTreatment() {
     },
     {
       q: "Q2. Do I have to stop dialysis or my current medicines?",
-      a: "No. Never stop dialysis or prescribed medicines without your treating doctor&apos;s advice.",
+      a: "No. Never stop dialysis or prescribed medicines without your treating doctor's advice.",
     },
     {
       q: "Q3. Does Balprada have a clinic in Rampur?",
@@ -240,8 +240,8 @@ export default function BalpradaKidneyFailureTreatment() {
                   and organised way.
                 </li>
                 <li>
-                  Each patient&apos;s plan is reviewed again and again, because
-                  kidney patients&apos; needs can change as reports and symptoms
+                  Each patient's plan is reviewed again and again, because
+                  kidney patients' needs can change as reports and symptoms
                   change.
                 </li>
               </ul>
@@ -353,7 +353,7 @@ export default function BalpradaKidneyFailureTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic medicines,
+                      Care is planned using Balprada's Ayurvedic medicines,
                       diet discipline and lifestyle correction where suitable.
                     </li>
                     <li>
@@ -375,7 +375,7 @@ export default function BalpradaKidneyFailureTreatment() {
                     </li>
                     <li>
                       Panchakarma is never applied blindly. It is considered
-                      only after assessment of the patient&apos;s strength and
+                      only after assessment of the patient's strength and
                       overall condition.
                     </li>
                   </ul>
@@ -503,7 +503,7 @@ export default function BalpradaKidneyFailureTreatment() {
                     </li>
                     <li>
                       Naturopathy offers simple, nature-led routines that work
-                      with the body&apos;s natural healing capacity.
+                      with the body's natural healing capacity.
                     </li>
                   </ul>
                 </div>

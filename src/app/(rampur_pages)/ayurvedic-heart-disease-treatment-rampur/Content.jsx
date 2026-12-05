@@ -11,7 +11,7 @@ export default function BalpradaHeartDiseaseTreatment() {
     },
     {
       q: "Q2. Should I stop my heart medicines?",
-      a: "Never. Stopping heart medicines or blood thinners without your cardiologist&apos;s advice can be dangerous.",
+      a: "Never. Stopping heart medicines or blood thinners without your cardiologist's advice can be dangerous.",
     },
     {
       q: "Q3. What heart-related support does Balprada offer?",
@@ -64,7 +64,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                 <li>
                   Heart disease affects millions of families across Uttar
                   Pradesh, and many people in Rampur look for gentle Ayurvedic
-                  support that can work alongside their cardiologist&apos;s
+                  support that can work alongside their cardiologist's
                   treatment and help them live with more discipline, strength
                   and calm.
                 </li>
@@ -78,7 +78,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                   Our care is supportive and personalised. It combines
                   consultation, in-house Ayurvedic medicines, diet guidance,
                   yoga and regular follow-up, and it is always planned with
-                  your cardiologist&apos;s advice in mind.
+                  your cardiologist's advice in mind.
                 </li>
                 <li>
                   This page explains how heart disease develops, which warning
@@ -287,7 +287,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                       build the calm that long-term heart care needs.
                     </li>
                     <li>
-                      Balprada&apos;s founder emphasised positivity as part of
+                      Balprada's founder emphasised positivity as part of
                       recovery, and our team supports patients and families
                       with patience, encouragement and hope.
                     </li>
@@ -312,7 +312,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                     </li>
                     <li>
                       Never stop or change heart medicines, blood thinners or
-                      blood pressure tablets without your cardiologist&apos;s
+                      blood pressure tablets without your cardiologist's
                       advice, even if you feel better.
                     </li>
                     <li>
@@ -401,7 +401,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, while respecting every instruction from your
                       cardiologist.
@@ -539,7 +539,7 @@ export default function BalpradaHeartDiseaseTreatment() {
                     <li>
                       Gentle yoga and guided meditation build calm and
                       discipline, while naturopathy offers simple, nature-led
-                      routines that work with the body&apos;s natural healing
+                      routines that work with the body's natural healing
                       capacity.
                     </li>
                   </ul>

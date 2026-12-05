@@ -50,7 +50,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
       <section className="px-6 py-16">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
           <div className="order-1 flex-1">
-            
+
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
@@ -83,7 +83,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  This page focuses on the doctor&apos;s consultation for diabetes
+                  This page focuses on the doctor's consultation for diabetes
                   at Balprada Ayurvedic Hospital &amp; Research Center, and on how
                   to prepare for it.
                 </li>
@@ -100,7 +100,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                The Doctor&apos;s Role in Diabetes Care at Balprada
+                The Doctor's Role in Diabetes Care at Balprada
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -155,7 +155,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
               </ul>
             </section>
 
-            
+
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Working Alongside Your Prescribed Care
@@ -526,7 +526,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Open the Book Appointment page on balpradaindia.com and enter
-                  the patient&apos;s details.
+                  the patient's details.
                 </li>
                 <li>
                   Choose a Preferred Branch, then select Diabetes &amp; Thyroid
@@ -548,7 +548,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch.
+                  with the patient's name, concern and preferred branch.
                 </li>
                 <li>
                   Call{" "}
@@ -599,7 +599,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>
@@ -640,7 +640,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
                   food and routine guidance.
                 </li>
                 <li>
-                  Shared meals that follow the doctor&apos;s food advice make
+                  Shared meals that follow the doctor's food advice make
                   daily discipline easier for the patient.
                 </li>
                 <li>
@@ -728,7 +728,7 @@ export default function AyurvedicDoctorNearMeForDiabetes() {
                   you are travelling from far.
                 </li>
                 <li>
-                  Confirm the date, branch and doctor&apos;s availability by phone
+                  Confirm the date, branch and doctor's availability by phone
                   before you leave home.
                 </li>
               </ul>

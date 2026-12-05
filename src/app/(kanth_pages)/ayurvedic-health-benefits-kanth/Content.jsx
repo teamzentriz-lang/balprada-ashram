@@ -145,7 +145,7 @@ export default function AyurvedicHealthBenefitsKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s own insights describe food discipline as an
+                  Balprada's own insights describe food discipline as an
                   important part of chronic health care, especially for kidney
                   and liver concerns.
                 </li>
@@ -278,7 +278,7 @@ export default function AyurvedicHealthBenefitsKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Naturopathy works with the body&apos;s natural healing
+                  Naturopathy works with the body's natural healing
                   capacity through simple, nature-led practices and supportive
                   routines.
                 </li>
@@ -316,7 +316,7 @@ export default function AyurvedicHealthBenefitsKanth() {
                   more consistently.
                 </li>
                 <li>
-                  The founder&apos;s belief, shared on the website, is that
+                  The founder's belief, shared on the website, is that
                   staying positive gives courage to face difficult circumstances.
                 </li>
               </ul>
@@ -381,7 +381,7 @@ export default function AyurvedicHealthBenefitsKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition, and the
+                  Follow-up depends on the patient's condition, and the
                   team may review reports, symptoms, food routine and medicine
                   response over time.
                 </li>
@@ -423,7 +423,7 @@ export default function AyurvedicHealthBenefitsKanth() {
                   hyperthyroidism.
                 </li>
                 <li>
-                  Women&apos;s wellness, including hormonal balance, menstrual
+                  Women's wellness, including hormonal balance, menstrual
                   health and weakness.
                 </li>
                 <li>
@@ -445,7 +445,7 @@ export default function AyurvedicHealthBenefitsKanth() {
                   the concern, history, reports and current medication.
                 </li>
                 <li>
-                  An Ayurvedic plan follows, built around Balprada&apos;s
+                  An Ayurvedic plan follows, built around Balprada's
                   medicines, diet discipline and lifestyle correction where
                   suitable.
                 </li>
@@ -455,7 +455,7 @@ export default function AyurvedicHealthBenefitsKanth() {
                 </li>
                 <li>
                   Follow-up closes the loop, so the team can observe progress and
-                  adjust guidance as the patient&apos;s needs change.
+                  adjust guidance as the patient's needs change.
                 </li>
                 <li>
                   Each step supports the next, which is why the benefits come
@@ -544,7 +544,7 @@ export default function AyurvedicHealthBenefitsKanth() {
                   outcome is guaranteed.
                 </li>
                 <li>
-                  Benefits depend on the condition, its stage, the patient&apos;s
+                  Benefits depend on the condition, its stage, the patient's
                   age and how consistently the advice is followed.
                 </li>
                 <li>

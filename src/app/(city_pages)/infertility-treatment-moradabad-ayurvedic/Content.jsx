@@ -315,7 +315,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                   cycle health and the findings from reports.
                 </li>
                 <li>
-                  Balprada&apos;s in-house Ayurvedic medicines are used where
+                  Balprada's in-house Ayurvedic medicines are used where
                   suitable, with attention to quality.
                 </li>
                 <li>
@@ -385,7 +385,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                   regularity, hormonal balance and reproductive health.
                 </li>
                 <li>
-                  Medicines differ for women and men, and for each patient&apos;s
+                  Medicines differ for women and men, and for each patient's
                   dosha pattern, so there is no single remedy for all.
                 </li>
                 <li>
@@ -402,7 +402,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Ayurveda describes preparatory cleansing, such as virechana and
-                  basti, to improve the body&apos;s readiness before nourishing
+                  basti, to improve the body's readiness before nourishing
                   treatment.
                 </li>
                 <li>
@@ -411,7 +411,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                   who may already be pregnant.
                 </li>
                 <li>
-                  Balprada&apos;s panchakarma facility supports cleansing, balance
+                  Balprada's panchakarma facility supports cleansing, balance
                   and recovery under supervision.
                 </li>
               </ul>
@@ -427,7 +427,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                 </li>
                 <li>
                   Vajikarana is the Ayurvedic branch dealing with reproductive
-                  health and vitality, used here according to the patient&apos;s
+                  health and vitality, used here according to the patient's
                   need and suitability.
                 </li>
                 <li>
@@ -453,7 +453,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Women&apos;s Health and Hormonal Balance
+                Women's Health and Hormonal Balance
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -481,7 +481,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                   cycles.
                 </li>
                 <li>
-                  Balprada&apos;s treatments for thyroid, diabetes and women&apos;s
+                  Balprada's treatments for thyroid, diabetes and women's
                   wellness can support the wider picture.
                 </li>
               </ul>
@@ -493,7 +493,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Anaemia, tiredness and poor nourishment may lower the
-                  body&apos;s readiness for pregnancy.
+                  body's readiness for pregnancy.
                 </li>
                 <li>
                   Diet guidance and strengthening care are included in the plan.
@@ -503,7 +503,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Men&apos;s Reproductive Health
+                Men's Reproductive Health
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -568,7 +568,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
                   moderation, as advised.
                 </li>
                 <li>
-                  Milk and dry fruits as suited to the patient&apos;s digestion.
+                  Milk and dry fruits as suited to the patient's digestion.
                 </li>
                 <li>Plenty of water and regular meal timings.</li>
               </ul>
@@ -649,7 +649,7 @@ export default function AyurvedicInfertilityTreatmentInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>Smoking, alcohol and tobacco in any form.</li>
                 <li>
-                  Taking unlabelled herbal or hormone products on someone&apos;s
+                  Taking unlabelled herbal or hormone products on someone's
                   advice without a doctor.
                 </li>
                 <li>

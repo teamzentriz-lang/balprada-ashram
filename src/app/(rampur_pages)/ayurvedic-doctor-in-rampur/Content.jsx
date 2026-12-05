@@ -7,7 +7,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
   const faqs = [
     {
       q: "Q1. Who is the best Ayurvedic doctor in Rampur for chronic diseases?",
-      a: "Balprada&apos;s experienced vaidyas have supported patients with chronic concerns since 1991. Consult the doctor with your reports for a personalised plan.",
+      a: "Balprada's experienced vaidyas have supported patients with chronic concerns since 1991. Consult the doctor with your reports for a personalised plan.",
     },
     {
       q: "Q2. Does Balprada have a clinic in Rampur?",
@@ -15,7 +15,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
     },
     {
       q: "Q3. Which conditions can I consult for?",
-      a: "Kidney, liver, cancer support, heart, diabetes, thyroid and women&apos;s health concerns.",
+      a: "Kidney, liver, cancer support, heart, diabetes, thyroid and women's health concerns.",
     },
     {
       q: "Q4. Is the first consultation free?",
@@ -117,7 +117,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
                       pathology, yoga, naturopathy and ashram-based care.
                     </li>
                     <li>
-                      Our vaidyas follow the founder&apos;s guiding thought:
+                      Our vaidyas follow the founder's guiding thought:
                       positivity gives patients the courage to face difficult
                       circumstances.
                     </li>
@@ -302,7 +302,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
                 </li>
                 <li>
                   Therapies such as panchakarma, yoga and naturopathy are
-                  suggested only when they suit the patient&apos;s condition
+                  suggested only when they suit the patient's condition
                   and strength.
                 </li>
                 <li>
@@ -394,7 +394,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
                     </li>
                     <li>
                       Strength and recovery support, diet guidance and stress
-                      support are offered alongside the patient&apos;s primary
+                      support are offered alongside the patient's primary
                       oncology treatment, not as a replacement for it.
                     </li>
                   </ul>
@@ -434,7 +434,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Health
+                    6. Women's Health
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
@@ -475,7 +475,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      You receive a plan built around Balprada&apos;s Ayurvedic
+                      You receive a plan built around Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable.
                     </li>
@@ -529,7 +529,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
                 </li>
                 <li>
                   <span className="font-semibold">Naturopathy:</span> simple,
-                  nature-led routines work with the body&apos;s natural
+                  nature-led routines work with the body's natural
                   healing capacity.
                 </li>
                 <li>
@@ -561,7 +561,7 @@ export default function BalpradaAyurvedicDoctorRampur() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s doctors review your latest reports, scans and
+                  Balprada's doctors review your latest reports, scans and
                   prescriptions so that Ayurvedic care is planned with a clear
                   picture of your current health.
                 </li>

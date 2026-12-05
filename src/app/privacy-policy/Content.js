@@ -120,10 +120,10 @@ export default function PrivacyPolicyContent() {
       </section>
 
       <section className="mb-8">
-        <h2 className="text-xl font-extrabold mb-3">8. Children&apos;s Privacy</h2>
+        <h2 className="text-xl font-extrabold mb-3">8. Children's Privacy</h2>
         <p>
           Our website and services are not directed at children under 18 without parental or guardian
-          involvement. If a minor&apos;s information is collected, it is done so with the consent and
+          involvement. If a minor's information is collected, it is done so with the consent and
           involvement of a parent or guardian, particularly in the context of medical treatment.
         </p>
       </section>

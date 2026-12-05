@@ -139,7 +139,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                       Balprada offers Ayurvedic consultation and lifestyle care
                       for kidney function, swelling, kidney stones and
                       diabetes-linked kidney concerns, and each plan is built
-                      around the patient&apos;s own reports, history and current
+                      around the patient's own reports, history and current
                       medication.
                     </li>
                     <li>
@@ -193,7 +193,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                       Balprada provides sensitive Ayurvedic supportive care for
                       strength, diet, energy and emotional balance during serious
                       illness, offered alongside and never in place of the main
-                      treatment advised by the patient&apos;s cancer specialist.
+                      treatment advised by the patient's cancer specialist.
                     </li>
                     <li>
                       Strength and recovery support, diet guidance and stress
@@ -225,7 +225,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                       Personalized support for blood sugar, thyroid function,
                       energy, weight and metabolic balance is available for
                       diabetes, hypothyroidism and hyperthyroidism, based on the
-                      patient&apos;s reports and daily routine.
+                      patient's reports and daily routine.
                     </li>
                     <li>
                       Patients on regular allopathic medicines for these
@@ -238,7 +238,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -246,7 +246,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                       Private, sensitive and personalized Ayurvedic care is
                       available for hormonal balance, menstrual health and
                       general weakness, with enough time given to understand each
-                      woman&apos;s symptoms and routine.
+                      woman's symptoms and routine.
                     </li>
                     <li>
                       Care plans combine suitable herbal medicines, nourishing
@@ -285,7 +285,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction
                       wherever suitable, and the plan is explained clearly to the
                       patient and family.
@@ -358,7 +358,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                       healing journey.
                     </li>
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple, nature-led practices and
                       supportive routines that fit easily into daily life after
                       the patient returns home.
@@ -424,7 +424,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                     <li>
                       Food guidance is treated as part of treatment, with simple
                       advice on what to eat, what to reduce and when to eat,
-                      based on the patient&apos;s condition and local food habits
+                      based on the patient's condition and local food habits
                       in Kanth and nearby villages.
                     </li>
                     <li>
@@ -547,7 +547,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Every plan begins with understanding the patient&apos;s
+                  Every plan begins with understanding the patient's
                   history, reports and current medication, so that Ayurvedic
                   medicines are suggested responsibly and do not clash with
                   treatment already running.
@@ -592,7 +592,7 @@ export default function BalpradaAyurvedicTreatmentKanth() {
                         <a href="tel:8126364606" className="hover:underline">
                           8126364606
                         </a>{" "}
-                        to book an appointment, ask about the doctor&apos;s
+                        to book an appointment, ask about the doctor's
                         availability or find out what to carry for the first
                         visit.
                       </li>

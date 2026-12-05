@@ -94,7 +94,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Heart disease refers to a range of conditions affecting the heart&apos;s structure and function, including blocked arteries, irregular heart rhythm, and weakened heart muscle.</li>
+                <li>Heart disease refers to a range of conditions affecting the heart's structure and function, including blocked arteries, irregular heart rhythm, and weakened heart muscle.</li>
                 <li>It often develops gradually over years, influenced by lifestyle, genetics, and underlying conditions like diabetes or high blood pressure.</li>
                 <li>Risk factors can build silently, making regular health checks important even without obvious symptoms.</li>
                 <li>Heart disease remains one of the leading health concerns worldwide, closely linked to modern lifestyle patterns.</li>
@@ -159,7 +159,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Diet and lifestyle correction are considered central to supporting long-term cardiovascular wellness.</li>
                 <li>Herbal formulations used in Ayurvedic practice are traditionally associated with supporting healthy circulation and stress balance.</li>
                 <li>Ayurvedic guidance can complement conventional cardiac treatment by addressing contributing lifestyle factors such as diet, weight, and stress.</li>
-                <li>This approach is intended to work alongside a cardiologist&apos;s care, not as a substitute for prescribed heart medication or emergency treatment.</li>
+                <li>This approach is intended to work alongside a cardiologist's care, not as a substitute for prescribed heart medication or emergency treatment.</li>
                 <li>Patients are always encouraged to continue their prescribed cardiac treatment and inform their doctor about any supportive Ayurvedic care they pursue.</li>
                 <li>Many patients find that combining medical treatment with structured lifestyle guidance helps them feel more actively involved in their own recovery.</li>
               </ul>
@@ -169,7 +169,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 6 — Ayurveda's View of Preventive Heart Care */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Ayurveda&apos;s View of Preventive Heart Care
+                Ayurveda's View of Preventive Heart Care
               </h2>
 
 
@@ -186,16 +186,16 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 7 — Balprada's Approach to Heart-Related Care */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Heart-Related Care
+                Balprada's Approach to Heart-Related Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient&apos;s cardiac history, current medications, and specific concerns before suggesting a supportive care plan.</li>
+                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient's cardiac history, current medications, and specific concerns before suggesting a supportive care plan.</li>
                 <li><strong>Personalized Guidance:</strong> Diet, routine, and lifestyle correction are tailored to the individual, considering their existing cardiac treatment.</li>
                 <li><strong>Blood Pressure and Diabetes Support:</strong> Since these conditions closely affect heart health, guidance often addresses them together rather than in isolation.</li>
                 <li><strong>Stress Management Support:</strong> Techniques for reducing stress are offered, recognizing the strong link between chronic stress and heart health.</li>
-                <li><strong>Pathology Support:</strong> Balprada&apos;s in-house pathology lab helps track relevant health parameters to support ongoing monitoring.</li>
+                <li><strong>Pathology Support:</strong> Balprada's in-house pathology lab helps track relevant health parameters to support ongoing monitoring.</li>
                 <li><strong>Regular Follow-Up:</strong> Ongoing follow-up visits allow the team to observe progress and adjust guidance appropriately.</li>
               </ul>
             </div>
@@ -214,7 +214,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Ashwagandha (Withania somnifera):</strong> Commonly used for stress support, which is closely linked to overall cardiovascular wellbeing.</li>
                 <li><strong>Punarnava (Boerhavia diffusa):</strong> Referenced for supporting fluid balance, which can be relevant in certain heart-related concerns.</li>
                 <li><strong>Brahmi (Bacopa monnieri):</strong> Traditionally associated with calming the nervous system and supporting stress resilience.</li>
-                <li>Balprada&apos;s in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation and review of existing cardiac treatment.</li>
+                <li>Balprada's in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation and review of existing cardiac treatment.</li>
               </ul>
             </div>
 
@@ -250,7 +250,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Yoga:</strong> Structured sessions that support balance across body, breath, and mind, relevant to stress and lifestyle management.</li>
                 <li><strong>Meditation:</strong> Guided sessions to support emotional steadiness and reduce stress-related strain on the heart.</li>
-                <li><strong>Naturopathy:</strong> Nature-based practices aligned with the body&apos;s overall wellness goals.</li>
+                <li><strong>Naturopathy:</strong> Nature-based practices aligned with the body's overall wellness goals.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support for relevant blood parameters linked to heart health monitoring.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported by naturally grown food options as part of the overall care approach.</li>
                 <li><strong>Ashram Environment:</strong> A calm, disciplined setting that supports patients following a structured, long-term lifestyle correction plan.</li>
@@ -268,7 +268,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Diabetes management is often addressed alongside heart-related guidance, given the close connection between the two.</li>
                 <li>Blood pressure monitoring and lifestyle correction are emphasized as part of a comprehensive supportive care plan.</li>
-                <li>Weight management guidance considers the patient&apos;s overall metabolic health, not just cardiovascular risk alone.</li>
+                <li>Weight management guidance considers the patient's overall metabolic health, not just cardiovascular risk alone.</li>
                 <li>Thyroid imbalances, when present, are also considered, since they can influence heart rate and overall cardiovascular function.</li>
                 <li>A connected approach to these related conditions is intended to support more meaningful long-term outcomes than addressing heart health in isolation.</li>
               </ul>
@@ -283,10 +283,10 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurvedic supportive care should always be discussed with the patient&apos;s treating cardiologist to avoid any interactions with prescribed medication.</li>
-                <li>Balprada&apos;s role is to support lifestyle correction and overall wellbeing, not to diagnose or treat acute cardiac emergencies.</li>
+                <li>Ayurvedic supportive care should always be discussed with the patient's treating cardiologist to avoid any interactions with prescribed medication.</li>
+                <li>Balprada's role is to support lifestyle correction and overall wellbeing, not to diagnose or treat acute cardiac emergencies.</li>
                 <li>Patients should never discontinue or delay prescribed heart medication in favor of supportive care alone.</li>
-                <li>Any new or worsening symptoms should be reported promptly to the patient&apos;s primary medical team.</li>
+                <li>Any new or worsening symptoms should be reported promptly to the patient's primary medical team.</li>
                 <li>Supportive Ayurvedic care works best as a complement to, not a substitute for, evidence-based cardiac treatment.</li>
               </ul>
             </div>
@@ -301,7 +301,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>35 years of experience in Ayurvedic care, built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.</li>
-                <li>Experienced doctors who take time to understand each patient&apos;s cardiac history and current treatment.</li>
+                <li>Experienced doctors who take time to understand each patient's cardiac history and current treatment.</li>
                 <li>In-house preparation of herbal medicines to maintain consistency and quality.</li>
                 <li>A combination of consultation, medicine, diet guidance, yoga, and stress support for a more complete care journey.</li>
                 <li>Two accessible branches serving patients from Moradabad and surrounding areas.</li>
@@ -311,7 +311,7 @@ export default function BalpradaAyurvedicHospital() {
             </div>
 
 
-            
+
 
 
             {/* Section 15 — CTA */}

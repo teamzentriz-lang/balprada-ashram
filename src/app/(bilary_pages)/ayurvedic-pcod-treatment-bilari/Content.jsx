@@ -365,7 +365,7 @@ export default function PCODAyurvedicTreatmentInBilari() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Balprada offers yoga and meditation guidance suited to each
-                  patient&apos;s strength and condition. Gentle practices such as
+                  patient's strength and condition. Gentle practices such as
                   Surya Namaskar, Bhujangasana, Baddha Konasana and Setu
                   Bandhasana are traditionally helpful, when done as advised.
                 </li>

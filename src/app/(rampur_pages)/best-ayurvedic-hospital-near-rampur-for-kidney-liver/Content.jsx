@@ -292,7 +292,7 @@ export default function BalpradaAyurvedicHospitalKidneyLiverCare() {
                     <li>
                       The team looks at the links between liver health, weight,
                       blood sugar and daily routine, so the plan supports the
-                      patient&apos;s wider metabolic balance rather than a single
+                      patient's wider metabolic balance rather than a single
                       organ.
                     </li>
                   </ul>
@@ -351,9 +351,9 @@ export default function BalpradaAyurvedicHospitalKidneyLiverCare() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, and each plan is adjusted to the patient&apos;s
+                      suitable, and each plan is adjusted to the patient's
                       age, strength and overall condition.
                     </li>
                   </ul>
@@ -457,7 +457,7 @@ export default function BalpradaAyurvedicHospitalKidneyLiverCare() {
                 </li>
                 <li>
                   Gentle walking, yoga and breathing practice are included where
-                  the patient&apos;s strength allows, because steady routine
+                  the patient's strength allows, because steady routine
                   supports digestion, energy and calm.
                 </li>
               </ul>

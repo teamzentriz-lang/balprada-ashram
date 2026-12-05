@@ -164,7 +164,7 @@ export default function BalpradaLiverCareAyurvedic() {
                     </li>
                     <li>
                       Many of these signs also occur in other conditions, so
-                      liver function tests, an ultrasound and a doctor&apos;s
+                      liver function tests, an ultrasound and a doctor's
                       examination are far more reliable than guessing from
                       symptoms alone.
                     </li>
@@ -344,7 +344,7 @@ export default function BalpradaLiverCareAyurvedic() {
                     <li>
                       Jaundice recovery depends on assessment, diet discipline
                       and monitored care. Patients are asked to follow the
-                      doctor&apos;s food and rest advice carefully and to repeat
+                      doctor's food and rest advice carefully and to repeat
                       tests when advised.
                     </li>
                     <li>
@@ -362,7 +362,7 @@ export default function BalpradaLiverCareAyurvedic() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s yoga programme includes breath and posture
+                      Balprada's yoga programme includes breath and posture
                       practice, routine building and stress support, and it is
                       coordinated with the wider treatment plan after an
                       individual assessment.
@@ -453,7 +453,7 @@ export default function BalpradaLiverCareAyurvedic() {
                 <li>
                   Liver care is usually a long-term journey, and progress is
                   judged through how you feel, your reports and your
-                  doctor&apos;s review. Improvement, where it comes, usually
+                  doctor's review. Improvement, where it comes, usually
                   follows steady habits, weight and sugar control, correct
                   medicines and patience.
                 </li>

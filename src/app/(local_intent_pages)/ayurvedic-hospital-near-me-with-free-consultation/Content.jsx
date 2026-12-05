@@ -50,7 +50,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
       <section className="px-6 py-16">
         <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
           <div className="order-1 flex-1">
-            
+
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Looking for an Ayurvedic Hospital with Free Consultation
@@ -72,7 +72,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
                 </li>
                 <li>
                   This guide answers those questions using only what
-                  Balprada&apos;s website states, so you can plan with confidence.
+                  Balprada's website states, so you can plan with confidence.
                 </li>
               </ul>
 
@@ -377,7 +377,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Wellness
+                Women's Wellness
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -414,7 +414,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -445,7 +445,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>
@@ -468,7 +468,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Open the Book Appointment page on balpradaindia.com and enter
-                  the patient&apos;s details.
+                  the patient's details.
                 </li>
                 <li>
                   Choose a Preferred Branch, either the Main Branch or the
@@ -490,7 +490,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch.
+                  with the patient's name, concern and preferred branch.
                 </li>
                 <li>
                   Call{" "}
@@ -573,7 +573,7 @@ export default function AyurvedicHospitalNearMeWithFreeOPD() {
                   call before visiting.
                 </li>
                 <li>
-                  Confirm the date, timing and doctor&apos;s availability by phone
+                  Confirm the date, timing and doctor's availability by phone
                   before leaving home.
                 </li>
               </ul>

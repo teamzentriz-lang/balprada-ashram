@@ -138,7 +138,7 @@ export default function BalpradaAyurvedicHospitalKanthLocation() {
                     </li>
                     <li>
                       The ashram and clinic stand together at this location,
-                      which is the heart of Balprada&apos;s work since 1991.
+                      which is the heart of Balprada's work since 1991.
                     </li>
                   </ul>
                 </div>
@@ -429,7 +429,7 @@ export default function BalpradaAyurvedicHospitalKanthLocation() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Bring at least one family member who can listen to the
-                      vaidya&apos;s advice, carry the reports and help with
+                      vaidya's advice, carry the reports and help with
                       medicines and diet afterwards.
                     </li>
                   </ul>
@@ -568,7 +568,7 @@ export default function BalpradaAyurvedicHospitalKanthLocation() {
                     <li>
                       Kidney and urinary care, liver and digestive care, cancer
                       supportive care, heart and lifestyle care, diabetes and
-                      thyroid care, and women&apos;s wellness.
+                      thyroid care, and women's wellness.
                     </li>
                   </ul>
                 </div>
@@ -596,7 +596,7 @@ export default function BalpradaAyurvedicHospitalKanthLocation() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Balprada Herbal Wellness Private Limited prepares the
-                      institution&apos;s traditional and patent Ayurvedic
+                      institution's traditional and patent Ayurvedic
                       medicines, and Balprada Enterprises offers wellness
                       products such as herbal tea, oils, flours and preserves.
                     </li>

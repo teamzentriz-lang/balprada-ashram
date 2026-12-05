@@ -229,7 +229,7 @@ export default function AyurvedicTreatmentNearMeKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                   </ul>
                 </div>
@@ -243,7 +243,7 @@ export default function AyurvedicTreatmentNearMeKanth() {
                     <li>
                       Care combines daily routines, food habits, movement, stress
                       management and monitored follow-up, personalised to the
-                      patient&apos;s health status.
+                      patient's health status.
                     </li>
                   </ul>
                 </div>
@@ -265,12 +265,12 @@ export default function AyurvedicTreatmentNearMeKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    7. Women&apos;s Wellness
+                    7. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Women&apos;s health needs privacy, careful listening and
+                      Women's health needs privacy, careful listening and
                       individualised guidance, so care covers hormonal balance,
                       menstrual health, weakness and maternal wellness.
                     </li>
@@ -336,7 +336,7 @@ export default function AyurvedicTreatmentNearMeKanth() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Regular reviews let the team check progress, repeat tests
-                      and adjust the plan as the patient&apos;s needs change.
+                      and adjust the plan as the patient's needs change.
                     </li>
                   </ul>
                 </div>

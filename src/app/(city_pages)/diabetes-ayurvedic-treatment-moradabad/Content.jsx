@@ -94,7 +94,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Diabetes is a condition in which the body has difficulty regulating blood sugar levels, either due to insufficient insulin production or the body&apos;s reduced response to insulin.</li>
+                <li>Diabetes is a condition in which the body has difficulty regulating blood sugar levels, either due to insufficient insulin production or the body's reduced response to insulin.</li>
                 <li>Type 2 diabetes is the most common form and is closely linked to lifestyle factors such as diet, physical activity, and body weight.</li>
                 <li>Type 1 diabetes involves the body producing little or no insulin and typically requires lifelong insulin therapy.</li>
                 <li>Left unmanaged, diabetes can affect multiple organs over time, including the kidneys, eyes, nerves, and heart.</li>
@@ -119,7 +119,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Family history of diabetes, which can increase individual risk.</li>
                 <li>Poor dietary habits, including high intake of refined sugar and processed foods.</li>
                 <li>Chronic stress, which can affect blood sugar regulation over time.</li>
-                <li>Age-related changes that can reduce the body&apos;s insulin sensitivity.</li>
+                <li>Age-related changes that can reduce the body's insulin sensitivity.</li>
                 <li>Underlying conditions such as high blood pressure or abnormal cholesterol levels, which often occur alongside diabetes.</li>
                 <li>Certain hormonal conditions or long-term medication use that can affect blood sugar regulation.</li>
                 <li>Limited access to regular health screening, which can delay early detection of rising blood sugar levels.</li>
@@ -185,15 +185,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 7 — Balprada's Approach to Diabetes Care */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Diabetes Care
+                Balprada's Approach to Diabetes Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient&apos;s blood sugar history, current medications, and specific concerns before suggesting a supportive care plan.</li>
+                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient's blood sugar history, current medications, and specific concerns before suggesting a supportive care plan.</li>
                 <li><strong>Personalized Diet Planning:</strong> Diet guidance is tailored to the individual, considering their current blood sugar levels and any related health conditions.</li>
                 <li><strong>Lifestyle Correction:</strong> Daily routine, activity levels, and sleep patterns are addressed as part of a comprehensive approach to blood sugar management.</li>
-                <li><strong>Pathology Support:</strong> Balprada&apos;s in-house pathology lab helps track relevant blood sugar and related health parameters over time.</li>
+                <li><strong>Pathology Support:</strong> Balprada's in-house pathology lab helps track relevant blood sugar and related health parameters over time.</li>
                 <li><strong>Coordination Awareness:</strong> Care is planned with an understanding that patients are often already on prescribed medication or insulin therapy.</li>
                 <li><strong>Regular Follow-Up:</strong> Ongoing follow-up visits allow the team to observe progress and adjust guidance as needed.</li>
               </ul>
@@ -213,7 +213,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Jamun (Syzygium cumini):</strong> Widely used in traditional formulations associated with blood sugar balance.</li>
                 <li><strong>Gudmar (Gymnema sylvestre):</strong> Referenced in classical Ayurveda for its traditional association with sugar craving and glucose support.</li>
                 <li><strong>Neem (Azadirachta indica):</strong> Used traditionally for its broad supportive properties, including relevance to metabolic health.</li>
-                <li>Balprada&apos;s in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation and review of existing diabetes treatment.</li>
+                <li>Balprada's in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation and review of existing diabetes treatment.</li>
               </ul>
             </div>
 
@@ -248,7 +248,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Yoga:</strong> Structured sessions supporting overall balance, activity, and stress reduction relevant to blood sugar management.</li>
-                <li><strong>Naturopathy:</strong> Nature-based practices aligned with the body&apos;s overall metabolic wellness goals.</li>
+                <li><strong>Naturopathy:</strong> Nature-based practices aligned with the body's overall metabolic wellness goals.</li>
                 <li><strong>Meditation:</strong> Guided sessions to support stress reduction, which can positively influence blood sugar stability.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support for blood sugar and related health parameters.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported by naturally grown food options relevant to diabetes-friendly eating.</li>
@@ -267,7 +267,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Blood pressure and cholesterol levels are often addressed together with diabetes, given their close interconnection.</li>
                 <li>Weight management guidance considers overall metabolic health rather than blood sugar levels in isolation.</li>
-                <li>Kidney health monitoring is relevant for long-term diabetes management, given the condition&apos;s potential impact on kidney function over time.</li>
+                <li>Kidney health monitoring is relevant for long-term diabetes management, given the condition's potential impact on kidney function over time.</li>
                 <li>Thyroid function may also be considered, as thyroid imbalances can influence blood sugar regulation.</li>
                 <li>A connected approach to these related conditions supports more meaningful long-term outcomes than addressing diabetes in isolation.</li>
               </ul>
@@ -282,11 +282,11 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurvedic supportive care should always be discussed with the patient&apos;s treating doctor to avoid any interactions with prescribed diabetes medication or insulin.</li>
-                <li>Balprada&apos;s role is to support lifestyle correction and overall wellbeing, not to replace prescribed diabetes management.</li>
+                <li>Ayurvedic supportive care should always be discussed with the patient's treating doctor to avoid any interactions with prescribed diabetes medication or insulin.</li>
+                <li>Balprada's role is to support lifestyle correction and overall wellbeing, not to replace prescribed diabetes management.</li>
                 <li>Patients should never discontinue or reduce prescribed medication or insulin without consulting their treating doctor first.</li>
                 <li>Regular blood sugar monitoring should continue alongside any supportive Ayurvedic guidance.</li>
-                <li>Any sudden changes in blood sugar levels or new symptoms should be reported promptly to the patient&apos;s primary medical team.</li>
+                <li>Any sudden changes in blood sugar levels or new symptoms should be reported promptly to the patient's primary medical team.</li>
                 <li>Patients traveling or changing daily routines should plan ahead to maintain consistency in medication timing, meals, and monitoring.</li>
               </ul>
             </div>
@@ -301,7 +301,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>35 years of experience in Ayurvedic care, built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.</li>
-                <li>Experienced doctors who take time to understand each patient&apos;s diabetes history and current treatment.</li>
+                <li>Experienced doctors who take time to understand each patient's diabetes history and current treatment.</li>
                 <li>In-house preparation of herbal medicines to maintain consistency and quality.</li>
                 <li>A combination of consultation, medicine, diet guidance, yoga, and pathology support for a more complete care journey.</li>
                 <li>Two accessible branches serving patients from Moradabad and surrounding areas.</li>

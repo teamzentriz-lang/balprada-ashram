@@ -15,7 +15,7 @@ export default function AyurvedicTreatmentInKanth() {
     },
     {
       q: "Q3. Which conditions do you support?",
-      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid, weight and women&apos;s health concerns.",
+      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid, weight and women's health concerns.",
     },
     {
       q: "Q4. What are the OPD timings?",
@@ -87,7 +87,7 @@ export default function AyurvedicTreatmentInKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s approach to holistic healing looks at body,
+                      Balprada's approach to holistic healing looks at body,
                       mind, diet, daily routine and environment, instead of
                       focusing only on the symptom that brought the patient to
                       the clinic.
@@ -127,7 +127,7 @@ export default function AyurvedicTreatmentInKanth() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       No two plans are the same, because the vaidya adjusts
-                      medicines, food rules and routines to the patient&apos;s
+                      medicines, food rules and routines to the patient's
                       age, strength, condition and reports.
                     </li>
                     <li>
@@ -193,7 +193,7 @@ export default function AyurvedicTreatmentInKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, and the plan is explained clearly to the patient
                       and family.
@@ -230,7 +230,7 @@ export default function AyurvedicTreatmentInKanth() {
                     <li>
                       Regular follow-up lets the team observe progress, review
                       reports, symptoms, diet and response to medicines, and
-                      adjust guidance as the patient&apos;s needs change.
+                      adjust guidance as the patient's needs change.
                     </li>
                     <li>
                       Family members are welcome to join so diet changes, medicine
@@ -297,7 +297,7 @@ export default function AyurvedicTreatmentInKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                     <li>
                       Patients should tell their oncologist about every herb or
@@ -316,7 +316,7 @@ export default function AyurvedicTreatmentInKanth() {
                     <li>
                       Care for blood pressure combines daily routines, stress
                       management and monitored follow-up, and it is personalised
-                      to the patient&apos;s health status.
+                      to the patient's health status.
                     </li>
                     <li>
                       Patients should keep taking prescribed heart and blood
@@ -360,7 +360,7 @@ export default function AyurvedicTreatmentInKanth() {
                       For hyperthyroidism, the doctor reviews thyroid reports,
                       heart rate, sleep, appetite and current medicines before
                       offering support, and prescribed medicines should only be
-                      changed under the treating doctor&apos;s guidance.
+                      changed under the treating doctor's guidance.
                     </li>
                   </ul>
                 </div>
@@ -381,12 +381,12 @@ export default function AyurvedicTreatmentInKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    8. Women&apos;s Wellness
+                    8. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Women&apos;s health needs privacy, careful listening and
+                      Women's health needs privacy, careful listening and
                       individualised guidance, so Balprada offers sensitive care
                       for hormonal balance, menstrual health, weakness and
                       maternal wellness.
@@ -441,7 +441,7 @@ export default function AyurvedicTreatmentInKanth() {
                     <li>
                       Yoga at Balprada includes breathing exercises, posture
                       practice, routine building and stress support, and it is
-                      coordinated with the patient&apos;s overall treatment plan.
+                      coordinated with the patient's overall treatment plan.
                     </li>
                     <li>
                       Session frequency and suitability are decided after an
@@ -458,7 +458,7 @@ export default function AyurvedicTreatmentInKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy supports the body&apos;s own healing through
+                      Naturopathy supports the body's own healing through
                       natural therapies, detox support and lifestyle correction,
                       using simple, nature-based methods and steady daily
                       routines.

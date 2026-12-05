@@ -67,7 +67,7 @@ export default function BalpradaKidneyStoneTreatment() {
                 </li>
                 <li>
                   This guide covers what kidney stones are, why they form, how
-                  they&apos;re diagnosed, and how Balprada Hospital approaches
+                  they're diagnosed, and how Balprada Hospital approaches
                   treatment for patients at every stage of the condition.
                 </li>
               </ul>
@@ -142,7 +142,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   Climate and occupation – Hot climates and physically demanding
                   outdoor work, common in this region, can lead to excessive
                   fluid loss through sweat, increasing urine concentration if
-                  fluid intake isn&apos;t adjusted accordingly.
+                  fluid intake isn't adjusted accordingly.
                 </li>
                 <li>
                   Recurrent urinary tract infections – Certain types of stones
@@ -298,7 +298,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   worsening kidney function require more active treatment.
                 </li>
                 <li>
-                  Depending on the stone&apos;s size and location, options
+                  Depending on the stone's size and location, options
                   include shock wave lithotripsy (breaking the stone using
                   targeted sound waves), ureteroscopy with laser lithotripsy,
                   or, for larger stones, more involved surgical removal.
@@ -307,7 +307,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   Balprada Hospital evaluates each case and, where advanced
                   procedures are required beyond what can be performed locally,
                   coordinates prompt referral to appropriate urology and
-                  lithotripsy centers, ensuring the patient&apos;s reports and
+                  lithotripsy centers, ensuring the patient's reports and
                   history transfer smoothly to avoid delays in care.
                 </li>
                 <li>
@@ -334,7 +334,7 @@ export default function BalpradaKidneyStoneTreatment() {
                 </li>
                 <li>
                   Increased daily water intake is one of the most effective and
-                  simple preventive measures, tailored to the patient&apos;s
+                  simple preventive measures, tailored to the patient's
                   activity level and climate exposure.
                 </li>
                 <li>
@@ -456,7 +456,7 @@ export default function BalpradaKidneyStoneTreatment() {
                 <li>
                   Patients who have previously experienced kidney stones often
                   recognize the pain pattern quickly, but even in these cases, a
-                  fresh evaluation helps confirm the stone&apos;s current size
+                  fresh evaluation helps confirm the stone's current size
                   and position before deciding on treatment.
                 </li>
                 <li>
@@ -500,7 +500,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   For patients who need referral to a specialized center for
                   procedures like lithotripsy, the hospital assists in
                   organizing this transition, including sharing relevant reports
-                  so treatment isn&apos;t delayed by repeated testing elsewhere.
+                  so treatment isn't delayed by repeated testing elsewhere.
                 </li>
               </ul>
             </div>

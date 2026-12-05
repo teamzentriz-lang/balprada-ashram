@@ -77,9 +77,9 @@ export default function BalpradaAyurvedicHospitalReviews() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Ayurvedic treatment, especially for chronic conditions, often unfolds over months, so reviews that mention follow-up experience are particularly valuable.</li>
-                <li>A hospital&apos;s reputation built over decades, like Balprada&apos;s 35 years of service, tends to be reflected consistently in patient feedback rather than a handful of recent comments.</li>
+                <li>A hospital's reputation built over decades, like Balprada's 35 years of service, tends to be reflected consistently in patient feedback rather than a handful of recent comments.</li>
                 <li>Reviews that mention specific aspects — diet guidance, doctor availability, ashram environment, medicine quality — are more useful than generic praise.</li>
-                <li>Prospective patients should look for feedback that describes the entire care process, not just the first visit or the facility&apos;s appearance.</li>
+                <li>Prospective patients should look for feedback that describes the entire care process, not just the first visit or the facility's appearance.</li>
                 <li>Reviews also help set realistic expectations about routine, consultation timing and what a stay at an Ayurvedic ashram-based hospital actually involves.</li>
                 <li>Reading a range of feedback, rather than a single account, gives a more balanced picture of how a hospital handles different treatment areas and patient needs.</li>
               </ul>
@@ -97,7 +97,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li>Families have shared that the Balprada team listened carefully and explained Ayurvedic care, daily routine and food guidance in a calm, practical way.</li>
                 <li>Patients often mention feeling that their concerns were addressed thoroughly, with the doctor reviewing history, reports and current medication before suggesting treatment.</li>
                 <li>The consultation process is frequently described as unhurried, giving patients room to ask questions and understand their treatment plan.</li>
-                <li>This structured, doctor-led consultation is a recurring theme in feedback about the hospital&apos;s overall approach to care.</li>
+                <li>This structured, doctor-led consultation is a recurring theme in feedback about the hospital's overall approach to care.</li>
                 <li>Patients also mention appreciating that the doctor takes time to explain the reasoning behind a treatment plan, rather than simply prescribing medicine without context.</li>
               </ul>
             </div>
@@ -114,7 +114,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li>Patients have described the follow-up guidance as giving them a clear structure for diet, daily habits, medicines and future consultations after returning home.</li>
                 <li>The simple, practical instructions provided during follow-up are frequently mentioned as making it easier for families to stay consistent with the recommended routine.</li>
                 <li>Continued support after the initial visit is often highlighted as a differentiator compared to one-time consultations elsewhere.</li>
-                <li>This ongoing guidance reflects the hospital&apos;s four-step care process of consultation, Ayurvedic plan, supportive facilities and follow-up.</li>
+                <li>This ongoing guidance reflects the hospital's four-step care process of consultation, Ayurvedic plan, supportive facilities and follow-up.</li>
                 <li>Some patients specifically note that having a clear follow-up schedule reduced their uncertainty about what to do between visits.</li>
               </ul>
             </div>
@@ -132,7 +132,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li>The calm, disciplined surroundings are often mentioned as helpful for patients trying to maintain a consistent daily routine during treatment.</li>
                 <li>Family involvement is a recurring theme, with relatives frequently accompanying patients and taking part in understanding the care plan together.</li>
                 <li>The ashram setting is described as distinct from a typical clinical environment, offering a slower, more supportive pace for recovery.</li>
-                <li>Several families mention that this environment made it easier to focus fully on the patient&apos;s recovery, without the usual distractions of daily city life.</li>
+                <li>Several families mention that this environment made it easier to focus fully on the patient's recovery, without the usual distractions of daily city life.</li>
               </ul>
             </div>
 
@@ -145,10 +145,10 @@ export default function BalpradaAyurvedicHospitalReviews() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Patients have highlighted the team&apos;s availability, kindness and genuine spirit of service as reasons the experience felt comfortable for both the patient and their family.</li>
-                <li>The team&apos;s attentiveness through consultations, medicines, meals and the recommended routine is a frequently mentioned strength.</li>
-                <li>Many patients describe the overall service experience as consistent across visits, which reflects the hospital&apos;s long-standing operational discipline.</li>
-                <li>This consistency is closely tied to the hospital&apos;s 35 years of continuous service in the region.</li>
+                <li>Patients have highlighted the team's availability, kindness and genuine spirit of service as reasons the experience felt comfortable for both the patient and their family.</li>
+                <li>The team's attentiveness through consultations, medicines, meals and the recommended routine is a frequently mentioned strength.</li>
+                <li>Many patients describe the overall service experience as consistent across visits, which reflects the hospital's long-standing operational discipline.</li>
+                <li>This consistency is closely tied to the hospital's 35 years of continuous service in the region.</li>
                 <li>Patients often mention that even small details, like clear communication about timings, contributed to a smoother overall experience.</li>
               </ul>
             </div>
@@ -157,12 +157,12 @@ export default function BalpradaAyurvedicHospitalReviews() {
             {/* Section 7 — What Makes Balprada Different */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                What Makes Balprada&apos;s Reputation Different in Moradabad
+                What Makes Balprada's Reputation Different in Moradabad
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Balprada&apos;s care is rooted in the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji, a legacy that shapes how patients are treated at every stage.</li>
+                <li>Balprada's care is rooted in the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji, a legacy that shapes how patients are treated at every stage.</li>
                 <li>In-house preparation of Ayurvedic medicines is frequently cited as a reason patients trust the consistency and quality of their treatment.</li>
                 <li>The presence of an in-house pathology lab allows diagnostic testing to be coordinated directly with ongoing care, which patients often note as convenient.</li>
                 <li>The combination of medical consultation with facilities such as yoga, panchakarma, naturopathy, meditation and physiotherapy is seen as a distinguishing feature compared to clinic-only setups.</li>
@@ -175,13 +175,13 @@ export default function BalpradaAyurvedicHospitalReviews() {
             {/* Section 8 — Care Process */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How Balprada&apos;s Care Process Shapes Patient Experience
+                How Balprada's Care Process Shapes Patient Experience
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Consultation:</strong> the doctor reviews the patient&apos;s concern, history, reports and current medication before deciding the next step.</li>
-                <li><strong>Ayurvedic Plan:</strong> treatment is planned using Balprada&apos;s own medicines, combined with diet discipline and lifestyle correction where suitable.</li>
+                <li><strong>Consultation:</strong> the doctor reviews the patient's concern, history, reports and current medication before deciding the next step.</li>
+                <li><strong>Ayurvedic Plan:</strong> treatment is planned using Balprada's own medicines, combined with diet discipline and lifestyle correction where suitable.</li>
                 <li><strong>Supportive Facilities:</strong> yoga, naturopathy, panchakarma and pathology testing are introduced to make the treatment journey more complete.</li>
                 <li><strong>Follow-up:</strong> regular follow-up visits allow the team to track progress and support long-term discipline.</li>
                 <li>This structured process is frequently reflected in patient feedback, since it shapes the experience from the very first visit through to ongoing care.</li>
@@ -203,7 +203,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li><strong>Cancer Supportive Care,</strong> focused on strength, diet guidance and emotional support during serious illness.</li>
                 <li><strong>Heart and Lifestyle Care,</strong> addressing blood pressure, diabetes, obesity and related concerns.</li>
                 <li><strong>Diabetes and Thyroid Care,</strong> supporting blood sugar and thyroid balance.</li>
-                <li><strong>Women&apos;s Wellness,</strong> covering hormonal balance, menstrual health and general weakness.</li>
+                <li><strong>Women's Wellness,</strong> covering hormonal balance, menstrual health and general weakness.</li>
                 <li>Feedback across these categories tends to emphasize the same themes: attentive consultation, clear guidance and consistent follow-up.</li>
               </ul>
             </div>
@@ -222,7 +222,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li>Consider whether the hospital prepares its own medicines in-house, which can be a marker of quality control.</li>
                 <li>Look into the range of supportive facilities available, such as yoga, panchakarma, naturopathy and diagnostic testing.</li>
                 <li>Ask about consultation timing and availability, especially if you plan to visit from outside Moradabad.</li>
-                <li>Balprada&apos;s 35-year track record, ashram setting and integrated facilities are worth considering as part of this evaluation.</li>
+                <li>Balprada's 35-year track record, ashram setting and integrated facilities are worth considering as part of this evaluation.</li>
                 <li>It also helps to check whether family involvement is welcomed, since many patients value having relatives present during consultations and follow-up.</li>
               </ul>
             </div>
@@ -231,16 +231,16 @@ export default function BalpradaAyurvedicHospitalReviews() {
             {/* Section 11 — How to Verify Reputation */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How to Verify a Hospital&apos;s Reputation Beyond Online Reviews
+                How to Verify a Hospital's Reputation Beyond Online Reviews
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Speak directly with the hospital during a phone or WhatsApp enquiry to understand their consultation process before visiting.</li>
-                <li>Ask about the doctor&apos;s approach to reviewing history and reports before suggesting treatment.</li>
+                <li>Ask about the doctor's approach to reviewing history and reports before suggesting treatment.</li>
                 <li>Enquire about follow-up support, since this is where long-term treatment experiences are shaped the most.</li>
                 <li>Visit during OPD hours or take advantage of free OPD consultations to experience the process firsthand before committing to a longer treatment plan.</li>
-                <li>Balprada&apos;s OPD is open daily from 10:00 AM to 2:00 PM, with free consultation available on the 15th of every month.</li>
+                <li>Balprada's OPD is open daily from 10:00 AM to 2:00 PM, with free consultation available on the 15th of every month.</li>
                 <li>A direct conversation with the hospital team often reveals more about their approach than a short review ever could.</li>
               </ul>
             </div>
@@ -258,7 +258,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
                 <li>Long-term operation allows patterns in patient experience to become more visible and consistent over time.</li>
                 <li>Established hospitals are more likely to have handled a wide range of conditions, which shapes a more experienced and adaptable care team.</li>
                 <li>This kind of consistency is often what patients are really looking for when they search for hospital reviews before choosing where to go.</li>
-                <li>A long operating history also means the hospital&apos;s approach has been tested across generations of patients, not just a recent wave of visitors.</li>
+                <li>A long operating history also means the hospital's approach has been tested across generations of patients, not just a recent wave of visitors.</li>
               </ul>
             </div>
 
@@ -266,7 +266,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
             {/* Section 13 — Facilities Contribution */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How Balprada&apos;s Facilities Contribute to Positive Patient Experience
+                How Balprada's Facilities Contribute to Positive Patient Experience
               </h2>
 
 
@@ -308,7 +308,7 @@ export default function BalpradaAyurvedicHospitalReviews() {
 
 
               <p className="text-black mb-6">
-                Patients searching for genuine Ayurvedic hospital reviews in Moradabad can experience Balprada&apos;s care firsthand by booking a consultation. With 35 years of trusted service, attentive consultations, clear follow-up guidance and a supportive ashram environment, Balprada offers a complete healing journey for chronic and lifestyle-related health concerns. For patients traveling from outside Moradabad, the hospital also assists with planning ashram-based stays for a more immersive treatment experience.
+                Patients searching for genuine Ayurvedic hospital reviews in Moradabad can experience Balprada's care firsthand by booking a consultation. With 35 years of trusted service, attentive consultations, clear follow-up guidance and a supportive ashram environment, Balprada offers a complete healing journey for chronic and lifestyle-related health concerns. For patients traveling from outside Moradabad, the hospital also assists with planning ashram-based stays for a more immersive treatment experience.
               </p>
 
 

@@ -160,7 +160,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Ayurveda approaches kidney stone concerns by looking at digestion, metabolism, and fluid balance as interconnected systems.</li>
                 <li>Herbal formulations used in Ayurvedic practice are traditionally associated with supporting healthy urine flow and reducing crystal formation.</li>
                 <li>Diet and lifestyle correction are considered central to both managing current stones and preventing future ones.</li>
-                <li>Ayurvedic care focuses on the body&apos;s overall balance rather than treating the stone as an isolated problem.</li>
+                <li>Ayurvedic care focuses on the body's overall balance rather than treating the stone as an isolated problem.</li>
                 <li>A structured, doctor-guided approach can help patients understand the root factors contributing to repeated stone formation.</li>
                 <li>Ayurvedic support is intended to complement medical evaluation, not replace urgent care needed for severe blockage or infection.</li>
                 <li>Many patients appreciate that Ayurveda also addresses recurrence prevention, rather than only focusing on the immediate stone episode.</li>
@@ -176,10 +176,10 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>For larger stones or urgent blockages, conventional medical procedures may be necessary, and Balprada&apos;s doctors are transparent about when this is the right course of action.</li>
+                <li>For larger stones or urgent blockages, conventional medical procedures may be necessary, and Balprada's doctors are transparent about when this is the right course of action.</li>
                 <li>For smaller stones, recurrent stone formers, or general urinary wellness, Ayurvedic diet and herbal support can play a meaningful supportive role.</li>
                 <li>Patients already under conventional urological care can use Ayurvedic guidance for diet correction and long-term prevention alongside their existing treatment.</li>
-                <li>The goal at Balprada is not to discourage necessary medical intervention but to support the body&apos;s overall balance before, during, and after treatment.</li>
+                <li>The goal at Balprada is not to discourage necessary medical intervention but to support the body's overall balance before, during, and after treatment.</li>
               </ul>
             </div>
 
@@ -187,16 +187,16 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 7 — Balprada's Approach */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Kidney Stone Care
+                Balprada's Approach to Kidney Stone Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient&apos;s history, current symptoms, and any existing reports before suggesting a care plan.</li>
-                <li><strong>Personalized Ayurvedic Plan:</strong> Herbal medicines, diet correction, and lifestyle guidance are combined based on the individual&apos;s specific condition.</li>
+                <li><strong>Detailed Consultation:</strong> The doctor reviews the patient's history, current symptoms, and any existing reports before suggesting a care plan.</li>
+                <li><strong>Personalized Ayurvedic Plan:</strong> Herbal medicines, diet correction, and lifestyle guidance are combined based on the individual's specific condition.</li>
                 <li><strong>Diet and Hydration Guidance:</strong> Patients receive practical advice on fluid intake and food choices that support healthy urinary function.</li>
                 <li><strong>Supportive Therapies:</strong> Yoga and naturopathy may be recommended where suitable to support overall wellness during treatment.</li>
-                <li><strong>Pathology Support:</strong> Balprada&apos;s in-house pathology lab helps track relevant urine and blood parameters to monitor progress.</li>
+                <li><strong>Pathology Support:</strong> Balprada's in-house pathology lab helps track relevant urine and blood parameters to monitor progress.</li>
                 <li><strong>Regular Follow-Up:</strong> Ongoing follow-up visits allow the team to observe how the patient is responding and adjust the plan accordingly.</li>
               </ul>
             </div>
@@ -215,7 +215,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Punarnava (Boerhavia diffusa):</strong> Widely used for supporting fluid balance and kidney-related concerns.</li>
                 <li><strong>Varuna (Crataeva nurvala):</strong> Referenced in classical Ayurveda for urinary tract and stone-related support.</li>
                 <li><strong>Kulattha (Horse Gram):</strong> Traditionally used as part of dietary support believed to assist with stone-related concerns.</li>
-                <li>Balprada&apos;s in-house medicines are prepared under supervision, and the exact combination for each patient is decided only after proper consultation.</li>
+                <li>Balprada's in-house medicines are prepared under supervision, and the exact combination for each patient is decided only after proper consultation.</li>
               </ul>
             </div>
 
@@ -250,7 +250,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma:</strong> Traditional cleansing therapies considered where suitable, based on individual assessment.</li>
                 <li><strong>Yoga:</strong> Structured sessions that support overall balance and can complement lifestyle correction efforts.</li>
-                <li><strong>Naturopathy:</strong> Nature-based practices that align with the body&apos;s own healing processes.</li>
+                <li><strong>Naturopathy:</strong> Nature-based practices that align with the body's own healing processes.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support for urine, blood, and related diagnostics relevant to kidney stone monitoring.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported by naturally grown food options as part of the treatment journey.</li>
                 <li><strong>Ashram Environment:</strong> A calm, disciplined setting that supports patients following a structured, long-term care routine.</li>
@@ -285,7 +285,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>35 years of experience in Ayurvedic care, built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.</li>
-                <li>Experienced doctors who take time to understand each patient&apos;s specific history and current condition.</li>
+                <li>Experienced doctors who take time to understand each patient's specific history and current condition.</li>
                 <li>In-house preparation of herbal medicines to maintain consistency and quality.</li>
                 <li>A combination of consultation, medicine, diet guidance, and supportive therapies for a more complete treatment journey.</li>
                 <li>Two accessible branches serving patients from Moradabad and surrounding areas.</li>
@@ -323,7 +323,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-black mb-6">
-                Patients interested in exploring Ayurvedic care for kidney stones can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring diagnostic testing, the hospital&apos;s in-house pathology lab provides convenient, on-site support.
+                Patients interested in exploring Ayurvedic care for kidney stones can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring diagnostic testing, the hospital's in-house pathology lab provides convenient, on-site support.
               </p>
 
 

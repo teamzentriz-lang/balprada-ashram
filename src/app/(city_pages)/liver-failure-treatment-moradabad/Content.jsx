@@ -73,7 +73,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                Liver failure is a serious health condition that affects the body&apos;s ability to filter toxins, produce essential proteins, and support digestion. At Balprada Ayurvedic Hospital &amp; Research Center, patients in Moradabad and nearby regions receive time-tested Ayurvedic care built on 35 years of experience, in-house herbal medicines, and a disciplined ashram-based healing environment. Our approach focuses on supporting liver function, easing symptoms, and guiding patients toward a stable, sustainable recovery routine.
+                Liver failure is a serious health condition that affects the body's ability to filter toxins, produce essential proteins, and support digestion. At Balprada Ayurvedic Hospital &amp; Research Center, patients in Moradabad and nearby regions receive time-tested Ayurvedic care built on 35 years of experience, in-house herbal medicines, and a disciplined ashram-based healing environment. Our approach focuses on supporting liver function, easing symptoms, and guiding patients toward a stable, sustainable recovery routine.
               </p>
             </div>
 
@@ -143,12 +143,12 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurveda views liver health as closely connected to digestion (Agni) and the balance of the body&apos;s doshas, particularly Pitta.</li>
-                <li>The approach focuses on supporting the body&apos;s natural healing capacity rather than only managing symptoms.</li>
+                <li>Ayurveda views liver health as closely connected to digestion (Agni) and the balance of the body's doshas, particularly Pitta.</li>
+                <li>The approach focuses on supporting the body's natural healing capacity rather than only managing symptoms.</li>
                 <li>Herbal formulations used in Ayurvedic care are traditionally chosen to support liver tissue, digestion, and detoxification pathways.</li>
                 <li>Diet and daily routine (Dinacharya) are considered essential parts of the healing process, not just add-ons.</li>
                 <li>A calm, disciplined environment such as an ashram setting can support consistency, rest, and emotional steadiness during a difficult health phase.</li>
-                <li>Ayurvedic care is intended to work alongside a patient&apos;s overall health plan and current medical guidance.</li>
+                <li>Ayurvedic care is intended to work alongside a patient's overall health plan and current medical guidance.</li>
               </ul>
             </div>
 
@@ -156,16 +156,16 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 6 — Balprada's Approach to Liver Care */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Liver Care
+                Balprada's Approach to Liver Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Detailed Consultation:</strong> Our doctors review the patient&apos;s history, current reports, ongoing medication, and specific concerns before suggesting any next steps.</li>
-                <li><strong>Personalized Ayurvedic Plan:</strong> Care is planned using Balprada&apos;s in-house herbal medicines, along with diet discipline and lifestyle correction suited to the individual.</li>
+                <li><strong>Detailed Consultation:</strong> Our doctors review the patient's history, current reports, ongoing medication, and specific concerns before suggesting any next steps.</li>
+                <li><strong>Personalized Ayurvedic Plan:</strong> Care is planned using Balprada's in-house herbal medicines, along with diet discipline and lifestyle correction suited to the individual.</li>
                 <li><strong>Diet and Routine Guidance:</strong> Patients receive practical guidance on food timing, suitable foods, and habits that support digestion and liver function.</li>
                 <li><strong>Supportive Therapies:</strong> Facilities such as yoga, naturopathy, and panchakarma are offered where suitable to complement the main treatment plan.</li>
-                <li><strong>Pathology Support:</strong> Balprada&apos;s in-house pathology lab helps track relevant health parameters so the care plan can be reviewed and adjusted over time.</li>
+                <li><strong>Pathology Support:</strong> Balprada's in-house pathology lab helps track relevant health parameters so the care plan can be reviewed and adjusted over time.</li>
                 <li><strong>Regular Follow-Up:</strong> The team stays connected with patients to monitor progress, address new concerns, and reinforce routine discipline.</li>
               </ul>
             </div>
@@ -184,7 +184,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Kalmegh (Andrographis paniculata):</strong> Known in traditional use for its bitter properties linked to liver and immune support.</li>
                 <li><strong>Punarnava (Boerhavia diffusa):</strong> Commonly referenced for supporting fluid balance and kidney-liver related concerns.</li>
                 <li><strong>Guduchi (Tinospora cordifolia):</strong> Widely used in Ayurveda for general immunity and supportive care during chronic illness.</li>
-                <li>Balprada&apos;s in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation.</li>
+                <li>Balprada's in-house medicines are prepared under supervision, and the exact formulation for each patient is decided only after proper consultation.</li>
               </ul>
             </div>
 
@@ -220,7 +220,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma:</strong> Traditional cleansing therapies planned according to individual assessment and suitability.</li>
                 <li><strong>Yoga:</strong> Structured yoga sessions to support balance across body, mind, and breath.</li>
-                <li><strong>Naturopathy:</strong> Nature-based practices that work with the body&apos;s own healing capacity.</li>
+                <li><strong>Naturopathy:</strong> Nature-based practices that work with the body's own healing capacity.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support for blood, urine, and other diagnostic needs relevant to liver monitoring.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported by naturally grown food options as part of the overall care routine.</li>
                 <li><strong>Ashram Environment:</strong> A peaceful, disciplined setting intended to support long-term healing and routine consistency.</li>
@@ -237,7 +237,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>35 years of experience in Ayurvedic care built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.</li>
-                <li>Experienced doctors who take time to understand each patient&apos;s specific history and condition.</li>
+                <li>Experienced doctors who take time to understand each patient's specific history and condition.</li>
                 <li>In-house preparation of herbal medicines to maintain quality and consistency.</li>
                 <li>A combination of consultation, medicine, diet guidance, yoga, and panchakarma for a more complete care journey.</li>
                 <li>Two accessible branches serving patients from Moradabad and surrounding districts.</li>
@@ -265,7 +265,7 @@ export default function BalpradaAyurvedicHospital() {
             </div>
 
 
-            
+
 
 
             {/* Section 13 — CTA */}

@@ -62,7 +62,7 @@ export default function AyurvedicClinicKanth() {
                 </li>
                 <li>
                   The website does not list a clinic in Kanth, so patients should
-                  check the route on the website&apos;s map links and call before
+                  check the route on the website's map links and call before
                   leaving home.
                 </li>
                 <li>
@@ -161,7 +161,7 @@ export default function AyurvedicClinicKanth() {
                     <li>
                       Health concern options include Kidney Care, Liver Care,
                       Cancer Support, Heart Care, Diabetes and Thyroid Care,
-                      Women&apos;s Health and Other.
+                      Women's Health and Other.
                     </li>
                   </ul>
                 </div>
@@ -291,9 +291,9 @@ export default function AyurvedicClinicKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, and each plan is adjusted to the patient&apos;s
+                      suitable, and each plan is adjusted to the patient's
                       age, strength and condition.
                     </li>
                     <li>
@@ -314,7 +314,7 @@ export default function AyurvedicClinicKanth() {
                       The team suggests when to return with fresh reports, and
                       regular follow-up helps review symptoms, diet and response
                       to medicines so that guidance can change as the
-                      patient&apos;s needs change.
+                      patient's needs change.
                     </li>
                   </ul>
                 </div>
@@ -368,7 +368,7 @@ export default function AyurvedicClinicKanth() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                   </ul>
                 </div>
@@ -405,12 +405,12 @@ export default function AyurvedicClinicKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Women&apos;s health needs privacy, careful listening and
+                      Women's health needs privacy, careful listening and
                       individualised guidance, so the clinic offers sensitive care
                       for hormonal balance, menstrual health, weakness and
                       maternal wellness.

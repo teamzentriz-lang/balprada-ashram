@@ -78,7 +78,7 @@ export default function AyurvedicHospitalKanthContact() {
                   confusion.
                 </li>
                 <li>
-                  All details below are taken from the hospital&apos;s own
+                  All details below are taken from the hospital's own
                   website, and patients are advised to call before travelling
                   because availability can differ by branch and day.
                 </li>
@@ -183,7 +183,7 @@ export default function AyurvedicHospitalKanthContact() {
                 </li>
                 <li>
                   The Google Maps link for this address is available on the
-                  hospital&apos;s Contact page, which helps drivers and
+                  hospital's Contact page, which helps drivers and
                   passengers navigate.
                 </li>
               </ul>
@@ -215,7 +215,7 @@ export default function AyurvedicHospitalKanthContact() {
                   it useful for patients who cannot travel on weekdays.
                 </li>
                 <li>
-                  Always confirm the vaidya&apos;s presence and consultation flow
+                  Always confirm the vaidya's presence and consultation flow
                   by phone before leaving home.
                 </li>
               </ul>
@@ -252,7 +252,7 @@ export default function AyurvedicHospitalKanthContact() {
                 </li>
                 <li>
                   Keep your previous reports handy while speaking so you can
-                  answer the team&apos;s questions about your condition.
+                  answer the team's questions about your condition.
                 </li>
                 <li>
                   Write down the date, branch and time confirmed during the call
@@ -276,7 +276,7 @@ export default function AyurvedicHospitalKanthContact() {
                   Appointment page on balpradaindia.com.
                 </li>
                 <li>
-                  Step three: share the patient&apos;s name, age, main health
+                  Step three: share the patient's name, age, main health
                   concern and how long it has been present.
                 </li>
                 <li>
@@ -290,7 +290,7 @@ export default function AyurvedicHospitalKanthContact() {
                 </li>
                 <li>
                   Step six: after the first consultation, follow the
-                  doctor&apos;s advice on medicines, diet and the next follow-up
+                  doctor's advice on medicines, diet and the next follow-up
                   date.
                 </li>
               </ul>
@@ -385,7 +385,7 @@ export default function AyurvedicHospitalKanthContact() {
                   hyperthyroidism.
                 </li>
                 <li>
-                  Women&apos;s wellness, including hormonal balance, menstrual
+                  Women's wellness, including hormonal balance, menstrual
                   health and weakness.
                 </li>
                 <li>
@@ -448,7 +448,7 @@ export default function AyurvedicHospitalKanthContact() {
                 </li>
                 <li>
                   Staff are described by visitors as humble and kind, and the
-                  hospital&apos;s own message is that no one should suffer.
+                  hospital's own message is that no one should suffer.
                 </li>
                 <li>
                   Yoga, meditation and naturopathy are part of the wider
@@ -539,7 +539,7 @@ export default function AyurvedicHospitalKanthContact() {
                   current medication before suggesting a care step.
                 </li>
                 <li>
-                  An Ayurvedic plan is then prepared using Balprada&apos;s
+                  An Ayurvedic plan is then prepared using Balprada's
                   medicines, diet discipline and lifestyle correction where
                   suitable.
                 </li>
@@ -566,7 +566,7 @@ export default function AyurvedicHospitalKanthContact() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s social service includes a Vridhashram for
+                  Balprada's social service includes a Vridhashram for
                   elderly and unsupported people and the Navtarun Ashram for
                   children in need.
                 </li>

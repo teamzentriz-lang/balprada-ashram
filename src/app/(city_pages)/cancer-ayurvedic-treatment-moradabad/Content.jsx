@@ -90,18 +90,18 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 2 — Understanding Balprada's Role */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                Understanding Balprada&apos;s Role in Cancer Care
+                Understanding Balprada's Role in Cancer Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada offers Ayurvedic supportive care for cancer patients, not a replacement for oncology treatment such as chemotherapy, radiation, or surgery.</li>
                 <li>The focus is on helping patients manage strength, appetite, digestion, and emotional wellbeing during a demanding treatment journey.</li>
-                <li>Care is planned to work alongside a patient&apos;s existing medical team, not in place of it.</li>
+                <li>Care is planned to work alongside a patient's existing medical team, not in place of it.</li>
                 <li>Patients are always encouraged to continue their prescribed oncology treatment and to inform their treating doctor about any supportive care they are pursuing.</li>
-                <li>Balprada&apos;s approach is rooted in providing comfort, routine, and compassionate guidance during a difficult period, rather than making treatment claims about the cancer itself.</li>
-                <li>Every patient&apos;s situation is different, so supportive care is personalized after a detailed consultation and honest discussion of the patient&apos;s current medical status.</li>
-                <li>The intention behind this care is to add comfort and structure to a patient&apos;s daily life, recognizing that cancer treatment affects far more than the physical body alone.</li>
+                <li>Balprada's approach is rooted in providing comfort, routine, and compassionate guidance during a difficult period, rather than making treatment claims about the cancer itself.</li>
+                <li>Every patient's situation is different, so supportive care is personalized after a detailed consultation and honest discussion of the patient's current medical status.</li>
+                <li>The intention behind this care is to add comfort and structure to a patient's daily life, recognizing that cancer treatment affects far more than the physical body alone.</li>
                 <li>Balprada is clear and upfront with patients and families about what supportive care can offer, avoiding any exaggerated claims about outcomes.</li>
               </ul>
             </div>
@@ -122,7 +122,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Family involvement in supportive care often helps patients feel less isolated during treatment.</li>
                 <li>Addressing quality of life alongside medical treatment is increasingly recognized as an important part of overall cancer care.</li>
                 <li>Consistent supportive routines can also help patients feel a greater sense of agency during a phase where much feels outside their control.</li>
-                <li>Small, manageable improvements in appetite, sleep, or mood can meaningfully affect a patient&apos;s day-to-day experience of treatment.</li>
+                <li>Small, manageable improvements in appetite, sleep, or mood can meaningfully affect a patient's day-to-day experience of treatment.</li>
               </ul>
             </div>
 
@@ -139,7 +139,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Diet Guidance:</strong> Practical dietary support to help address appetite changes, digestion issues, and nutritional needs during treatment.</li>
                 <li><strong>Stress Support:</strong> Emotional and mental wellbeing support to help patients and families cope with the stress of a cancer diagnosis.</li>
                 <li>Each of these areas is addressed individually, since patients experience different symptoms and needs at different stages of treatment.</li>
-                <li>Support is adjusted over time as the patient&apos;s treatment phase and condition change.</li>
+                <li>Support is adjusted over time as the patient's treatment phase and condition change.</li>
                 <li>Patients recovering after active treatment may also continue supportive guidance to help with longer-term recovery and rebuilding strength.</li>
               </ul>
             </div>
@@ -148,18 +148,18 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 5 — Balprada's Approach */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Supportive Care
+                Balprada's Approach to Supportive Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Compassionate Consultation:</strong> The doctor takes time to understand the patient&apos;s diagnosis, current treatment stage, and specific concerns.</li>
+                <li><strong>Compassionate Consultation:</strong> The doctor takes time to understand the patient's diagnosis, current treatment stage, and specific concerns.</li>
                 <li><strong>Coordination Awareness:</strong> Care is planned with an understanding that the patient is likely under active oncology treatment elsewhere.</li>
                 <li><strong>Personalized Guidance:</strong> Diet, routine, and supportive herbal care are tailored to the individual, considering their treatment schedule and physical condition.</li>
                 <li><strong>Family Communication:</strong> Where appropriate, family members are included in discussions so that home-based support aligns with the guidance given.</li>
-                <li><strong>Emotional Steadiness:</strong> Sessions may include guidance on stress management practices suited to the patient&apos;s current energy and comfort levels.</li>
-                <li><strong>Ongoing Follow-Up:</strong> Regular follow-up allows the team to adjust supportive care as the patient&apos;s treatment and condition evolve.</li>
-                <li><strong>Respect for Medical Boundaries:</strong> The team is careful to stay within the scope of supportive care and does not offer opinions on oncology treatment decisions, which remain with the patient&apos;s medical team.</li>
+                <li><strong>Emotional Steadiness:</strong> Sessions may include guidance on stress management practices suited to the patient's current energy and comfort levels.</li>
+                <li><strong>Ongoing Follow-Up:</strong> Regular follow-up allows the team to adjust supportive care as the patient's treatment and condition evolve.</li>
+                <li><strong>Respect for Medical Boundaries:</strong> The team is careful to stay within the scope of supportive care and does not offer opinions on oncology treatment decisions, which remain with the patient's medical team.</li>
               </ul>
             </div>
 
@@ -173,10 +173,10 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Caregiving during cancer treatment can be physically and emotionally exhausting for family members as well as patients.</li>
-                <li>Balprada&apos;s team acknowledges the caregiver&apos;s role and offers guidance on how family members can support the patient at home.</li>
+                <li>Balprada's team acknowledges the caregiver's role and offers guidance on how family members can support the patient at home.</li>
                 <li>Simple, practical suggestions on meal preparation, routine planning, and emotional support are shared with caregivers.</li>
                 <li>Families are encouraged to look after their own wellbeing too, since sustained caregiving requires rest and support.</li>
-                <li>Open communication between the patient, family, and Balprada&apos;s team helps ensure supportive care fits naturally into daily life.</li>
+                <li>Open communication between the patient, family, and Balprada's team helps ensure supportive care fits naturally into daily life.</li>
               </ul>
             </div>
 
@@ -192,9 +192,9 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Focus on foods that are easy to digest, especially during periods of low appetite or nausea.</li>
                 <li>Small, frequent meals are often more manageable than large meals during treatment.</li>
                 <li>Adequate hydration is generally emphasized, particularly around chemotherapy or radiation sessions.</li>
-                <li>Nutrient-dense foods are prioritized to help support the body&apos;s needs during a physically demanding period.</li>
-                <li>Any specific dietary restrictions from the patient&apos;s oncology team are respected and incorporated into the guidance given.</li>
-                <li>Family members are often guided on how to prepare suitable meals that align with the patient&apos;s changing appetite and preferences.</li>
+                <li>Nutrient-dense foods are prioritized to help support the body's needs during a physically demanding period.</li>
+                <li>Any specific dietary restrictions from the patient's oncology team are respected and incorporated into the guidance given.</li>
+                <li>Family members are often guided on how to prepare suitable meals that align with the patient's changing appetite and preferences.</li>
               </ul>
             </div>
 
@@ -207,11 +207,11 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Gentle guidance on rest and activity balance is offered based on the patient&apos;s current energy levels.</li>
+                <li>Gentle guidance on rest and activity balance is offered based on the patient's current energy levels.</li>
                 <li>Where suitable, light movement or breathing exercises may be suggested to support overall wellbeing.</li>
                 <li>Sleep quality is addressed as part of overall strength support, since fatigue is common during cancer treatment.</li>
                 <li>Patients are encouraged to communicate honestly about their energy levels so guidance can be adjusted appropriately.</li>
-                <li>The goal is to support the body&apos;s ability to cope with treatment, not to push patients beyond what feels manageable.</li>
+                <li>The goal is to support the body's ability to cope with treatment, not to push patients beyond what feels manageable.</li>
               </ul>
             </div>
 
@@ -225,7 +225,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>A cancer diagnosis often brings anxiety, fear, and emotional exhaustion for both patients and their families.</li>
-                <li>Balprada&apos;s ashram-based environment is designed to offer a sense of calm that many patients find comforting.</li>
+                <li>Balprada's ashram-based environment is designed to offer a sense of calm that many patients find comforting.</li>
                 <li>Guided meditation and breath awareness practices may be offered where suitable to support emotional steadiness.</li>
                 <li>Family members are also acknowledged as needing support, since caregiving during cancer treatment can be emotionally demanding.</li>
                 <li>Open conversation is encouraged so that patients feel heard rather than rushed through consultations.</li>
@@ -243,8 +243,8 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Meditation:</strong> Guided sessions supporting emotional steadiness and restorative rest during a challenging period.</li>
-                <li><strong>Yoga:</strong> Gentle sessions adapted to the patient&apos;s comfort level and energy, where considered suitable.</li>
-                <li><strong>Naturopathy:</strong> Nature-based supportive practices that align with the patient&apos;s overall wellbeing goals.</li>
+                <li><strong>Yoga:</strong> Gentle sessions adapted to the patient's comfort level and energy, where considered suitable.</li>
+                <li><strong>Naturopathy:</strong> Nature-based supportive practices that align with the patient's overall wellbeing goals.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support that can assist in tracking relevant health parameters alongside oncology monitoring.</li>
                 <li><strong>Organic Food:</strong> Diet support using naturally grown food, relevant to nutritional guidance during treatment.</li>
                 <li><strong>Ashram Environment:</strong> A peaceful setting intended to offer comfort and steadiness during a demanding health journey.</li>
@@ -260,12 +260,12 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Supportive Ayurvedic care should always be discussed with the patient&apos;s treating oncologist to avoid any interactions with ongoing treatment.</li>
-                <li>Balprada&apos;s role is to support comfort, strength, and emotional wellbeing, not to diagnose, stage, or treat cancer itself.</li>
+                <li>Supportive Ayurvedic care should always be discussed with the patient's treating oncologist to avoid any interactions with ongoing treatment.</li>
+                <li>Balprada's role is to support comfort, strength, and emotional wellbeing, not to diagnose, stage, or treat cancer itself.</li>
                 <li>Patients should never discontinue or delay prescribed oncology treatment in favor of supportive care alone.</li>
-                <li>Any new symptoms or concerns during treatment should be reported promptly to the patient&apos;s primary medical team.</li>
+                <li>Any new symptoms or concerns during treatment should be reported promptly to the patient's primary medical team.</li>
                 <li>Supportive care works best as a complement to, not a substitute for, evidence-based cancer treatment.</li>
-                <li>Balprada&apos;s team encourages transparency about the patient&apos;s full treatment history so that supportive guidance remains safe and appropriate.</li>
+                <li>Balprada's team encourages transparency about the patient's full treatment history so that supportive guidance remains safe and appropriate.</li>
               </ul>
             </div>
 
@@ -282,7 +282,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>A compassionate, patient-first approach that acknowledges the emotional weight of a cancer diagnosis.</li>
                 <li>A calm ashram environment that many families find genuinely comforting during a stressful time.</li>
                 <li>Practical, honest guidance on diet, routine, and emotional wellbeing rather than exaggerated claims.</li>
-                <li>Coordination-aware care that respects and works alongside the patient&apos;s existing oncology treatment.</li>
+                <li>Coordination-aware care that respects and works alongside the patient's existing oncology treatment.</li>
                 <li>Two accessible branches serving Moradabad and New Moradabad, making regular supportive visits more manageable.</li>
               </ul>
             </div>
@@ -306,7 +306,7 @@ export default function BalpradaAyurvedicHospital() {
             </div>
 
 
-            
+
 
 
             {/* Section 15 — CTA */}

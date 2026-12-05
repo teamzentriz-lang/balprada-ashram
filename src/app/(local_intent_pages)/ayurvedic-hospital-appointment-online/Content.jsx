@@ -85,7 +85,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
                 <li>
                   Booking first helps you choose between the Main Branch and the
                   Moradabad Branch according to your convenience and the
-                  vaidya&apos;s availability.
+                  vaidya's availability.
                 </li>
                 <li>
                   It saves time for families travelling from nearby villages,
@@ -234,12 +234,12 @@ export default function AyurvedicHospitalAppointmentOnline() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Health
+                Women's Health
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Women&apos;s wellness care is private and sensitive, covering
+                  Women's wellness care is private and sensitive, covering
                   hormonal balance, menstrual health and weakness.
                 </li>
                 <li>
@@ -279,7 +279,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  on WhatsApp to share the patient&apos;s name, concern and
+                  on WhatsApp to share the patient's name, concern and
                   preferred branch in a few lines.
                 </li>
                 <li>
@@ -306,7 +306,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
                 </li>
                 <li>
                   Calling is the best choice if you are unsure which branch suits
-                  you or want to check the vaidya&apos;s schedule.
+                  you or want to check the vaidya's schedule.
                 </li>
               </ul>
 
@@ -323,7 +323,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
                   >
                     balpradaindia@gmail.com
                   </a>{" "}
-                  with the patient&apos;s concern and any questions about
+                  with the patient's concern and any questions about
                   consultation.
                 </li>
                 <li>
@@ -344,7 +344,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Keep the patient&apos;s full name, age and contact number ready.
+                  Keep the patient's full name, age and contact number ready.
                 </li>
                 <li>
                   Decide which health concern is the main reason for the visit,
@@ -533,7 +533,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -563,7 +563,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Follow-up depends on the patient&apos;s condition and may
+                  Follow-up depends on the patient's condition and may
                   include review of reports, symptoms, food routine and medicine
                   response.
                 </li>
@@ -663,7 +663,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
                 <li>
                   Visit the Treatments page at balpradaindia.com/treatments to
                   read about kidney, liver, cancer support, heart, diabetes,
-                  thyroid and women&apos;s care.
+                  thyroid and women's care.
                 </li>
                 <li>
                   Visit the OPD page at balpradaindia.com/opd for timings and the
@@ -673,7 +673,7 @@ export default function AyurvedicHospitalAppointmentOnline() {
             </section>
 
             <section className="mb-12">
-              
+
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
                 Emergencies and Safe Use

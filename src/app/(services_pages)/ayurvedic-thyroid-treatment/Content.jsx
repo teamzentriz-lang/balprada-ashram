@@ -65,7 +65,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Thyroid imbalance can quietly affect nearly every part of daily life — energy levels, weight, mood, sleep, hair health, and metabolism.</li>
                 <li>Whether it shows up as an underactive thyroid (hypothyroidism) or an overactive one (hyperthyroidism), many patients continue managing daily discomfort even while on standard treatment.</li>
-                <li>At Balprada Ayurvedic Hospital &amp; Research Center, thyroid care is approached as part of the body&apos;s overall metabolic and hormonal balance, with a treatment plan designed to work alongside a patient&apos;s existing medical care.</li>
+                <li>At Balprada Ayurvedic Hospital &amp; Research Center, thyroid care is approached as part of the body's overall metabolic and hormonal balance, with a treatment plan designed to work alongside a patient's existing medical care.</li>
                 <li>With 35 years of trusted Ayurvedic experience, in-house herbal medicines, and a calm ashram-based environment, Balprada offers structured Ayurvedic support for patients managing thyroid-related concerns.</li>
               </ul>
             </div>
@@ -81,7 +81,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Hypothyroidism is generally associated with a Kapha-dominant imbalance, often linked to slow metabolism, weight gain, fatigue, and sluggish digestion.</li>
                 <li>Hyperthyroidism is generally associated with a Pitta-dominant imbalance, often linked to excess heat, restlessness, rapid heartbeat, and weight loss.</li>
                 <li>Ayurveda considers weak digestion and the buildup of Ama (metabolic toxins) to be significant contributing factors in ongoing thyroid imbalance.</li>
-                <li>Every patient&apos;s thyroid concern is assessed individually, since the pattern of imbalance and its severity can vary widely from person to person.</li>
+                <li>Every patient's thyroid concern is assessed individually, since the pattern of imbalance and its severity can vary widely from person to person.</li>
               </ul>
             </div>
 
@@ -118,7 +118,7 @@ export default function BalpradaAyurvedicHospital() {
               <h3 className="font-semibold text-gray-900 mb-2 mt-4">In-House Ayurvedic Medicines</h3>
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada prepares its own herbal medicines in-house, allowing consistent quality across every formulation given to patients.</li>
-                <li>Formulations are selected based on whether the imbalance is hypothyroid or hyperthyroid in nature, along with the patient&apos;s overall digestive and metabolic pattern.</li>
+                <li>Formulations are selected based on whether the imbalance is hypothyroid or hyperthyroid in nature, along with the patient's overall digestive and metabolic pattern.</li>
                 <li>Medicines are given alongside clear diet and routine guidance so internal support and daily habits work toward the same goal.</li>
               </ul>
 
@@ -141,7 +141,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Thyroid-related treatment often requires monitoring over a period of months, so regular follow-up is a core part of the Balprada approach.</li>
                 <li>The care team observes how the body is responding to treatment, reviewing symptoms and relevant reports to guide adjustments.</li>
-                <li>Follow-up also ensures the Ayurvedic plan continues to stay coordinated with the patient&apos;s ongoing thyroid medication and monitoring.</li>
+                <li>Follow-up also ensures the Ayurvedic plan continues to stay coordinated with the patient's ongoing thyroid medication and monitoring.</li>
               </ul>
             </div>
 
@@ -156,7 +156,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>In-house herbal medicines, prepared with attention to quality and consistency.</li>
                 <li>In-house pathology support for tracking thyroid function alongside the Ayurvedic treatment plan.</li>
                 <li>A peaceful ashram environment suited to patients managing a condition that benefits from a calm, disciplined daily routine.</li>
-                <li>Experienced doctors who coordinate Ayurvedic care with a patient&apos;s existing thyroid medication rather than working in isolation.</li>
+                <li>Experienced doctors who coordinate Ayurvedic care with a patient's existing thyroid medication rather than working in isolation.</li>
                 <li>Daily OPD availability, with the ashram and clinic open seven days a week.</li>
                 <li>Free OPD consultation on the 15th of every month, offering an accessible starting point for patients exploring Ayurvedic thyroid support.</li>
               </ul>
@@ -177,7 +177,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients who have completed initial diagnosis and want an additional, coordinated layer of lifestyle and dietary support.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 7 — What to Expect During Your Visit */}
@@ -234,11 +234,11 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Rather than offering a single generic protocol, Balprada tailors each thyroid care plan to whether the imbalance is hypothyroid or hyperthyroid, along with the patient&apos;s broader digestive and metabolic pattern.</li>
+                <li>Rather than offering a single generic protocol, Balprada tailors each thyroid care plan to whether the imbalance is hypothyroid or hyperthyroid, along with the patient's broader digestive and metabolic pattern.</li>
                 <li>Ayurvedic medicine, diet, and stress-support practices such as yoga and meditation are planned together as one coordinated approach rather than separate, disconnected services.</li>
                 <li>The in-house pathology lab allows the care team to track thyroid markers directly, keeping the Ayurvedic plan closely aligned with measurable progress.</li>
                 <li>The ashram-based setting offers a calm, structured environment that can support the discipline needed for sustained hormonal balance.</li>
-                <li>The care team remains closely coordinated with each patient&apos;s existing prescribed treatment, ensuring the Ayurvedic plan complements rather than conflicts with ongoing medical care.</li>
+                <li>The care team remains closely coordinated with each patient's existing prescribed treatment, ensuring the Ayurvedic plan complements rather than conflicts with ongoing medical care.</li>
               </ul>
             </div>
 
@@ -249,7 +249,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Thyroid-related imbalance is generally a long-term condition, so Balprada&apos;s approach is built around sustained care and regular monitoring rather than a one-time treatment.</li>
+                <li>Thyroid-related imbalance is generally a long-term condition, so Balprada's approach is built around sustained care and regular monitoring rather than a one-time treatment.</li>
                 <li>Patients are encouraged to continue their prescribed medication and thyroid function testing throughout the Ayurvedic treatment period.</li>
                 <li>Gradual adoption of the diet and lifestyle principles taught during consultation is encouraged as an ongoing habit, not just for the treatment period.</li>
                 <li>Seasonal changes can influence metabolism and energy levels, so guidance may be adjusted through the year to help maintain balance.</li>

@@ -74,7 +74,7 @@ export default function AyurvedicTreatmentCostKanth() {
                   facilities.
                 </li>
                 <li>
-                  The hospital&apos;s website does not publish a price list,
+                  The hospital's website does not publish a price list,
                   consultation fee or treatment package, and this page does not
                   invent any figures.
                 </li>
@@ -394,7 +394,7 @@ export default function AyurvedicTreatmentCostKanth() {
                   hyperthyroidism, involves periodic testing.
                 </li>
                 <li>
-                  Women&apos;s wellness, including hormonal balance, menstrual
+                  Women's wellness, including hormonal balance, menstrual
                   health and weakness, is handled privately and sensitively.
                 </li>
                 <li>
@@ -412,7 +412,7 @@ export default function AyurvedicTreatmentCostKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s social service includes a Vridhashram for
+                  Balprada's social service includes a Vridhashram for
                   elderly and unsupported people and the Navtarun Ashram for
                   children in need.
                 </li>
@@ -448,7 +448,7 @@ export default function AyurvedicTreatmentCostKanth() {
                   <a href="tel:9410447000" className="hover:underline">
                     9410447000
                   </a>{" "}
-                  and explain the patient&apos;s age, main concern and how long
+                  and explain the patient's age, main concern and how long
                   it has been present.
                 </li>
                 <li>
@@ -489,7 +489,7 @@ export default function AyurvedicTreatmentCostKanth() {
                 </li>
                 <li>
                   The second step is an Ayurvedic plan built around
-                  Balprada&apos;s medicines, diet discipline and lifestyle
+                  Balprada's medicines, diet discipline and lifestyle
                   correction where suitable.
                 </li>
                 <li>
@@ -531,7 +531,7 @@ export default function AyurvedicTreatmentCostKanth() {
                   affects travel and food expenses.
                 </li>
                 <li>
-                  Check the OPD timing and the doctor&apos;s availability before
+                  Check the OPD timing and the doctor's availability before
                   travelling, to avoid a wasted trip.
                 </li>
                 <li>

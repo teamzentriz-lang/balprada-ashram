@@ -96,7 +96,7 @@ export default function BalpradaPanchakarmaTreatment() {
                 <li>
                   The word panchakarma means five actions, and it refers to a
                   group of Ayurvedic cleansing therapies designed to support
-                  the body&apos;s natural balance and help remove accumulated
+                  the body's natural balance and help remove accumulated
                   imbalance.
                 </li>
                 <li>
@@ -114,7 +114,7 @@ export default function BalpradaPanchakarmaTreatment() {
                 <li>
                   Panchakarma is not a single treatment for every person. The
                   right therapies, their order and their duration depend on the
-                  person&apos;s condition, age, strength and digestion.
+                  person's condition, age, strength and digestion.
                 </li>
               </ul>
             </section>
@@ -139,7 +139,7 @@ export default function BalpradaPanchakarmaTreatment() {
                 <li>
                   Patients with serious conditions such as kidney failure,
                   liver disease, heart disease, cancer or uncontrolled diabetes
-                  must follow their specialist&apos;s treatment, and
+                  must follow their specialist's treatment, and
                   panchakarma is considered only after careful assessment of
                   strength and safety.
                 </li>
@@ -280,7 +280,7 @@ export default function BalpradaPanchakarmaTreatment() {
                 <li>
                   Pregnant women, young children, older adults with frailty and
                   people with serious heart, kidney, liver or bleeding
-                  conditions need a doctor&apos;s careful judgement before any
+                  conditions need a doctor's careful judgement before any
                   therapy.
                 </li>
                 <li>
@@ -419,7 +419,7 @@ export default function BalpradaPanchakarmaTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Naturopathy uses simple, nature-led practices and
-                      supportive routines that work with the body&apos;s
+                      supportive routines that work with the body's
                       natural healing capacity and fit well with a cleansing
                       and recovery plan.
                     </li>
@@ -486,7 +486,7 @@ export default function BalpradaPanchakarmaTreatment() {
                 </li>
                 <li>
                   Cancer supportive care for strength, energy, diet and
-                  emotional balance, offered alongside the patient&apos;s
+                  emotional balance, offered alongside the patient's
                   primary oncology treatment.
                 </li>
                 <li>
@@ -495,7 +495,7 @@ export default function BalpradaPanchakarmaTreatment() {
                   and metabolic balance.
                 </li>
                 <li>
-                  Women&apos;s wellness care for hormonal balance, menstrual
+                  Women's wellness care for hormonal balance, menstrual
                   health and weakness, with private and respectful
                   consultation.
                 </li>

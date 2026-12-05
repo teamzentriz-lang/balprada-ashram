@@ -103,7 +103,7 @@ export default function BalpradaAyurvedicHospital() {
                 At Balprada, this approach is followed with strict adherence to
                 classical Ayurvedic texts while ensuring that hygiene standards,
                 doctor qualifications, and treatment protocols meet contemporary
-                healthcare expectations. Patients don&apos;t have to choose
+                healthcare expectations. Patients don't have to choose
                 between authenticity and quality — they get both.
               </p>
             </div>
@@ -168,8 +168,8 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <p className="text-gray-700">
                     From acidity and IBS to diabetes management and
-                    weight-related concerns, Balprada&apos;s physicians design
-                    personalized treatment plans based on each patient&apos;s
+                    weight-related concerns, Balprada's physicians design
+                    personalized treatment plans based on each patient's
                     Prakriti (body constitution) rather than following a
                     one-size-fits-all approach.
                   </p>
@@ -177,7 +177,7 @@ export default function BalpradaAyurvedicHospital() {
 
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">
-                    5. Women&apos;s Health and Infertility Care
+                    5. Women's Health and Infertility Care
                   </h3>
                   <p className="text-gray-700">
                     Balprada also provides Ayurvedic solutions for PCOD/PCOS,
@@ -192,7 +192,7 @@ export default function BalpradaAyurvedicHospital() {
                     6. Kidney and Urinary Care
                   </h3>
                   <p className="text-gray-700">
-                    One of Balprada&apos;s core specializations is Ayurvedic
+                    One of Balprada's core specializations is Ayurvedic
                     management of kidney and urinary disorders — an area where
                     the hospital has built particularly strong expertise.
                     Patients with kidney stones, recurrent UTIs, elevated
@@ -204,7 +204,7 @@ export default function BalpradaAyurvedicHospital() {
                   </p>
                   <p className="text-gray-700 mt-3">
                     Unlike conventional treatment, which often moves quickly
-                    toward dialysis for declining kidney function, Balprada&apos;s
+                    toward dialysis for declining kidney function, Balprada's
                     approach focuses on slowing disease progression, managing
                     creatinine and urea levels naturally, and improving overall
                     renal function where possible. This has made the hospital a
@@ -252,7 +252,7 @@ export default function BalpradaAyurvedicHospital() {
                   </p>
                   <p className="text-gray-700 mt-3">
                     This is offered as a complementary, supportive approach —
-                    working alongside a patient&apos;s cardiologist rather than
+                    working alongside a patient's cardiologist rather than
                     replacing emergency cardiac care — with a focus on improving
                     long-term heart health, managing risk factors like
                     cholesterol and hypertension, and reducing dependency on
@@ -283,8 +283,8 @@ export default function BalpradaAyurvedicHospital() {
 
               <p className="text-gray-700 mb-4">
                 What sets Balprada apart as an Ayurvedic hospital in Moradabad is
-                its research-oriented mindset. The physicians here don&apos;t
-                merely prescribe generic remedies; they study each patient&apos;s
+                its research-oriented mindset. The physicians here don't
+                merely prescribe generic remedies; they study each patient's
                 case history, current lifestyle, and constitution before
                 designing a treatment roadmap. This case-specific approach
                 significantly improves treatment outcomes and reduces recovery
@@ -293,7 +293,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <p className="text-gray-700">
-                The hospital&apos;s team includes BAMS and MD (Ayurveda)
+                The hospital's team includes BAMS and MD (Ayurveda)
                 qualified doctors who bring both academic grounding and
                 practical clinical experience. Continuous research into
                 classical formulations and their modern applications ensures
@@ -366,7 +366,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Chronic joint pain, arthritis, or spinal issues that haven&apos;t improved with conventional treatment</li>
+                <li>Chronic joint pain, arthritis, or spinal issues that haven't improved with conventional treatment</li>
                 <li>Kidney stones, recurrent UTIs, elevated creatinine, or early-stage CKD</li>
                 <li>Fatty liver, elevated liver enzymes, jaundice, or hepatitis-related complications</li>
                 <li>High blood pressure, high cholesterol, or a need for supportive heart health management</li>
@@ -431,59 +431,59 @@ export default function BalpradaAyurvedicHospital() {
               <div className="space-y-4 mb-6">
 
                 {/* Main Branch */}
-<div className="flex items-start gap-3">
-  <MapPin
-    size={20}
-    className="text-black mt-1 shrink-0"
-  />
+                <div className="flex items-start gap-3">
+                  <MapPin
+                    size={20}
+                    className="text-black mt-1 shrink-0"
+                  />
 
-  <div>
-    <p className="font-semibold">Main Branch</p>
-    <p className="text-black">
-      Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau,
-      Tehsil Bilari, District Moradabad, Uttar Pradesh 244415
-    </p>
-  </div>
-</div>
+                  <div>
+                    <p className="font-semibold">Main Branch</p>
+                    <p className="text-black">
+                      Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau,
+                      Tehsil Bilari, District Moradabad, Uttar Pradesh 244415
+                    </p>
+                  </div>
+                </div>
 
-{/* Moradabad Branch */}
-<div className="flex items-start gap-3 mt-4">
-  <MapPin
-    size={20}
-    className="text-black mt-1 shrink-0"
-  />
+                {/* Moradabad Branch */}
+                <div className="flex items-start gap-3 mt-4">
+                  <MapPin
+                    size={20}
+                    className="text-black mt-1 shrink-0"
+                  />
 
-  <div>
-    <p className="font-semibold">Moradabad Branch</p>
-    <p className="text-black">
-      F-19, Sector-13, New Moradabad, Delhi Road,
-      Moradabad, Uttar Pradesh 244001
-    </p>
-  </div>
-</div>
+                  <div>
+                    <p className="font-semibold">Moradabad Branch</p>
+                    <p className="text-black">
+                      F-19, Sector-13, New Moradabad, Delhi Road,
+                      Moradabad, Uttar Pradesh 244001
+                    </p>
+                  </div>
+                </div>
 
                 <div className="flex items-start gap-3">
-  <Phone
-    size={20}
-    className="text-black mt-1 shrink-0"
-  />
+                  <Phone
+                    size={20}
+                    className="text-black mt-1 shrink-0"
+                  />
 
-  <div>
-    <p className="font-semibold">Contact Balprada</p>
+                  <div>
+                    <p className="font-semibold">Contact Balprada</p>
 
-    <div className="flex items-center gap-3 text-black">
-      <a href="tel:9410447000" className="hover:underline">
-        9410447000
-      </a>
+                    <div className="flex items-center gap-3 text-black">
+                      <a href="tel:9410447000" className="hover:underline">
+                        9410447000
+                      </a>
 
-      <span className="text-gray-400">|</span>
+                      <span className="text-gray-400">|</span>
 
-      <a href="tel:8126364606" className="hover:underline">
-        8126364606
-      </a>
-    </div>
-  </div>
-</div>
+                      <a href="tel:8126364606" className="hover:underline">
+                        8126364606
+                      </a>
+                    </div>
+                  </div>
+                </div>
 
               </div>
 

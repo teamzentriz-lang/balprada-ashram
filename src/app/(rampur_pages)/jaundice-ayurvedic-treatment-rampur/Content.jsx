@@ -15,7 +15,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
     },
     {
       q: "Q3. Should I get tests done first?",
-      a: "Yes, liver function tests and an ultrasound help identify the cause, and Balprada&apos;s pathology lab can support testing.",
+      a: "Yes, liver function tests and an ultrasound help identify the cause, and Balprada's pathology lab can support testing.",
     },
     {
       q: "Q4. Can I continue my allopathic medicines?",
@@ -31,7 +31,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
     },
     {
       q: "Q7. Is Panchakarma suitable for jaundice?",
-      a: "It depends on the patient&apos;s strength and cause, and the doctor decides only after assessment.",
+      a: "It depends on the patient's strength and cause, and the doctor decides only after assessment.",
     },
     {
       q: "Q8. Is there a free consultation?",
@@ -39,7 +39,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
     },
     {
       q: "Q9. How do I book an appointment?",
-      a: "Call or WhatsApp 8126364606 for the main branch, or 9410447000 for the Moradabad branch, or use the website&apos;s appointment page.",
+      a: "Call or WhatsApp 8126364606 for the main branch, or 9410447000 for the Moradabad branch, or use the website's appointment page.",
     },
   ];
 
@@ -71,7 +71,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                   programme.
                 </li>
                 <li>
-                  Balprada&apos;s own approach says that assessment, diet
+                  Balprada's own approach says that assessment, diet
                   discipline and monitored care are important for recovery,
                   which means the focus is on understanding the cause first and
                   then supporting the body through food, routine and suitable
@@ -212,7 +212,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                       side effects.
                     </li>
                     <li>
-                      Balprada&apos;s Liver and Digestive Care approach
+                      Balprada's Liver and Digestive Care approach
                       combines consultation, food guidance, routine correction
                       and monitored herbal care, with the aim of supporting
                       liver metabolism and digestion together.
@@ -240,7 +240,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       The first step is a detailed consultation in which the
-                      doctor listens to the patient&apos;s symptoms, asks how
+                      doctor listens to the patient's symptoms, asks how
                       long the yellowing has been present and reviews recent
                       illness, travel, food habits and medicines.
                     </li>
@@ -273,7 +273,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                       Herbal care is suggested only when suitable for the
                       individual patient, and the dose and duration are decided
                       by the doctor rather than chosen from internet advice or
-                      other people&apos;s experiences.
+                      other people's experiences.
                     </li>
                     <li>
                       Monitoring is an important part of the plan, so patients
@@ -318,7 +318,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                     <li>
                       The ashram offers yoga, meditation and naturopathy, and
                       the doctor decides whether any of these suit the
-                      patient&apos;s strength and stage of illness.
+                      patient's strength and stage of illness.
                     </li>
                     <li>
                       Panchakarma therapies are planned only after individual
@@ -383,7 +383,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                       environment.
                     </li>
                     <li>
-                      The founder&apos;s vision of seva, or selfless service,
+                      The founder's vision of seva, or selfless service,
                       continues to shape how patients are welcomed, with
                       careful listening and clear explanation of the care plan.
                     </li>
@@ -432,7 +432,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                     <li>
                       Families are advised to call before travelling,
                       especially when the patient is weak or when a specific
-                      vaidya&apos;s availability is needed.
+                      vaidya's availability is needed.
                     </li>
                   </ul>
                 </div>
@@ -462,7 +462,7 @@ export default function BalpradaJaundiceAyurvedicTreatment() {
                     </li>
                     <li>
                       Bring a family member who can describe the
-                      patient&apos;s symptoms and remember the diet and routine
+                      patient's symptoms and remember the diet and routine
                       advice that will be given during the visit.
                     </li>
                   </ul>

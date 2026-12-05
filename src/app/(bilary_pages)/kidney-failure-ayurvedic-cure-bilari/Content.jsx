@@ -23,7 +23,7 @@ export default function KidneyFailureAyurvedicTreatmentInBilari() {
     },
     {
       q: "Can I stop dialysis or my medicines?",
-      a: "No, please never stop dialysis or prescribed medicines without your nephrologist&apos;s advice. Ayurvedic care is offered as support only.",
+      a: "No, please never stop dialysis or prescribed medicines without your nephrologist's advice. Ayurvedic care is offered as support only.",
     },
     {
       q: "Is free consultation available?",
@@ -121,7 +121,7 @@ export default function KidneyFailureAyurvedicTreatmentInBilari() {
                   What Ayurvedic care can offer is supportive help. It may
                   support digestion, appetite, strength and comfort, and may help
                   patients follow a kidney-friendly routine alongside their
-                  nephrologist&apos;s advice.
+                  nephrologist's advice.
                 </li>
                 <li>
                   In earlier stages, good diet, sugar and blood pressure control
@@ -277,7 +277,7 @@ export default function KidneyFailureAyurvedicTreatmentInBilari() {
                 <li>
                   Herbs traditionally used for urinary and kidney support include
                   Punarnava, Gokshura, Varuna, Pashanbhed and Guduchi. The choice
-                  depends on the patient&apos;s stage, strength and reports, and
+                  depends on the patient's stage, strength and reports, and
                   unsuitable herbs are avoided in weak kidneys.
                 </li>
                 <li>
@@ -403,7 +403,7 @@ export default function KidneyFailureAyurvedicTreatmentInBilari() {
                 <li>
                   Simple breathing practices and meditation can help reduce
                   stress and support blood pressure. Balprada offers yoga and
-                  meditation guidance suited to each patient&apos;s strength and
+                  meditation guidance suited to each patient's strength and
                   condition.
                 </li>
                 <li>

@@ -98,9 +98,9 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Having a pathology lab within the hospital allows doctors to review relevant health parameters without sending patients elsewhere for basic testing.</li>
                 <li>It supports a more connected care experience, where consultation, diagnosis, and treatment planning happen in a coordinated manner.</li>
                 <li>In-house testing reduces the time and effort patients would otherwise spend visiting a separate diagnostic center.</li>
-                <li>It allows the treating doctor to track changes in a patient&apos;s condition more efficiently across follow-up visits.</li>
+                <li>It allows the treating doctor to track changes in a patient's condition more efficiently across follow-up visits.</li>
                 <li>For chronic conditions requiring regular monitoring, having lab support on-site makes consistent tracking more practical for patients.</li>
-                <li>This integration reflects Balprada&apos;s broader approach of offering complete, coordinated care rather than fragmented services.</li>
+                <li>This integration reflects Balprada's broader approach of offering complete, coordinated care rather than fragmented services.</li>
                 <li>Patients traveling from outside Moradabad especially benefit from being able to complete consultation and testing in a single visit.</li>
                 <li>It also reduces the chance of delayed treatment decisions that can happen when test results take longer to arrive from an external facility.</li>
               </ul>
@@ -115,13 +115,13 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>While Ayurveda&apos;s diagnostic approach traditionally includes pulse examination and detailed history-taking, modern pathology testing adds an additional layer of objective data.</li>
-                <li>Lab results can help confirm or clarify findings from the doctor&apos;s clinical assessment.</li>
+                <li>While Ayurveda's diagnostic approach traditionally includes pulse examination and detailed history-taking, modern pathology testing adds an additional layer of objective data.</li>
+                <li>Lab results can help confirm or clarify findings from the doctor's clinical assessment.</li>
                 <li>Testing supports safer treatment planning, particularly for patients with chronic conditions like diabetes, kidney concerns, or thyroid imbalance.</li>
                 <li>Pathology results are useful for tracking progress over time, helping both the doctor and patient understand how the body is responding to treatment.</li>
                 <li>Combining traditional assessment with laboratory data reflects a thoughtful, well-rounded approach to patient care.</li>
                 <li>This integration is particularly valuable for patients managing more than one health concern at a time.</li>
-                <li>It also supports safer use of herbal medicines, since certain formulations are chosen with an understanding of the patient&apos;s current health parameters.</li>
+                <li>It also supports safer use of herbal medicines, since certain formulations are chosen with an understanding of the patient's current health parameters.</li>
               </ul>
             </div>
 
@@ -142,7 +142,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Complete Blood Count (CBC):</strong> A general test that provides an overview of overall health and can help identify underlying concerns.</li>
                 <li><strong>Urine Analysis:</strong> Relevant for kidney and urinary tract-related monitoring.</li>
                 <li>The exact tests recommended for each patient depend on their specific condition and are decided by the treating doctor.</li>
-                <li>Additional or specialized tests can be discussed with the doctor if a patient&apos;s condition requires more specific diagnostic information.</li>
+                <li>Additional or specialized tests can be discussed with the doctor if a patient's condition requires more specific diagnostic information.</li>
               </ul>
             </div>
 
@@ -167,15 +167,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 6 — Care Process */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                How Pathology Support Fits into Balprada&apos;s Care Process
+                How Pathology Support Fits into Balprada's Care Process
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Initial Assessment:</strong> The doctor reviews the patient&apos;s history and symptoms and determines whether diagnostic testing would support the treatment plan.</li>
-                <li><strong>Testing Conducted On-Site:</strong> Relevant tests are conducted within the hospital&apos;s own pathology facility, reducing the need for external referrals.</li>
-                <li><strong>Result Review:</strong> The doctor reviews results alongside the patient&apos;s overall clinical picture to refine the Ayurvedic treatment plan.</li>
-                <li><strong>Ongoing Monitoring:</strong> For chronic conditions, periodic testing helps track how the patient&apos;s health is progressing over time.</li>
+                <li><strong>Initial Assessment:</strong> The doctor reviews the patient's history and symptoms and determines whether diagnostic testing would support the treatment plan.</li>
+                <li><strong>Testing Conducted On-Site:</strong> Relevant tests are conducted within the hospital's own pathology facility, reducing the need for external referrals.</li>
+                <li><strong>Result Review:</strong> The doctor reviews results alongside the patient's overall clinical picture to refine the Ayurvedic treatment plan.</li>
+                <li><strong>Ongoing Monitoring:</strong> For chronic conditions, periodic testing helps track how the patient's health is progressing over time.</li>
                 <li><strong>Informed Adjustments:</strong> Treatment plans, including diet and herbal guidance, may be adjusted based on testing outcomes.</li>
                 <li><strong>Patient Communication:</strong> Results are explained to patients in a clear, understandable way, helping them stay informed about their own health.</li>
               </ul>
@@ -212,7 +212,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Treatment plans can be more precisely tailored based on actual test results rather than symptoms alone.</li>
                 <li>Follow-up visits become more meaningful, as doctors can directly compare current results with previous ones.</li>
                 <li>Patients gain a clearer understanding of their own health status, which can support better adherence to lifestyle and diet guidance.</li>
-                <li>The convenience of on-site testing supports better consistency in follow-up, since patients are more likely to complete recommended tests when they don&apos;t need to travel elsewhere.</li>
+                <li>The convenience of on-site testing supports better consistency in follow-up, since patients are more likely to complete recommended tests when they don't need to travel elsewhere.</li>
                 <li>This combined approach reflects a balanced model of care that respects both traditional Ayurvedic wisdom and the value of modern diagnostics.</li>
                 <li>Patients often find it reassuring to have both a traditional consultation and objective test data supporting the same treatment recommendation.</li>
               </ul>
@@ -222,19 +222,19 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 9 — Broader Facilities */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Broader Facilities Supporting Patient Care
+                Balprada's Broader Facilities Supporting Patient Care
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma:</strong> Traditional cleansing therapies planned according to individual assessment.</li>
                 <li><strong>Yoga:</strong> Structured sessions supporting balance across body, breath, and mind.</li>
-                <li><strong>Naturopathy:</strong> Nature-based practices that work with the body&apos;s own healing capacity.</li>
+                <li><strong>Naturopathy:</strong> Nature-based practices that work with the body's own healing capacity.</li>
                 <li><strong>Meditation:</strong> Guided sessions supporting emotional steadiness and rest.</li>
                 <li><strong>Physiotherapy:</strong> Support for safe movement and mobility during recovery.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported by naturally grown food options.</li>
                 <li><strong>Ashram Environment:</strong> A calm, disciplined setting that supports long-term healing and routine consistency.</li>
-                <li>Pathology testing works alongside these facilities as part of Balprada&apos;s overall, connected approach to patient care.</li>
+                <li>Pathology testing works alongside these facilities as part of Balprada's overall, connected approach to patient care.</li>
               </ul>
             </div>
 
@@ -303,7 +303,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-black mb-6">
-                Patients interested in exploring Ayurvedic treatment with integrated pathology support can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring diagnostic testing, the hospital&apos;s in-house pathology lab provides convenient, on-site support.
+                Patients interested in exploring Ayurvedic treatment with integrated pathology support can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring diagnostic testing, the hospital's in-house pathology lab provides convenient, on-site support.
               </p>
 
 

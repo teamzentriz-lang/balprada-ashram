@@ -241,7 +241,7 @@ export default function BalpradaHighBPTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic care for high blood pressure is planned
-                around each patient&apos;s specific readings, lifestyle and
+                around each patient's specific readings, lifestyle and
                 overall health picture.
               </p>
 
@@ -252,7 +252,7 @@ export default function BalpradaHighBPTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors review the patient&apos;s blood pressure
+                      Our doctors review the patient's blood pressure
                       history, current readings, lifestyle habits and any
                       existing medical reports.
                     </li>
@@ -267,7 +267,7 @@ export default function BalpradaHighBPTreatment() {
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the dominant
+                      patient's constitution (Prakriti) and the dominant
                       dosha imbalance involved.
                     </li>
                   </ul>
@@ -289,7 +289,7 @@ export default function BalpradaHighBPTreatment() {
                     </li>
                     <li>
                       Herbal support is generally aimed at complementing the
-                      patient&apos;s routine and, where suitable, their existing
+                      patient's routine and, where suitable, their existing
                       medical treatment.
                     </li>
                     <li>
@@ -369,7 +369,7 @@ export default function BalpradaHighBPTreatment() {
                     </li>
                     <li>
                       Activity plans are introduced gradually, with attention to
-                      the patient&apos;s strength and any related health
+                      the patient's strength and any related health
                       conditions.
                     </li>
                   </ul>
@@ -387,7 +387,7 @@ export default function BalpradaHighBPTreatment() {
                     </li>
                     <li>
                       Therapies are planned individually, based on the
-                      patient&apos;s strength, dosha balance and overall
+                      patient's strength, dosha balance and overall
                       cardiovascular health.
                     </li>
                     <li>
@@ -486,7 +486,7 @@ export default function BalpradaHighBPTreatment() {
                 Herbal recommendations vary from patient to patient based on
                 their constitution, current readings and any existing
                 medication. Herbs should always be taken under a qualified
-                vaidya&apos;s guidance, especially alongside prescribed blood
+                vaidya's guidance, especially alongside prescribed blood
                 pressure medication.
               </p>
             </section>

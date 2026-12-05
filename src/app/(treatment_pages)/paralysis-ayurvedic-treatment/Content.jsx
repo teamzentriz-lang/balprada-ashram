@@ -217,7 +217,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                 <li>
                   Ayurvedic supportive care is most suitable during the recovery
                   and rehabilitation phase, once the patient is medically stable
-                  and under a treating physician&apos;s guidance.
+                  and under a treating physician's guidance.
                 </li>
                 <li>
                   Patients and families are strongly encouraged to seek
@@ -231,12 +231,12 @@ export default function BalpradaParalysisAyurvedicTreatment() {
             {/* Section 5 — Ayurvedic Approach */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-6 text-gray-900">
-                Balprada&apos;s Ayurvedic Approach to Paralysis Care
+                Balprada's Ayurvedic Approach to Paralysis Care
               </h2>
 
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
-                  Detailed consultation to understand the patient&apos;s
+                  Detailed consultation to understand the patient's
                   Prakriti (constitution), medical history, current reports and
                   ongoing treatment.
                 </li>
@@ -246,19 +246,19 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                   differently.
                 </li>
                 <li>
-                  Personalized herbal medicine plan prepared using Balprada&apos;s
+                  Personalized herbal medicine plan prepared using Balprada's
                   in-house Ayurvedic formulations.
                 </li>
                 <li>
                   Structured Panchakarma-based therapy plan where suitable for
-                  the individual&apos;s condition and stage of recovery.
+                  the individual's condition and stage of recovery.
                 </li>
                 <li>
                   Physiotherapy support to help maintain and gradually improve
                   mobility of the affected limbs.
                 </li>
                 <li>
-                  Yoga and guided movement practices suited to the patient&apos;s
+                  Yoga and guided movement practices suited to the patient's
                   current physical capacity.
                 </li>
                 <li>
@@ -298,7 +298,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                 </li>
                 <li>
                   Nasya (nasal therapy) may be included where appropriate for
-                  the individual&apos;s assessment.
+                  the individual's assessment.
                 </li>
                 <li>
                   Swedana (herbal steam therapy) may support muscle relaxation
@@ -306,11 +306,11 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                 </li>
                 <li>
                   Pizhichil and other oil-based therapies may be considered
-                  depending on the patient&apos;s tolerance and condition.
+                  depending on the patient's tolerance and condition.
                 </li>
                 <li>
                   Every Panchakarma therapy is recommended only after the
-                  treating doctor&apos;s personal evaluation, since paralysis
+                  treating doctor's personal evaluation, since paralysis
                   cases vary significantly between patients.
                 </li>
               </ul>
@@ -368,7 +368,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                 </li>
                 <li>
                   Gradual strengthening exercises introduced according to the
-                  patient&apos;s recovery stage.
+                  patient's recovery stage.
                 </li>
                 <li>
                   Balance and coordination practice to support safer, more
@@ -436,7 +436,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
 
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
-                  Gentle yoga practices adapted to the patient&apos;s mobility
+                  Gentle yoga practices adapted to the patient's mobility
                   level, introduced gradually under guidance.
                 </li>
                 <li>
@@ -448,7 +448,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                   recovery.
                 </li>
                 <li>
-                  Adequate rest and quality sleep to support the body&apos;s
+                  Adequate rest and quality sleep to support the body's
                   natural healing processes.
                 </li>
                 <li>
@@ -470,7 +470,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
 
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
-                  35 years of experience in Ayurvedic care since the hospital&apos;s
+                  35 years of experience in Ayurvedic care since the hospital's
                   founding in 1991.
                 </li>
                 <li>
@@ -517,13 +517,13 @@ export default function BalpradaParalysisAyurvedicTreatment() {
               <ul className="text-gray-700 space-y-3 list-disc pl-5">
                 <li>
                   <span className="font-semibold">Consultation –</span> The
-                  doctor reviews the patient&apos;s history, current reports,
+                  doctor reviews the patient's history, current reports,
                   medication and stage of paralysis before suggesting the next
                   step.
                 </li>
                 <li>
                   <span className="font-semibold">Ayurvedic Plan –</span> Care
-                  is planned using Balprada&apos;s Ayurvedic medicines,
+                  is planned using Balprada's Ayurvedic medicines,
                   Panchakarma therapies and lifestyle correction suited to the
                   individual.
                 </li>
@@ -555,14 +555,14 @@ export default function BalpradaParalysisAyurvedicTreatment() {
                   recovery and rehabilitation phase.
                 </li>
                 <li>
-                  The consultation includes a review of the patient&apos;s
+                  The consultation includes a review of the patient's
                   medical history, current reports, prescribed medicines and
                   stage of paralysis.
                 </li>
                 <li>
                   Ayurvedic medicines, Panchakarma, physiotherapy, yoga, diet
                   and lifestyle guidance are recommended only according to the
-                  patient&apos;s condition.
+                  patient's condition.
                 </li>
                 <li>
                   Patients should continue emergency and specialist neurological
@@ -671,7 +671,7 @@ export default function BalpradaParalysisAyurvedicTreatment() {
               </div>
             </div>
 
-            
+
           </div>
 
           {/* Sidebar */}

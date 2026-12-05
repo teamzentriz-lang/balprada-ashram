@@ -199,7 +199,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-6">
-                At Balprada, Ayurvedic care for liver enlargement is planned around the patient&apos;s specific underlying cause, current symptoms and overall constitution.
+                At Balprada, Ayurvedic care for liver enlargement is planned around the patient's specific underlying cause, current symptoms and overall constitution.
               </p>
 
 
@@ -211,10 +211,10 @@ export default function BalpradaAyurvedicHospital() {
                     1. Detailed Consultation and Assessment
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Our doctors carefully review the patient&apos;s history, symptoms, lifestyle habits and any existing diagnostic reports.</li>
+                    <li>Our doctors carefully review the patient's history, symptoms, lifestyle habits and any existing diagnostic reports.</li>
                     <li>Assessment includes checking abdominal tenderness, digestion, appetite, energy levels and associated symptoms.</li>
                     <li>Ultrasound, blood test or liver function reports, where available, are reviewed to understand the underlying cause and severity.</li>
-                    <li>A personalized care plan is created based on the patient&apos;s constitution (Prakriti) and the dominant dosha imbalance involved.</li>
+                    <li>A personalized care plan is created based on the patient's constitution (Prakriti) and the dominant dosha imbalance involved.</li>
                   </ul>
                 </div>
 
@@ -252,8 +252,8 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Select Panchakarma-based procedures may be considered for suitable patients to support detoxification and reduce Ama accumulation.</li>
-                    <li>Therapies are planned individually, based on the patient&apos;s strength, dosha balance and the underlying cause of enlargement.</li>
-                    <li>Supportive therapies aim to ease discomfort, reduce heaviness and support the liver&apos;s natural recovery process.</li>
+                    <li>Therapies are planned individually, based on the patient's strength, dosha balance and the underlying cause of enlargement.</li>
+                    <li>Supportive therapies aim to ease discomfort, reduce heaviness and support the liver's natural recovery process.</li>
                   </ul>
                 </div>
 

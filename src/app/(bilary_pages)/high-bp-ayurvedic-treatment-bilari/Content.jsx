@@ -11,7 +11,7 @@ export default function HighBPAyurvedicTreatmentInBilari() {
     },
     {
       q: "Can I stop my BP tablets if readings become normal?",
-      a: "No, please never stop prescribed tablets without your doctor&apos;s advice. Normal readings often mean the medicine is working.",
+      a: "No, please never stop prescribed tablets without your doctor's advice. Normal readings often mean the medicine is working.",
     },
     {
       q: "Which reports should I bring to the first visit?",
@@ -363,7 +363,7 @@ export default function HighBPAyurvedicTreatmentInBilari() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Balprada offers yoga and meditation guidance suited to each
-                  patient&apos;s strength and condition. Gentle practices such as
+                  patient's strength and condition. Gentle practices such as
                   Tadasana, Vajrasana and Shavasana can support calm and
                   flexibility.
                 </li>

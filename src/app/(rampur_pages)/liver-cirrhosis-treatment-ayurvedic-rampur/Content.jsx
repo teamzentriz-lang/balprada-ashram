@@ -74,7 +74,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
                   medicine.
                 </li>
                 <li>
-                  This page explains what liver cirrhosis is, how Balprada&apos;s
+                  This page explains what liver cirrhosis is, how Balprada's
                   supportive Ayurvedic approach works, what a first visit looks
                   like and how patients from Rampur can reach the hospital.
                 </li>
@@ -181,15 +181,15 @@ export default function BalpradaLiverCirrhosisTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       In Ayurveda, the liver is closely linked with digestive
-                      fire (agni) and with the body&apos;s metabolic processes,
+                      fire (agni) and with the body's metabolic processes,
                       so weak digestion, bloating and irregular appetite are
                       treated as important clues rather than minor complaints.
                     </li>
                     <li>
-                      Balprada&apos;s liver and digestive care focuses on food
+                      Balprada's liver and digestive care focuses on food
                       timing, routine correction and suitable herbal medicines
                       that aim to support digestion and overall metabolism
-                      alongside the patient&apos;s ongoing medical care.
+                      alongside the patient's ongoing medical care.
                     </li>
                     <li>
                       Because cirrhosis is a serious condition, the Ayurvedic
@@ -212,14 +212,14 @@ export default function BalpradaLiverCirrhosisTreatment() {
                       kidney concerns.
                     </li>
                     <li>
-                      The doctor reviews the patient&apos;s history, current
+                      The doctor reviews the patient's history, current
                       symptoms, reports and ongoing medication before suggesting
                       any next step, which keeps the plan safe and personal.
                     </li>
                     <li>
                       Care is adjusted over time through follow-up, since a plan
                       that suits one month may need changes as the
-                      patient&apos;s condition and strength change.
+                      patient's condition and strength change.
                     </li>
                   </ul>
                 </div>
@@ -274,7 +274,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
                       Herbal care is suggested only where suitable for the
                       individual patient, and doses and duration are guided by
                       the doctor rather than self-selected from the internet or
-                      from other patients&apos; experiences.
+                      from other patients' experiences.
                     </li>
                     <li>
                       Patients should never stop prescribed conventional
@@ -388,7 +388,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
                       environment.
                     </li>
                     <li>
-                      The founder&apos;s vision of seva, or selfless service,
+                      The founder's vision of seva, or selfless service,
                       shapes how patients are received, with an emphasis on
                       listening carefully and explaining the care plan clearly.
                     </li>
@@ -438,7 +438,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
                     <li>
                       Families are advised to call before travelling, especially
                       when the patient is weak or when a particular
-                      doctor&apos;s availability is needed.
+                      doctor's availability is needed.
                     </li>
                   </ul>
                 </div>
@@ -469,7 +469,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
                       how long each has been used.
                     </li>
                     <li>
-                      Bring a family member who knows the patient&apos;s history
+                      Bring a family member who knows the patient's history
                       well, as they can answer questions and remember the diet
                       and routine guidance that is given.
                     </li>
@@ -483,7 +483,7 @@ export default function BalpradaLiverCirrhosisTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      The doctor listens to the patient&apos;s concerns, reviews
+                      The doctor listens to the patient's concerns, reviews
                       the reports and asks about appetite, digestion, sleep,
                       swelling, energy and daily habits before explaining the
                       plan.

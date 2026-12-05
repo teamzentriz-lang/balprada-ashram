@@ -15,7 +15,7 @@ export default function BalpradaAyurvedicKidneyCare() {
     },
     {
       q: "Q3. Is Ayurvedic care available for kidney stones?",
-      a: "Yes, supportive consultation is available. Large or blocked stones need a urologist&apos;s opinion.",
+      a: "Yes, supportive consultation is available. Large or blocked stones need a urologist's opinion.",
     },
     {
       q: "Q4. Why is swelling checked so carefully?",
@@ -244,7 +244,7 @@ export default function BalpradaAyurvedicKidneyCare() {
                   Patients on dialysis, or those advised dialysis or transplant
                   evaluation, should never stop or delay it. Ayurvedic care may
                   be considered only as supportive care alongside the treating
-                  nephrologist&apos;s plan.
+                  nephrologist's plan.
                 </li>
                 <li>
                   Please do not stop or change prescribed tablets for blood
@@ -325,7 +325,7 @@ export default function BalpradaAyurvedicKidneyCare() {
                     <li>
                       Salt, protein, potassium and fluid needs differ widely
                       between patients, so the plan is finalised with your
-                      reports and your nephrologist&apos;s advice. Patients are
+                      reports and your nephrologist's advice. Patients are
                       asked not to start any strict diet or fluid limit on their
                       own.
                     </li>
@@ -346,7 +346,7 @@ export default function BalpradaAyurvedicKidneyCare() {
                     </li>
                     <li>
                       Large stones, blocked urine flow, repeated infection or
-                      severe pain need a urologist&apos;s opinion, and patients
+                      severe pain need a urologist's opinion, and patients
                       are guided to seek it promptly instead of delaying care.
                     </li>
                   </ul>
@@ -359,7 +359,7 @@ export default function BalpradaAyurvedicKidneyCare() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada&apos;s yoga programme includes breath and posture
+                      Balprada's yoga programme includes breath and posture
                       practice, routine building and stress support, and it is
                       coordinated with the wider treatment plan after an
                       individual assessment.
@@ -418,7 +418,7 @@ export default function BalpradaAyurvedicKidneyCare() {
                       Painkillers taken without advice, tobacco, alcohol, sugary
                       drinks and heavy late-night meals are best avoided.
                       Potassium-rich and protein-rich foods should be adjusted
-                      only according to your reports and your doctor&apos;s
+                      only according to your reports and your doctor's
                       advice.
                     </li>
                   </ul>
@@ -456,7 +456,7 @@ export default function BalpradaAyurvedicKidneyCare() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Kidney care is a long-term journey, and progress is judged
-                  through how you feel, your reports and your doctor&apos;s
+                  through how you feel, your reports and your doctor's
                   review. Improvement, where it comes, usually follows steady
                   habits, correct medicines, controlled sugar and pressure, and
                   patience.

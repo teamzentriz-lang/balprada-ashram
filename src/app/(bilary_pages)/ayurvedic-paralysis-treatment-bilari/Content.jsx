@@ -407,7 +407,7 @@ export default function AyurvedicParalysisTreatmentInBilari() {
                 <li>
                   Low salt, low oil and controlled sugar are important for stroke
                   prevention. Blood pressure, diabetes and cholesterol diets
-                  should follow the treating doctor&apos;s advice.
+                  should follow the treating doctor's advice.
                 </li>
                 <li>
                   Cold drinks, fried snacks, packaged food, sweets, tobacco and

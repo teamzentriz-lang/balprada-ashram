@@ -109,7 +109,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                Naturopathy is a drugless system of healing that uses natural elements — earth, water, air, sunlight, and diet — to support the body&apos;s own healing processes.
+                Naturopathy is a drugless system of healing that uses natural elements — earth, water, air, sunlight, and diet — to support the body's own healing processes.
               </p>
 
 
@@ -137,7 +137,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700">
-                Unlike conventional treatment, which often targets a specific symptom, naturopathy looks at the person&apos;s overall daily habits — sleep, food, activity, and stress levels — as a connected system.
+                Unlike conventional treatment, which often targets a specific symptom, naturopathy looks at the person's overall daily habits — sleep, food, activity, and stress levels — as a connected system.
               </p>
             </div>
 
@@ -151,7 +151,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Naturopathy has been practiced in India for well over a century, gaining structured recognition through institutions such as the National Institute of Naturopathy and the Central Council for Research in Yoga &amp; Naturopathy</li>
-                <li>It is formally included as one of the recognized systems under India&apos;s AYUSH framework (Ayurveda, Yoga, Unani, Siddha, Homeopathy), reflecting its established place in the country&apos;s healthcare landscape</li>
+                <li>It is formally included as one of the recognized systems under India's AYUSH framework (Ayurveda, Yoga, Unani, Siddha, Homeopathy), reflecting its established place in the country's healthcare landscape</li>
                 <li>Over the years, naturopathy has grown from a niche practice into a widely used complementary approach, particularly for lifestyle-related and chronic conditions</li>
                 <li>In smaller towns and semi-urban areas like Bilari, awareness of naturopathy is growing as more people look for accessible, natural alternatives to manage everyday health issues without heavy dependence on medication</li>
               </ul>
@@ -168,7 +168,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Rising lifestyle diseases — Many families in Bilari are dealing with issues like obesity, high blood pressure, poor digestion, and chronic fatigue linked to modern lifestyle habits</li>
                 <li>Desire for a natural, low-risk approach — Naturopathy appeals to those looking for treatment options with minimal side effects</li>
-                <li>Convenient access — Balprada&apos;s Moradabad facility is close enough for Bilari residents to visit regularly without long travel</li>
+                <li>Convenient access — Balprada's Moradabad facility is close enough for Bilari residents to visit regularly without long travel</li>
                 <li>Combined expertise — Patients benefit from a facility that offers both classical Ayurveda and naturopathy-based care under one roof</li>
                 <li>Preventive health focus — Many visitors come not because they are unwell, but because they want to build long-term resistance to disease through natural means</li>
                 <li>Growing dissatisfaction with quick-fix treatment — Some patients have tried multiple short-term remedies for chronic issues and are now looking for a more root-cause-focused approach</li>
@@ -192,10 +192,10 @@ export default function BalpradaAyurvedicHospital() {
                     Diet Therapy
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Personalized natural diet plans based on the individual&apos;s health condition and constitution</li>
+                    <li>Personalized natural diet plans based on the individual's health condition and constitution</li>
                     <li>Emphasis on fresh, unprocessed, seasonal foods</li>
                     <li>Guidance on eliminating foods that contribute to toxin build-up</li>
-                    <li>Practical meal-timing advice suited to the patient&apos;s daily routine and work schedule</li>
+                    <li>Practical meal-timing advice suited to the patient's daily routine and work schedule</li>
                   </ul>
                 </div>
 
@@ -207,7 +207,7 @@ export default function BalpradaAyurvedicHospital() {
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Use of water in various forms and temperatures to stimulate circulation and relaxation</li>
                     <li>Commonly used for muscular stiffness, stress relief, and general rejuvenation</li>
-                    <li>Includes techniques such as hot and cold water applications suited to the patient&apos;s tolerance and condition</li>
+                    <li>Includes techniques such as hot and cold water applications suited to the patient's tolerance and condition</li>
                   </ul>
                 </div>
 
@@ -231,7 +231,7 @@ export default function BalpradaAyurvedicHospital() {
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Therapeutic massage to relieve muscular tension and improve blood circulation</li>
                     <li>Often combined with herbal oils for added benefit</li>
-                    <li>Adjusted in pressure and technique depending on the patient&apos;s age and health condition</li>
+                    <li>Adjusted in pressure and technique depending on the patient's age and health condition</li>
                   </ul>
                 </div>
 
@@ -241,7 +241,7 @@ export default function BalpradaAyurvedicHospital() {
                     Fasting and Detox Guidance
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Supervised, structured fasting protocols suited to the patient&apos;s health status</li>
+                    <li>Supervised, structured fasting protocols suited to the patient's health status</li>
                     <li>Never recommended without proper physician assessment, especially for patients with existing medical conditions</li>
                     <li>Typically paired with gradual reintroduction of food to avoid digestive strain</li>
                   </ul>
@@ -255,7 +255,7 @@ export default function BalpradaAyurvedicHospital() {
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Practical guidance on sleep, activity levels, and daily routine (dinacharya)</li>
                     <li>Simple, sustainable changes rather than extreme lifestyle overhauls</li>
-                    <li>Guidance tailored to work patterns common in Bilari&apos;s local community, including farming and business schedules</li>
+                    <li>Guidance tailored to work patterns common in Bilari's local community, including farming and business schedules</li>
                   </ul>
                 </div>
 
@@ -298,11 +298,11 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Step 1 – Initial Health Assessment: The physician reviews the patient&apos;s medical history, current lifestyle, diet habits, and specific health concerns</li>
+                <li>Step 1 – Initial Health Assessment: The physician reviews the patient's medical history, current lifestyle, diet habits, and specific health concerns</li>
                 <li>Step 2 – Identifying Root Causes: Rather than only addressing symptoms, the consultation focuses on lifestyle patterns and habits that may be contributing to the problem</li>
                 <li>Step 3 – Customized Natural Care Plan: A plan combining diet changes, appropriate therapies, and daily routine adjustments is created for the individual</li>
                 <li>Step 4 – Therapy Sessions: Based on the plan, the patient undergoes selected therapies such as hydrotherapy, massage, or mud therapy under supervision</li>
-                <li>Step 5 – Follow-Up and Adjustment: Progress is reviewed periodically, and the plan is adjusted as the patient&apos;s condition improves</li>
+                <li>Step 5 – Follow-Up and Adjustment: Progress is reviewed periodically, and the plan is adjusted as the patient's condition improves</li>
                 <li>Step 6 – Long-Term Maintenance Plan: Once the initial concern improves, patients are often given a simplified routine to maintain results independently at home</li>
               </ul>
             </div>
@@ -320,7 +320,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients undergoing ayurvedic treatment for conditions like kidney, liver, or digestive issues often benefit from naturopathy-based diet and lifestyle support running alongside their main treatment</li>
                 <li>Combining both approaches allows for more comprehensive lifestyle correction</li>
                 <li>Better long-term sustainability of health improvements</li>
-                <li>A single, coordinated care team managing both aspects of the patient&apos;s wellness journey</li>
+                <li>A single, coordinated care team managing both aspects of the patient's wellness journey</li>
                 <li>Reduced likelihood of the same health issue recurring after treatment ends</li>
               </ul>
 
@@ -341,7 +341,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Patients are asked to describe their main health concern along with any relevant medical history and current medications</li>
                 <li>The physician may ask detailed questions about daily diet, sleep patterns, work routine, and stress levels, since these form the basis of the natural care plan</li>
-                <li>Basic health parameters may be reviewed to understand the patient&apos;s general condition before recommending any therapy</li>
+                <li>Basic health parameters may be reviewed to understand the patient's general condition before recommending any therapy</li>
                 <li>The consultation concludes with a clear explanation of the recommended therapies, expected outcomes, and realistic timelines — patients are not given vague or exaggerated promises</li>
                 <li>Where relevant, family members are also given simple guidance so the recommended lifestyle changes can be followed consistently at home</li>
               </ul>
@@ -392,8 +392,8 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Naturopathy therapies, especially fasting and detox protocols, should only be undertaken under the guidance of a qualified physician</li>
                 <li>Patients with existing serious medical conditions should always disclose their full medical history before beginning any naturopathy therapy</li>
-                <li>Naturopathy is not intended to replace prescribed medication or ongoing treatment for diagnosed conditions without a doctor&apos;s explicit guidance</li>
-                <li>Balprada&apos;s physicians coordinate naturopathy plans carefully with any other treatment the patient is currently undergoing</li>
+                <li>Naturopathy is not intended to replace prescribed medication or ongoing treatment for diagnosed conditions without a doctor's explicit guidance</li>
+                <li>Balprada's physicians coordinate naturopathy plans carefully with any other treatment the patient is currently undergoing</li>
                 <li>Pregnant women, elderly patients, and those with chronic illnesses are given specially modified plans rather than standard protocols</li>
               </ul>
             </div>
@@ -408,7 +408,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Experienced physicians trained in natural healing methods, working within a properly supervised clinical setting</li>
-                <li>Personalized care plans built around the individual&apos;s specific health condition and lifestyle, not generic templates</li>
+                <li>Personalized care plans built around the individual's specific health condition and lifestyle, not generic templates</li>
                 <li>Combined expertise in both Ayurveda and naturopathy, offering a broader range of natural treatment options</li>
                 <li>Convenient location for patients from Bilari and surrounding areas, avoiding the need to travel to bigger cities</li>
                 <li>Honest, safety-first guidance — therapies are recommended based on suitability, not applied indiscriminately to every patient</li>

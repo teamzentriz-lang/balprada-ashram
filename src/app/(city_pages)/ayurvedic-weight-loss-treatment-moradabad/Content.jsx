@@ -317,7 +317,7 @@ export default function AyurvedicWeightLossTreatmentInMoradabad() {
                   associated conditions.
                 </li>
                 <li>
-                  Balprada&apos;s in-house Ayurvedic medicines are used where
+                  Balprada's in-house Ayurvedic medicines are used where
                   suitable, with attention to quality.
                 </li>
                 <li>
@@ -387,7 +387,7 @@ export default function AyurvedicWeightLossTreatmentInMoradabad() {
                   and the clearing of ama.
                 </li>
                 <li>
-                  Medicines differ according to the patient&apos;s dosha pattern
+                  Medicines differ according to the patient's dosha pattern
                   and associated conditions, so there is no single remedy for all.
                 </li>
                 <li>
@@ -427,7 +427,7 @@ export default function AyurvedicWeightLossTreatmentInMoradabad() {
                   elderly or pregnant women unless advised.
                 </li>
                 <li>
-                  Balprada&apos;s panchakarma facility supports cleansing, balance
+                  Balprada's panchakarma facility supports cleansing, balance
                   and recovery under supervision.
                 </li>
               </ul>
@@ -477,7 +477,7 @@ export default function AyurvedicWeightLossTreatmentInMoradabad() {
                   to PCOS.
                 </li>
                 <li>
-                  Women&apos;s wellness care at Balprada addresses hormonal
+                  Women's wellness care at Balprada addresses hormonal
                   balance and menstrual health.
                 </li>
               </ul>

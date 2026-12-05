@@ -73,7 +73,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
                   website.
                 </li>
                 <li>
-                  You share the patient&apos;s details, a preferred branch and a
+                  You share the patient's details, a preferred branch and a
                   health concern, and the team can then guide you on consultation
                   timing and the next step.
                 </li>
@@ -89,7 +89,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Keep the patient&apos;s name, age and contact number ready, so
+                  Keep the patient's name, age and contact number ready, so
                   the form takes only a few minutes.
                 </li>
                 <li>
@@ -129,7 +129,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Fill in the patient&apos;s details as the form asks, using the
+                  Fill in the patient's details as the form asks, using the
                   name of the person who will be seen by the doctor.
                 </li>
                 <li>
@@ -158,7 +158,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   The form lists Kidney Care, Liver Care, Cancer Support, Heart
-                  Care, Diabetes &amp; Thyroid Care, Women&apos;s Health and
+                  Care, Diabetes &amp; Thyroid Care, Women's Health and
                   Other.
                 </li>
                 <li>
@@ -249,7 +249,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The patient&apos;s name and age, and who is writing on their
+                  The patient's name and age, and who is writing on their
                   behalf.
                 </li>
                 <li>The main health concern in one or two lines.</li>
@@ -303,7 +303,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
                   for the Moradabad Branch.
                 </li>
                 <li>
-                  Calling is best when you want to confirm the doctor&apos;s
+                  Calling is best when you want to confirm the doctor's
                   availability, ask about the day or clear a doubt right away.
                 </li>
                 <li>
@@ -328,7 +328,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
                   when you want to describe a longer medical history in writing.
                 </li>
                 <li>
-                  Include the patient&apos;s name, concern, preferred branch and a
+                  Include the patient's name, concern, preferred branch and a
                   phone number.
                 </li>
                 <li>
@@ -337,7 +337,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
               </ul>
             </section>
 
-            
+
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Choosing the Right Branch When You Book
@@ -465,7 +465,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Enter the patient&apos;s own name and details, and add your
+                  Enter the patient's own name and details, and add your
                   contact number as the person to reach.
                 </li>
                 <li>
@@ -513,11 +513,11 @@ export default function BookAyurvedicDoctorNearMeOnline() {
                 </li>
                 <li>
                   Cancer supportive care, offered as complementary support
-                  alongside your oncologist&apos;s treatment.
+                  alongside your oncologist's treatment.
                 </li>
                 <li>
                   Heart and lifestyle care, diabetes and thyroid care, and
-                  women&apos;s wellness.
+                  women's wellness.
                 </li>
               </ul>
 
@@ -645,7 +645,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
                 </li>
                 <li>
                   Ask how follow-up works, since the website says it depends on
-                  the patient&apos;s condition.
+                  the patient's condition.
                 </li>
               </ul>
             </section>
@@ -699,7 +699,7 @@ export default function BookAyurvedicDoctorNearMeOnline() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Confirm the date, branch and doctor&apos;s availability by phone
+                  Confirm the date, branch and doctor's availability by phone
                   or WhatsApp.
                 </li>
                 <li>

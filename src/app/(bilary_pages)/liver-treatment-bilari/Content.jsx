@@ -51,7 +51,7 @@ export default function LiverTreatmentBilari() {
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
                 <li>
                   Liver disease often develops gradually, and many patients
-                  don&apos;t notice symptoms until the condition has already
+                  don't notice symptoms until the condition has already
                   progressed.
                 </li>
                 <li>
@@ -136,7 +136,7 @@ export default function LiverTreatmentBilari() {
                 <li>
                   <strong>Personalized herbal formulations:</strong> Treatment
                   is tailored to the specific liver condition, its severity,
-                  and the patient&apos;s overall constitution.
+                  and the patient's overall constitution.
                 </li>
                 <li>
                   Treatment does not rely on a single fixed remedy for all
@@ -144,7 +144,7 @@ export default function LiverTreatmentBilari() {
                 </li>
                 <li>
                   <strong>Detoxification-focused therapy:</strong> Herbal
-                  protocols are aimed at supporting the liver&apos;s natural
+                  protocols are aimed at supporting the liver's natural
                   detoxification and regeneration processes.
                 </li>
                 <li>
@@ -184,7 +184,7 @@ export default function LiverTreatmentBilari() {
                     </li>
                     <li>
                       Guidance on physical activity levels appropriate to the
-                      patient&apos;s overall health.
+                      patient's overall health.
                     </li>
                     <li>
                       Periodic liver function testing and, where relevant,
@@ -319,7 +319,7 @@ export default function LiverTreatmentBilari() {
                 <li>
                   Patients with a diagnosed liver infection or serious
                   underlying condition are encouraged to continue under their
-                  treating physician&apos;s supervision.
+                  treating physician's supervision.
                 </li>
                 <li>
                   Patients may pursue supportive Ayurvedic care while keeping
@@ -334,7 +334,7 @@ export default function LiverTreatmentBilari() {
                   Primary treatment should be combined with regular monitoring.
                 </li>
                 <li>
-                  The physician clarifies at the outset whether a patient&apos;s
+                  The physician clarifies at the outset whether a patient's
                   condition falls into a supportive-care category or a
                   primary-treatment category.
                 </li>
@@ -364,7 +364,7 @@ export default function LiverTreatmentBilari() {
                   regardless of the specific condition being treated.
                 </li>
                 <li>
-                  Family members are briefed on supporting the patient&apos;s
+                  Family members are briefed on supporting the patient's
                   diet at home.
                 </li>
                 <li>
@@ -402,10 +402,10 @@ export default function LiverTreatmentBilari() {
                 </li>
                 <li>
                   Each visit includes a review of test results alongside the
-                  patient&apos;s reported symptoms and diet adherence.
+                  patient's reported symptoms and diet adherence.
                 </li>
                 <li>
-                  If markers don&apos;t show expected improvement, the
+                  If markers don't show expected improvement, the
                   physician reassesses the treatment approach.
                 </li>
                 <li>

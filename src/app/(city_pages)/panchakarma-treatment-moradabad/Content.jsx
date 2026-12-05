@@ -81,7 +81,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                Panchakarma is one of Ayurveda&apos;s most well-known therapeutic systems, traditionally used for detoxification, balance, and long-term wellness support. For residents of Moradabad seeking authentic panchakarma care, Balprada Ayurvedic Hospital &amp; Research Center offers this therapy as part of a structured, doctor-guided treatment plan, backed by 35 years of Ayurvedic experience and an ashram-based approach to healing.
+                Panchakarma is one of Ayurveda's most well-known therapeutic systems, traditionally used for detoxification, balance, and long-term wellness support. For residents of Moradabad seeking authentic panchakarma care, Balprada Ayurvedic Hospital &amp; Research Center offers this therapy as part of a structured, doctor-guided treatment plan, backed by 35 years of Ayurvedic experience and an ashram-based approach to healing.
               </p>
             </div>
 
@@ -89,7 +89,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 2 — What Is Panchakarma? */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                 About the Panchakarma
+                About the Panchakarma
               </h2>
 
 
@@ -97,7 +97,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Panchakarma literally means &quot;five actions,&quot; referring to a set of classical Ayurvedic cleansing procedures.</li>
                 <li>It is traditionally used to help remove accumulated toxins (Ama) from the body and restore balance among the three doshas — Vata, Pitta, and Kapha.</li>
                 <li>The therapy is generally divided into three phases: preparatory care, the main cleansing procedures, and post-therapy recovery guidance.</li>
-                <li>Panchakarma is not a single treatment but a customized combination of procedures chosen according to the individual&apos;s constitution and health concern.</li>
+                <li>Panchakarma is not a single treatment but a customized combination of procedures chosen according to the individual's constitution and health concern.</li>
                 <li>It is considered most effective when performed under proper medical supervision, following a personalized assessment.</li>
                 <li>At Balprada, panchakarma is offered as part of a broader care plan rather than a standalone, one-time procedure.</li>
                 <li>The therapy draws on centuries-old Ayurvedic texts, and its principles remain widely referenced in classical and modern Ayurvedic practice alike.</li>
@@ -117,9 +117,9 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Many patients turn to panchakarma for support with chronic digestive issues, fatigue, and general low immunity.</li>
                 <li>It is often sought as a complementary therapy alongside medicine-based treatment for conditions like liver concerns, joint stiffness, or metabolic imbalance.</li>
                 <li>Some patients pursue panchakarma as a preventive, seasonal wellness practice rather than for a specific illness.</li>
-                <li>The therapy&apos;s structured, routine-based nature appeals to patients who prefer a disciplined approach to health.</li>
+                <li>The therapy's structured, routine-based nature appeals to patients who prefer a disciplined approach to health.</li>
                 <li>Local access to a hospital offering panchakarma with proper consultation, rather than an unsupervised wellness center, adds a layer of safety and trust.</li>
-                <li>Balprada&apos;s long-standing presence in the region gives patients confidence that the therapy is planned appropriately for their condition.</li>
+                <li>Balprada's long-standing presence in the region gives patients confidence that the therapy is planned appropriately for their condition.</li>
                 <li>Word-of-mouth trust built over decades often plays a role, with patients referring family members for the same disciplined approach to care.</li>
                 <li>Some patients specifically seek panchakarma at a place that also offers full medical consultation, rather than a therapy-only spa-style setup.</li>
               </ul>
@@ -129,15 +129,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 4 — Balprada's Approach to Panchakarma */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Approach to Panchakarma
+                Balprada's Approach to Panchakarma
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Initial Assessment:</strong> The doctor reviews the patient&apos;s health history, current condition, and any ongoing medication before considering panchakarma as an option.</li>
+                <li><strong>Initial Assessment:</strong> The doctor reviews the patient's health history, current condition, and any ongoing medication before considering panchakarma as an option.</li>
                 <li><strong>Suitability Check:</strong> Not every patient or condition is suited to panchakarma; the doctor determines whether the therapy is appropriate and safe.</li>
-                <li><strong>Personalized Planning:</strong> The specific combination and sequence of procedures is planned according to the individual&apos;s dosha balance and health goals.</li>
-                <li><strong>Supervised Sessions:</strong> Therapies are carried out under supervision within Balprada&apos;s facility rather than left to self-administration.</li>
+                <li><strong>Personalized Planning:</strong> The specific combination and sequence of procedures is planned according to the individual's dosha balance and health goals.</li>
+                <li><strong>Supervised Sessions:</strong> Therapies are carried out under supervision within Balprada's facility rather than left to self-administration.</li>
                 <li><strong>Integration with Overall Care:</strong> Panchakarma is combined with diet guidance, herbal medicines, and lifestyle correction rather than offered in isolation.</li>
                 <li><strong>Follow-Up Support:</strong> After the therapy, follow-up guidance helps patients maintain the benefits through sustained diet and routine discipline.</li>
                 <li><strong>Documentation of Progress:</strong> Relevant observations are noted during the process so that future consultations can build on what has already been tried.</li>
@@ -159,7 +159,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Basti (Medicated Enema):</strong> A procedure traditionally used to support Vata balance and overall digestive and nervous system health.</li>
                 <li><strong>Nasya (Nasal Therapy):</strong> The administration of medicated preparations through the nasal passage, traditionally used for head and sinus-related concerns.</li>
                 <li><strong>Raktamokshana (Blood Purification Techniques):</strong> A traditional method sometimes used for specific skin and blood-related conditions, applied selectively and only when appropriate.</li>
-                <li>The exact procedures recommended depend entirely on the patient&apos;s assessment; not all five are used for every individual.</li>
+                <li>The exact procedures recommended depend entirely on the patient's assessment; not all five are used for every individual.</li>
               </ul>
             </div>
 
@@ -176,7 +176,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Swedana (Sudation Therapy):</strong> Herbal steam-based therapy used to further support the loosening and movement of toxins.</li>
                 <li>These preparatory steps are considered essential for making the main panchakarma procedures safer and more effective.</li>
                 <li>Skipping preparatory therapy is generally discouraged, as it can affect both safety and results.</li>
-                <li>Balprada&apos;s team plans these preparatory steps as part of the overall treatment schedule rather than treating them as optional extras.</li>
+                <li>Balprada's team plans these preparatory steps as part of the overall treatment schedule rather than treating them as optional extras.</li>
               </ul>
             </div>
 
@@ -213,7 +213,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients are usually guided to avoid heavy, oily, or cold foods immediately after completing the therapy.</li>
                 <li>Continuing simple daily routines learned during the process, such as consistent meal timing, helps sustain the benefits.</li>
                 <li>Follow-up consultation allows the doctor to assess how the body responded and to plan any next steps.</li>
-                <li>Some patients continue with periodic, lighter panchakarma-related practices as part of long-term wellness maintenance, based on the doctor&apos;s advice.</li>
+                <li>Some patients continue with periodic, lighter panchakarma-related practices as part of long-term wellness maintenance, based on the doctor's advice.</li>
                 <li>Emotional and mental steadiness gained during the process is often supported further through continued yoga or meditation practice.</li>
               </ul>
             </div>
@@ -228,7 +228,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma Therapy Rooms:</strong> Dedicated spaces where cleansing therapies are carried out according to individual assessment.</li>
-                <li><strong>Yoga:</strong> Complementary sessions that support the body&apos;s balance and recovery alongside panchakarma.</li>
+                <li><strong>Yoga:</strong> Complementary sessions that support the body's balance and recovery alongside panchakarma.</li>
                 <li><strong>Naturopathy:</strong> Nature-based practices that align with the overall detoxification and healing goals of panchakarma.</li>
                 <li><strong>Meditation:</strong> Guided sessions supporting emotional steadiness during the cleansing process.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing support to help track relevant health parameters before and after therapy.</li>
@@ -268,7 +268,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients on specific ongoing medical treatments should discuss panchakarma with their treating doctor first.</li>
                 <li>The therapy should always be performed under qualified supervision rather than attempted independently.</li>
                 <li>Diet discipline before and after the therapy is important; ignoring guidance can reduce the benefits of the treatment.</li>
-                <li>Balprada&apos;s doctors assess these factors individually before recommending or beginning any panchakarma procedure.</li>
+                <li>Balprada's doctors assess these factors individually before recommending or beginning any panchakarma procedure.</li>
                 <li>Being transparent about pre-existing conditions and current medicines during consultation helps the doctor plan the safest possible approach.</li>
                 <li>Patients are encouraged to voice any discomfort during the process immediately, rather than waiting until the next scheduled visit.</li>
               </ul>

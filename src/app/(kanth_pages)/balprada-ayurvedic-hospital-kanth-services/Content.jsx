@@ -109,7 +109,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
                       Balprada lists specialised care areas for kidney and
                       urinary concerns, liver and digestive concerns, cancer
                       support, heart and lifestyle conditions, diabetes and
-                      thyroid, and women&apos;s wellness.
+                      thyroid, and women's wellness.
                     </li>
                     <li>
                       In every area the care is supportive, and patients are
@@ -128,7 +128,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
                     <li>
                       Follow-up lets the team review reports, symptoms, diet and
                       response to medicines and adjust the plan as the
-                      patient&apos;s needs change.
+                      patient's needs change.
                     </li>
                     <li>
                       The website does not state a fixed follow-up interval, so
@@ -168,7 +168,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
                     <li>
                       Ayurvedic consultation and lifestyle care are offered for
                       kidney failure, kidney stones and persistent swelling, with
-                      attention to diet and the patient&apos;s reports.
+                      attention to diet and the patient's reports.
                     </li>
                     <li>
                       Patients must never stop prescribed medicines or dialysis
@@ -204,7 +204,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
                     <li>
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance and stress support, and it is
-                      planned alongside the patient&apos;s primary medical
+                      planned alongside the patient's primary medical
                       treatment.
                     </li>
                   </ul>
@@ -242,7 +242,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -412,7 +412,7 @@ export default function BalpradaAyurvedicHospitalKanthServices() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      This pharmacy arm prepares the institution&apos;s
+                      This pharmacy arm prepares the institution's
                       traditional and patent Ayurvedic medicines, with organised
                       pharmacy processes at the Main Branch and research-led
                       herbal wellness support.

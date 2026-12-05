@@ -31,7 +31,7 @@ export default function BalpradaRampurToBalpradaHospital() {
     },
     {
       q: "Q7. Can I continue my regular medicines?",
-      a: "Yes. Change prescribed medicines only under your treating doctor&apos;s guidance.",
+      a: "Yes. Change prescribed medicines only under your treating doctor's guidance.",
     },
     {
       q: "Q8. Is pathology support available?",
@@ -158,7 +158,7 @@ export default function BalpradaRampurToBalpradaHospital() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    4. Balprada&apos;s Approach to Care
+                    4. Balprada's Approach to Care
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -274,7 +274,7 @@ export default function BalpradaRampurToBalpradaHospital() {
                 <li>
                   Cancer supportive care offers gentle help with strength, diet,
                   energy and emotional balance during serious illness, alongside
-                  conventional treatment, and women&apos;s wellness offers
+                  conventional treatment, and women's wellness offers
                   private, personalised care for hormonal balance, menstrual
                   health and weakness.
                 </li>
@@ -321,7 +321,7 @@ export default function BalpradaRampurToBalpradaHospital() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Jansewa is Balprada&apos;s charitable service arm, which the
+                  Jansewa is Balprada's charitable service arm, which the
                   website describes as offering free and subsidised Ayurvedic
                   healthcare and consultations for underprivileged patients, a
                   practice that goes back to 1991.
@@ -351,7 +351,7 @@ export default function BalpradaRampurToBalpradaHospital() {
                   Reviews shared on the Balprada website describe the guidance of
                   the vaidya and the hospital team, the peaceful ashram
                   surroundings and the discipline of Ayurvedic routines as
-                  helpful for patients&apos; comfort and recovery.
+                  helpful for patients' comfort and recovery.
                 </li>
                 <li>
                   Other patients mention humble and kind staff who welcome
@@ -383,7 +383,7 @@ export default function BalpradaRampurToBalpradaHospital() {
                       Open the Book Appointment page, share the patient details,
                       choose the Main Branch or the Moradabad Branch, select the
                       health concern, such as kidney, liver, cancer support,
-                      heart, diabetes and thyroid or women&apos;s health, and
+                      heart, diabetes and thyroid or women's health, and
                       submit the request.
                     </li>
                     <li>

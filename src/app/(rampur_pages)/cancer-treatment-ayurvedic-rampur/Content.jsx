@@ -11,7 +11,7 @@ export default function BalpradaCancerSupportiveCare() {
     },
     {
       q: "Q2. Should I stop chemotherapy or radiotherapy?",
-      a: "Never. Stopping or delaying treatment without your oncologist&apos;s advice can be dangerous.",
+      a: "Never. Stopping or delaying treatment without your oncologist's advice can be dangerous.",
     },
     {
       q: "Q3. What support does Balprada offer?",
@@ -207,7 +207,7 @@ export default function BalpradaCancerSupportiveCare() {
                       simple and easily digestible food.
                     </li>
                     <li>
-                      Food advice is adapted to each person&apos;s condition,
+                      Food advice is adapted to each person's condition,
                       and patients are asked to follow any dietary instructions
                       already given by their oncologist or dietitian.
                     </li>
@@ -225,7 +225,7 @@ export default function BalpradaCancerSupportiveCare() {
                       reduce anxiety and sleep better during a stressful phase.
                     </li>
                     <li>
-                      Balprada&apos;s founder emphasised positivity as part of
+                      Balprada's founder emphasised positivity as part of
                       recovery, and our team supports patients and families
                       with patience, kindness and hope.
                     </li>
@@ -355,7 +355,7 @@ export default function BalpradaCancerSupportiveCare() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet guidance and lifestyle support where
                       suitable, always respecting the treatment and
                       restrictions advised by your oncologist.
@@ -459,7 +459,7 @@ export default function BalpradaCancerSupportiveCare() {
                     <li>
                       Gentle yoga and guided meditation build calm, patience
                       and emotional steadiness, and can be adjusted to each
-                      patient&apos;s strength and comfort.
+                      patient's strength and comfort.
                     </li>
                   </ul>
                 </div>

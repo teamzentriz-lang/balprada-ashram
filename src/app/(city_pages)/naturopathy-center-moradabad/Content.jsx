@@ -70,7 +70,7 @@ export default function BalpradaNaturopathyCenter() {
                 <li>Located away from the noise of the city, the ashram setting allows patients to slow down and follow a disciplined, nature-led healing routine.</li>
                 <li>Naturopathy at Balprada is not a standalone service — it works alongside Ayurvedic consultation, medicines and lifestyle correction for a more complete treatment journey.</li>
                 <li>People from Moradabad, across Uttar Pradesh and neighbouring regions visit Balprada looking for a naturopathy center that combines traditional wisdom with personalised, doctor-guided care.</li>
-                <li>The center&apos;s long-standing presence in the region has made it a familiar name for families seeking natural, non-invasive support alongside conventional medical advice.</li>
+                <li>The center's long-standing presence in the region has made it a familiar name for families seeking natural, non-invasive support alongside conventional medical advice.</li>
               </ul>
             </div>
 
@@ -83,7 +83,7 @@ export default function BalpradaNaturopathyCenter() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Naturopathy is a nature-based healing system that uses simple, non-invasive practices to support the body&apos;s own recovery process.</li>
+                <li>Naturopathy is a nature-based healing system that uses simple, non-invasive practices to support the body's own recovery process.</li>
                 <li>At Balprada, naturopathy is planned around the individual rather than offered as a fixed, one-size-fits-all programme.</li>
                 <li>Frequency, intensity and suitability of naturopathy practices are decided only after a proper assessment by the treating doctor.</li>
                 <li>The approach focuses on natural therapies, detox support and lifestyle correction rather than quick fixes.</li>
@@ -96,14 +96,14 @@ export default function BalpradaNaturopathyCenter() {
             {/* Section 3 — Core Principles */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Core Principles Behind Balprada&apos;s Naturopathy Programme
+                Core Principles Behind Balprada's Naturopathy Programme
               </h2>
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Assessment before action</strong> — no naturopathy practice is assigned without first understanding the patient&apos;s history and current condition.</li>
-                <li><strong>Coordination over isolation</strong> — naturopathy is always mapped against the patient&apos;s existing Ayurvedic treatment plan.</li>
-                <li><strong>Gradual progress</strong> — routines are introduced step by step rather than all at once, respecting the patient&apos;s pace and comfort.</li>
+                <li><strong>Assessment before action</strong> — no naturopathy practice is assigned without first understanding the patient's history and current condition.</li>
+                <li><strong>Coordination over isolation</strong> — naturopathy is always mapped against the patient's existing Ayurvedic treatment plan.</li>
+                <li><strong>Gradual progress</strong> — routines are introduced step by step rather than all at once, respecting the patient's pace and comfort.</li>
                 <li><strong>Consistency and discipline</strong> — the ashram structure is designed to help patients maintain a steady daily rhythm.</li>
                 <li><strong>Doctor-led supervision</strong> — every adjustment to the naturopathy plan goes through the treating vaidya, not a generic template.</li>
               </ul>
@@ -123,7 +123,7 @@ export default function BalpradaNaturopathyCenter() {
                 <li>Both the main branch in Village Bhidwari and the Moradabad branch in Sector-13, New Moradabad offer accessible locations for patients across the district.</li>
                 <li>The ashram environment is designed to be calm and disciplined, which supports the kind of routine that naturopathy depends on.</li>
                 <li>Balprada emphasises unmatched quality of in-house herbal medicines alongside its naturopathy and wellness facilities.</li>
-                <li>Every naturopathy plan is coordinated with the patient&apos;s ongoing Ayurvedic treatment, medical history and current medication.</li>
+                <li>Every naturopathy plan is coordinated with the patient's ongoing Ayurvedic treatment, medical history and current medication.</li>
                 <li>The combination of ashram living, experienced vaidyas and an in-house pathology lab means naturopathy is never delivered as a disconnected add-on.</li>
               </ul>
             </div>
@@ -137,14 +137,14 @@ export default function BalpradaNaturopathyCenter() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Natural therapies that work with the body&apos;s own healing rhythm rather than against it.</li>
+                <li>Natural therapies that work with the body's own healing rhythm rather than against it.</li>
                 <li>Detox-focused routines designed to support internal cleansing as part of the broader care plan.</li>
                 <li>Lifestyle correction guidance covering diet discipline, daily routine and rest.</li>
                 <li>Close coordination with yoga sessions to build strength, balance and calm alongside naturopathy.</li>
-                <li>Integration with panchakarma therapies where the doctor finds it suitable for the patient&apos;s condition.</li>
+                <li>Integration with panchakarma therapies where the doctor finds it suitable for the patient's condition.</li>
                 <li>Meditation and breath awareness practices to support emotional steadiness during the healing journey.</li>
                 <li>Physiotherapy support where mobility, strength or recovery needs are identified.</li>
-                <li>Pathology testing through Balprada&apos;s in-house lab to track progress with reliable diagnostics.</li>
+                <li>Pathology testing through Balprada's in-house lab to track progress with reliable diagnostics.</li>
                 <li>Structured daily timing, with consultation hours between 10:00 AM and 2:00 PM, helping patients build predictable routines around their therapies.</li>
               </ul>
             </div>
@@ -158,8 +158,8 @@ export default function BalpradaNaturopathyCenter() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The care journey at Balprada begins with a detailed consultation where the doctor reviews the patient&apos;s concern, history, reports and current medication.</li>
-                <li>Based on this review, an Ayurvedic plan is created using Balprada&apos;s own medicines, along with diet discipline and lifestyle correction where needed.</li>
+                <li>The care journey at Balprada begins with a detailed consultation where the doctor reviews the patient's concern, history, reports and current medication.</li>
+                <li>Based on this review, an Ayurvedic plan is created using Balprada's own medicines, along with diet discipline and lifestyle correction where needed.</li>
                 <li>Naturopathy, yoga and panchakarma are introduced as supportive facilities once the doctor identifies them as appropriate for the individual.</li>
                 <li>Regular follow-up visits help the team track progress, adjust the plan and support the patient in staying consistent with their routine.</li>
                 <li>This four-step process — consultation, Ayurvedic plan, supportive facilities, follow-up — keeps naturopathy connected to a structured, doctor-led pathway rather than being an isolated activity.</li>
@@ -176,11 +176,11 @@ export default function BalpradaNaturopathyCenter() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>A general wellness retreat often follows a fixed schedule for all visitors, while Balprada&apos;s naturopathy plan is shaped around each patient&apos;s medical assessment.</li>
-                <li>Balprada&apos;s programme is anchored to ongoing Ayurvedic treatment, so naturopathy sits inside a documented care plan rather than being a one-time experience.</li>
+                <li>A general wellness retreat often follows a fixed schedule for all visitors, while Balprada's naturopathy plan is shaped around each patient's medical assessment.</li>
+                <li>Balprada's programme is anchored to ongoing Ayurvedic treatment, so naturopathy sits inside a documented care plan rather than being a one-time experience.</li>
                 <li>Access to an in-house pathology lab means progress can be tracked with actual diagnostic data, not just subjective wellbeing.</li>
-                <li>The presence of experienced vaidyas means naturopathy recommendations are reviewed against the patient&apos;s medical history and current medication.</li>
-                <li>Follow-up care continues beyond the visit itself, keeping the naturopathy routine connected to the patient&apos;s longer-term health goals.</li>
+                <li>The presence of experienced vaidyas means naturopathy recommendations are reviewed against the patient's medical history and current medication.</li>
+                <li>Follow-up care continues beyond the visit itself, keeping the naturopathy routine connected to the patient's longer-term health goals.</li>
               </ul>
             </div>
 
@@ -198,7 +198,7 @@ export default function BalpradaNaturopathyCenter() {
                 <li>Cancer supportive care focused on strength, diet guidance, energy and emotional balance during serious illness.</li>
                 <li>Heart and lifestyle-related concerns such as blood pressure, diabetes, weight and stress.</li>
                 <li>Diabetes and thyroid imbalance, with personalised support for blood sugar and metabolic health.</li>
-                <li>Women&apos;s wellness concerns including hormonal balance, menstrual health and general weakness.</li>
+                <li>Women's wellness concerns including hormonal balance, menstrual health and general weakness.</li>
                 <li>Naturopathy is used as a complementary layer of care across these concerns, always guided by the treating doctor.</li>
               </ul>
             </div>
@@ -215,7 +215,7 @@ export default function BalpradaNaturopathyCenter() {
                 <li>The Balprada team first explains how the naturopathy programme works and how it fits into your existing treatment.</li>
                 <li>Patients are asked to share existing health conditions, current medicines and any mobility concerns before beginning any practice.</li>
                 <li>Sessions are conducted in a calm, guided environment with attentive support from the ashram team.</li>
-                <li>The pace of the programme is adjusted according to the patient&apos;s comfort, age and health status.</li>
+                <li>The pace of the programme is adjusted according to the patient's comfort, age and health status.</li>
                 <li>Naturopathy at Balprada is coordinated with the wider treatment plan rather than being offered in isolation.</li>
                 <li>First-time visitors are encouraged to ask questions openly, so the team can clarify how each practice connects to their specific condition.</li>
               </ul>
@@ -269,7 +269,7 @@ export default function BalpradaNaturopathyCenter() {
                 <li>Yoga sessions that build discipline, strength and calm alongside naturopathy practices.</li>
                 <li>Guided meditation for emotional steadiness and restorative rest.</li>
                 <li>Physiotherapy support for safe movement and recovery.</li>
-                <li>Balprada&apos;s own pathology lab for blood, urine and diagnostic testing.</li>
+                <li>Balprada's own pathology lab for blood, urine and diagnostic testing.</li>
                 <li>Organic food service that aligns daily nutrition with the naturopathy and Ayurvedic care plan.</li>
                 <li>A coordinated facility structure that allows the doctor to bring together several supportive services under a single treatment plan.</li>
               </ul>
@@ -300,10 +300,10 @@ export default function BalpradaNaturopathyCenter() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Patients already undergoing Ayurvedic treatment for kidney, liver, heart, diabetes, thyroid or women&apos;s health concerns who want added lifestyle support.</li>
+                <li>Patients already undergoing Ayurvedic treatment for kidney, liver, heart, diabetes, thyroid or women's health concerns who want added lifestyle support.</li>
                 <li>Individuals looking for a structured detox and routine-correction programme in a guided setting.</li>
                 <li>People managing chronic lifestyle-related conditions who want a natural, non-invasive layer of care alongside medical treatment.</li>
-                <li>Families seeking a peaceful, ashram-based environment for a relative&apos;s long-term healing journey.</li>
+                <li>Families seeking a peaceful, ashram-based environment for a relative's long-term healing journey.</li>
                 <li>Anyone in Moradabad and nearby areas wanting Ayurveda and naturopathy under one roof, backed by 35 years of experience.</li>
                 <li>Patients who have tried isolated wellness programmes before and are now looking for naturopathy that stays connected to a documented medical plan.</li>
               </ul>

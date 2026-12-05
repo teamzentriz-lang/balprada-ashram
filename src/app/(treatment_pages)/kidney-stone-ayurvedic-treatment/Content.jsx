@@ -53,7 +53,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Our approach focuses on breaking down smaller stones naturally where possible, easing pain, improving urine flow, and reducing the chance of new stones forming</li>
                 <li>Larger stones or stones causing severe obstruction require urological evaluation — Ayurveda is not a substitute for emergency intervention in such cases</li>
                 <li>Every patient is assessed with recent imaging (ultrasound/CT-KUB) before we finalize a treatment approach</li>
-                <li>Treatment is never generic — it is shaped by stone size, location, composition, and the patient&apos;s overall constitution</li>
+                <li>Treatment is never generic — it is shaped by stone size, location, composition, and the patient's overall constitution</li>
               </ul>
             </div>
 
@@ -152,7 +152,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Weak digestive fire is believed to contribute to improper metabolism of minerals</li>
-                <li>Aggravated Kapha dosha is associated with the sticky, crystallizing quality that forms the stone&apos;s core</li>
+                <li>Aggravated Kapha dosha is associated with the sticky, crystallizing quality that forms the stone's core</li>
                 <li>Vata imbalance is linked to the pain and obstruction experienced when stones try to move</li>
                 <li>Pitta involvement is often seen in cases with burning sensation and blood in urine</li>
                 <li>Our treatment strategy addresses the root imbalance rather than only targeting the visible stone</li>
@@ -187,7 +187,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                These herbs are used within supervised formulations, adjusted for each patient&apos;s constitution and stone characteristics.
+                These herbs are used within supervised formulations, adjusted for each patient's constitution and stone characteristics.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
@@ -235,12 +235,12 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Certain Panchakarma-linked procedures are considered supportive for urinary health, applied selectively based on the patient&apos;s condition.
+                Certain Panchakarma-linked procedures are considered supportive for urinary health, applied selectively based on the patient's condition.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Basti (medicated enema therapies) may be considered in select cases to support Vata balance and urinary function</li>
-                <li>Any procedure is chosen only after assessing stone size, location, and the patient&apos;s overall health</li>
+                <li>Any procedure is chosen only after assessing stone size, location, and the patient's overall health</li>
                 <li>Larger, obstructing stones are not treated with Panchakarma alone and require urological management first</li>
                 <li>Mild internal oleation and supportive therapies may be used alongside herbal treatment in appropriate cases</li>
                 <li>All therapy decisions are individualized — this is never a one-size-fits-all protocol</li>
@@ -306,7 +306,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-6 text-black">
-                Patients experiencing kidney stone symptoms can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Please bring recent ultrasound or CT-KUB reports so our physicians can assess the stone&apos;s size, location, and condition before recommending a safe and personalized supportive care plan.
+                Patients experiencing kidney stone symptoms can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Please bring recent ultrasound or CT-KUB reports so our physicians can assess the stone's size, location, and condition before recommending a safe and personalized supportive care plan.
               </p>
 
               <div className="mb-6 space-y-4">

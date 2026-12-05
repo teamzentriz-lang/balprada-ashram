@@ -64,7 +64,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Chronic stress rarely stays contained to the mind — over time, it affects sleep, digestion, energy, blood pressure, and overall emotional balance.</li>
-                <li>At Balprada Ayurvedic Hospital &amp; Research Center, stress management is approached as part of the body&apos;s complete wellbeing, combining Ayurvedic medicine, yoga, meditation, and daily routine correction rather than offering temporary relaxation techniques alone.</li>
+                <li>At Balprada Ayurvedic Hospital &amp; Research Center, stress management is approached as part of the body's complete wellbeing, combining Ayurvedic medicine, yoga, meditation, and daily routine correction rather than offering temporary relaxation techniques alone.</li>
                 <li>With 35 years of trusted Ayurvedic experience, in-house herbal medicines, and a peaceful ashram-based environment, Balprada supports patients looking for a structured, doctor-guided approach to managing long-term stress.</li>
               </ul>
             </div>
@@ -80,7 +80,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Prolonged stress is understood to disturb Agni (digestive fire), which is why many stressed individuals also experience digestive discomfort, poor appetite, or irregular bowel habits.</li>
                 <li>Ayurveda recognizes a close connection between the mind and body, meaning ongoing mental strain can eventually show up as physical symptoms such as fatigue, tension, or disturbed sleep.</li>
                 <li>The Ayurvedic approach to stress focuses on restoring balance through daily routine (Dinacharya), diet, herbal support, and calming practices, rather than only addressing the symptom in the moment.</li>
-                <li>Every patient&apos;s stress pattern is assessed individually, since the triggers, intensity, and physical impact of stress vary from person to person.</li>
+                <li>Every patient's stress pattern is assessed individually, since the triggers, intensity, and physical impact of stress vary from person to person.</li>
               </ul>
             </div>
 
@@ -109,9 +109,9 @@ export default function BalpradaAyurvedicHospital() {
 
               <h3 className="font-semibold text-gray-900 mb-2 mt-4">Detailed Consultation First</h3>
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Every treatment plan begins with the doctor understanding the patient&apos;s daily routine, work pattern, sleep habits, and the nature of the stress being experienced.</li>
+                <li>Every treatment plan begins with the doctor understanding the patient's daily routine, work pattern, sleep habits, and the nature of the stress being experienced.</li>
                 <li>The consultation also reviews any physical symptoms linked to stress, such as digestive discomfort, fatigue, or sleep disturbance.</li>
-                <li>Rather than offering generic relaxation advice, the plan is built around the patient&apos;s specific triggers, lifestyle, and current health condition.</li>
+                <li>Rather than offering generic relaxation advice, the plan is built around the patient's specific triggers, lifestyle, and current health condition.</li>
               </ul>
 
               <h3 className="font-semibold text-gray-900 mb-2 mt-4">In-House Ayurvedic Medicines</h3>
@@ -130,7 +130,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <h3 className="font-semibold text-gray-900 mb-2 mt-4">Naturopathy and Diet Correction</h3>
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Naturopathy techniques are used where suitable to support the body&apos;s natural ability to relax and recover.</li>
+                <li>Naturopathy techniques are used where suitable to support the body's natural ability to relax and recover.</li>
                 <li>Diet guidance focuses on foods that calm Vata imbalance and support stable digestion and energy, since diet plays a direct role in how the body manages stress.</li>
                 <li>Patients are guided toward consistent meal timing and simple routine changes, since irregularity is understood to worsen stress-related imbalance.</li>
               </ul>
@@ -171,10 +171,10 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients with stress-linked sleep disturbance or digestive discomfort that has not improved on its own.</li>
                 <li>People managing high-pressure work schedules or major life changes who want structured support for stress.</li>
                 <li>Anyone experiencing physical tension, headaches, or fatigue connected to prolonged stress.</li>
-                <li>Patients looking for a calming, disciplined environment — such as Balprada&apos;s ashram setting — to reset their routine and mental state.</li>
+                <li>Patients looking for a calming, disciplined environment — such as Balprada's ashram setting — to reset their routine and mental state.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 7 — What to Expect During Your Visit */}
@@ -207,10 +207,10 @@ export default function BalpradaAyurvedicHospital() {
               </ul>
             </div>
 
-            {/* Section 9 — How Balprada&apos;s Ashram Environment Supports Stress Recovery */}
+            {/* Section 9 — How Balprada's Ashram Environment Supports Stress Recovery */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                How Balprada&apos;s Ashram Environment Supports Stress Recovery
+                How Balprada's Ashram Environment Supports Stress Recovery
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
@@ -231,7 +231,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Digestive health — stress is one of the most common triggers for bloating, acidity, and irregular digestion, since Ayurveda links mental strain directly to Agni.</li>
                 <li>Sleep quality — a mind that stays active and tense often struggles to settle into deep, restorative sleep, creating a cycle that worsens stress further.</li>
-                <li>Immunity — prolonged stress is widely understood to weaken the body&apos;s natural resilience, making illness and fatigue more frequent.</li>
+                <li>Immunity — prolonged stress is widely understood to weaken the body's natural resilience, making illness and fatigue more frequent.</li>
                 <li>Blood pressure and heart health — sustained stress can contribute to elevated blood pressure and general strain on the cardiovascular system.</li>
                 <li>Muscle tension and pain — many patients carry stress physically, in the form of neck, shoulder, or back tension and recurring headaches.</li>
                 <li>Emotional balance — unmanaged stress over time can affect mood stability, patience, and the ability to stay present in daily life and relationships.</li>
@@ -245,9 +245,9 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Rather than offering only relaxation techniques, Balprada builds each stress management plan around the patient&apos;s specific triggers, physical symptoms, and daily routine.</li>
+                <li>Rather than offering only relaxation techniques, Balprada builds each stress management plan around the patient's specific triggers, physical symptoms, and daily routine.</li>
                 <li>Ayurvedic medicine, yoga, meditation, and diet correction are planned together as one coordinated approach, since the mind and body are treated as connected, not separate.</li>
-                <li>The ashram-based setting offers a genuinely different environment from a patient&apos;s usual routine, which many find essential for a real mental reset.</li>
+                <li>The ashram-based setting offers a genuinely different environment from a patient's usual routine, which many find essential for a real mental reset.</li>
                 <li>The care team focuses on building sustainable daily habits rather than offering short-term relief that fades once the patient returns to their regular schedule.</li>
                 <li>Clear, practical guidance is given at every step, so patients leave with habits they can realistically continue at home.</li>
               </ul>
@@ -264,7 +264,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Patients are encouraged to continue their yoga, meditation, and routine practices at home consistently, even after visible improvement.</li>
                 <li>Periodic follow-up visits help identify new stress triggers early and adjust the treatment plan before they build into bigger concerns.</li>
                 <li>Awareness of personal stress patterns — what situations, habits, or times of day tend to worsen symptoms — is encouraged as part of long-term self-management.</li>
-                <li>Family involvement in understanding the patient&apos;s routine and triggers is encouraged where relevant, since a supportive home environment plays a meaningful role in recovery.</li>
+                <li>Family involvement in understanding the patient's routine and triggers is encouraged where relevant, since a supportive home environment plays a meaningful role in recovery.</li>
               </ul>
             </div>
 

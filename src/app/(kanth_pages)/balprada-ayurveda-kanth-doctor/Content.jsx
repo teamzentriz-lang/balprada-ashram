@@ -64,7 +64,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
                 <li>
                   The website lists no branch in Kanth, so patients visit the
                   Main Branch in Tehsil Bilari or the Moradabad Branch on Delhi
-                  Road, and they should confirm the doctor&apos;s availability by
+                  Road, and they should confirm the doctor's availability by
                   phone before travelling.
                 </li>
                 <li>
@@ -230,7 +230,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Balprada Herbal Wellness prepares the institution&apos;s
+                      Balprada Herbal Wellness prepares the institution's
                       traditional and patent Ayurvedic medicines, so careful
                       research and preparation support the quality of what
                       patients take.
@@ -273,7 +273,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                How a Doctor&apos;s Consultation Works at Balprada
+                How a Doctor's Consultation Works at Balprada
               </h2>
 
               <div className="space-y-8 text-gray-700">
@@ -343,7 +343,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Regular reviews let the team check reports, symptoms and
-                      diet and adjust the plan as the patient&apos;s needs
+                      diet and adjust the plan as the patient's needs
                       change.
                     </li>
                     <li>
@@ -399,7 +399,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
                     <li>
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance and stress support, and it is
-                      planned alongside the patient&apos;s primary medical
+                      planned alongside the patient's primary medical
                       treatment.
                     </li>
                   </ul>
@@ -422,7 +422,7 @@ export default function BalpradaAyurvedaKanthDoctor() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">

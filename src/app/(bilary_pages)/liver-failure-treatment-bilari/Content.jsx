@@ -88,7 +88,7 @@ export default function LiverFailureTreatmentBilari() {
                 <li>
                   Liver failure occurs when a large portion of the liver is
                   damaged and can no longer function well enough to meet the
-                  body&apos;s needs.
+                  body's needs.
                 </li>
                 <li>
                   It can develop suddenly as acute liver failure in a person
@@ -166,12 +166,12 @@ export default function LiverFailureTreatmentBilari() {
                 </li>
                 <li>
                   <strong>Autoimmune liver disease:</strong> In some patients,
-                  the body&apos;s own immune system attacks liver tissue,
+                  the body's own immune system attacks liver tissue,
                   leading to progressive damage.
                 </li>
                 <li>
                   <strong>Genetic and metabolic conditions:</strong> Disorders
-                  such as Wilson&apos;s disease or hemochromatosis can cause
+                  such as Wilson's disease or hemochromatosis can cause
                   liver failure, particularly in younger patients.
                 </li>
                 <li>
@@ -419,7 +419,7 @@ export default function LiverFailureTreatmentBilari() {
                       A liver-friendly diet plan is designed for each patient.
                     </li>
                     <li>
-                      The diet balances protein needs with the individual&apos;s
+                      The diet balances protein needs with the individual's
                       tolerance level.
                     </li>
                     <li>

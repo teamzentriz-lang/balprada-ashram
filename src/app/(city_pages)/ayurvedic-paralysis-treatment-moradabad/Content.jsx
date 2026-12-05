@@ -210,7 +210,7 @@ export default function AyurvedicParalysisTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Recovery Support
+                Balprada's Approach to Recovery Support
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -250,7 +250,7 @@ export default function AyurvedicParalysisTreatmentInMoradabad() {
                 </li>
                 <li>
                   The team explains each programme, supports safe participation
-                  and coordinates it with the patient&apos;s wider treatment plan.
+                  and coordinates it with the patient's wider treatment plan.
                 </li>
               </ul>
 
@@ -369,7 +369,7 @@ export default function AyurvedicParalysisTreatmentInMoradabad() {
                 </li>
                 <li>
                   Sessions are planned after individual assessment and coordinated
-                  with Ayurvedic support, so exercises match the patient&apos;s
+                  with Ayurvedic support, so exercises match the patient's
                   strength and safety needs.
                 </li>
               </ul>
@@ -403,7 +403,7 @@ export default function AyurvedicParalysisTreatmentInMoradabad() {
                 </li>
                 <li>
                   Practices are adjusted to what the patient can safely do, and
-                  nothing should be forced beyond comfort or doctor&apos;s advice.
+                  nothing should be forced beyond comfort or doctor's advice.
                 </li>
               </ul>
 

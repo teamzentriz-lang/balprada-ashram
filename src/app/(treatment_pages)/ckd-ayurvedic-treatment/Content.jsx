@@ -52,7 +52,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 1 — Introduction */}
             <div className="mb-12">
               <h1 className="text-3xl font-serif mb-4 text-gray-900">
-                Understanding Chronic Kidney Disease and Ayurveda&apos;s Supportive Role
+                Understanding Chronic Kidney Disease and Ayurveda's Supportive Role
               </h1>
 
 
@@ -62,11 +62,11 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>CKD is defined by a gradual reduction in the kidneys&apos; ability to filter waste and excess fluid from the blood, typically tracked through GFR (Glomerular Filtration Rate)</li>
+                <li>CKD is defined by a gradual reduction in the kidneys' ability to filter waste and excess fluid from the blood, typically tracked through GFR (Glomerular Filtration Rate)</li>
                 <li>The condition progresses through recognized stages, from mild reduction in function to complete kidney failure</li>
                 <li>Ayurveda views CKD through the lens of weakened Agni (digestive fire), aggravated Apana Vata, and the gradual accumulation of Ama (toxins) that burdens the Mutravaha Srotas (urinary channels)</li>
-                <li>Our approach focuses on supporting kidney function, slowing progression where medically possible, and improving the patient&apos;s overall quality of life at every stage</li>
-                <li>Every treatment plan is built around the patient&apos;s actual GFR and creatinine reports, reviewed and monitored over time</li>
+                <li>Our approach focuses on supporting kidney function, slowing progression where medically possible, and improving the patient's overall quality of life at every stage</li>
+                <li>Every treatment plan is built around the patient's actual GFR and creatinine reports, reviewed and monitored over time</li>
                 <li>Ayurvedic care is always positioned as complementary to nephrology treatment, never as a replacement for it</li>
               </ul>
             </div>
@@ -165,10 +165,10 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
                 <li>Weak digestive fire is believed to prevent proper metabolism of waste products, allowing toxins to accumulate gradually</li>
-                <li>This accumulation is thought to place increasing strain on the kidneys&apos; filtering capacity over months and years</li>
-                <li>Vata imbalance is associated with the gradual loss of the kidneys&apos; natural regulatory function</li>
+                <li>This accumulation is thought to place increasing strain on the kidneys' filtering capacity over months and years</li>
+                <li>Vata imbalance is associated with the gradual loss of the kidneys' natural regulatory function</li>
                 <li>Restoring balance is approached as a long-term, gradual process rather than a quick fix, matching the slow-developing nature of CKD itself</li>
-                <li>Our treatment strategy is designed to work with this gradual timeline, adjusting as the patient&apos;s condition and reports evolve</li>
+                <li>Our treatment strategy is designed to work with this gradual timeline, adjusting as the patient's condition and reports evolve</li>
               </ul>
             </div>
 
@@ -186,11 +186,11 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Detailed case history and dosha assessment — understanding the patient&apos;s constitution, lifestyle, and disease progression</li>
+                <li>Detailed case history and dosha assessment — understanding the patient's constitution, lifestyle, and disease progression</li>
                 <li>Review of nephrology reports — analyzing GFR, creatinine, and related lab values to understand the current stage and trend</li>
-                <li>Customized herbal formulations — selected according to the patient&apos;s specific stage and imbalance</li>
+                <li>Customized herbal formulations — selected according to the patient's specific stage and imbalance</li>
                 <li>Dietary guidance (Pathya-Apathya) — a structured plan addressing protein, sodium, potassium, and phosphorus as advised by the treating physician</li>
-                <li>Lifestyle correction — addressing sleep, stress, and activity levels suited to the patient&apos;s energy and stage of disease</li>
+                <li>Lifestyle correction — addressing sleep, stress, and activity levels suited to the patient's energy and stage of disease</li>
                 <li>Long-term monitoring — periodic reassessment through lab reports, since CKD requires ongoing, not one-time, management</li>
                 <li>Family involvement — helping families understand realistic expectations and how to support the patient through a long-term condition</li>
               </ul>
@@ -205,7 +205,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                These herbs are used in supervised formulations, adjusted for the patient&apos;s stage of CKD and current medical treatment.
+                These herbs are used in supervised formulations, adjusted for the patient's stage of CKD and current medical treatment.
               </p>
 
 
@@ -213,14 +213,14 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Punarnava (Boerhavia diffusa) — traditionally used to support fluid balance and reduce swelling</li>
                 <li>Gokshura (Tribulus terrestris) — supportive for the urinary system</li>
                 <li>Varuna (Crataeva nurvala) — used in classical formulations related to kidney and urinary health</li>
-                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body&apos;s natural detoxification and immune response</li>
+                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body's natural detoxification and immune response</li>
                 <li>Shatavari (Asparagus racemosus) — used for general strength and nourishment</li>
                 <li>Triphala — used cautiously, only when appropriate, to support digestion and elimination</li>
               </ul>
 
 
               <p className="text-gray-700">
-                These herbs are never self-prescribed at Balprada. Every formulation is decided only after clinical evaluation and review of the patient&apos;s current lab reports, since inappropriate herbal use can be harmful in CKD.
+                These herbs are never self-prescribed at Balprada. Every formulation is decided only after clinical evaluation and review of the patient's current lab reports, since inappropriate herbal use can be harmful in CKD.
               </p>
             </div>
 
@@ -233,12 +233,12 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-4">
-                Diet is one of the most important tools in managing CKD progression, and our recommendations are always aligned with the patient&apos;s nephrologist&apos;s advice.
+                Diet is one of the most important tools in managing CKD progression, and our recommendations are always aligned with the patient's nephrologist's advice.
               </p>
 
 
               <ul className="text-gray-700 space-y-2 mb-4 list-disc pl-5">
-                <li>Following a controlled-protein diet appropriate to the patient&apos;s current stage</li>
+                <li>Following a controlled-protein diet appropriate to the patient's current stage</li>
                 <li>Limiting sodium intake to help manage blood pressure and fluid retention</li>
                 <li>Restricting potassium and phosphorus-rich foods when advised, particularly in later stages</li>
                 <li>Maintaining appropriate fluid intake as guided by the treating physician</li>
@@ -276,12 +276,12 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 10 — Panchakarma */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Panchakarma and CKD: What&apos;s Appropriate
+                Panchakarma and CKD: What's Appropriate
               </h2>
 
 
               <p className="text-gray-700 mb-4">
-                Certain gentle therapies may be considered as part of CKD supportive care, always based on the patient&apos;s current stage and stability.
+                Certain gentle therapies may be considered as part of CKD supportive care, always based on the patient's current stage and stability.
               </p>
 
 
@@ -289,7 +289,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Aggressive detoxification procedures are generally avoided or modified in patients with significantly reduced kidney function</li>
                 <li>Mild, closely monitored supportive therapies may be considered in stable, early-to-moderate stage patients</li>
                 <li>Any therapy involving significant fluid shifts is approached with particular caution</li>
-                <li>Decisions are made case-by-case, based on the patient&apos;s stage, reports, and overall health — never as a fixed protocol</li>
+                <li>Decisions are made case-by-case, based on the patient's stage, reports, and overall health — never as a fixed protocol</li>
               </ul>
             </div>
 
@@ -306,7 +306,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Treatment plans built around actual lab reports, not generic assumptions</li>
                 <li>In-house diagnostic facilities to track GFR, creatinine, and related markers over time</li>
                 <li>Transparent, honest communication about what Ayurveda can and cannot do for CKD</li>
-                <li>Encouraged coordination between our physicians and the patient&apos;s treating nephrologist</li>
+                <li>Encouraged coordination between our physicians and the patient's treating nephrologist</li>
                 <li>A calm, structured environment for managing a long-term condition that requires patience and consistency</li>
               </ul>
             </div>

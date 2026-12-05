@@ -100,7 +100,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Combines classical Ayurvedic wisdom with in-house herbal medicines prepared under supervision.</li>
                 <li>Operates with a service-first philosophy rather than a purely commercial approach to treatment.</li>
                 <li>Maintains a peaceful ashram environment intended to support long-term healing and discipline.</li>
-                <li>Offers structured care across multiple health concerns, from kidney and liver conditions to diabetes, thyroid, heart health, and women&apos;s wellness.</li>
+                <li>Offers structured care across multiple health concerns, from kidney and liver conditions to diabetes, thyroid, heart health, and women's wellness.</li>
                 <li>Known locally for combining medical consultation with yoga, naturopathy, and panchakarma for a fuller healing journey.</li>
                 <li>Runs two branches serving the wider Moradabad region, including a dedicated presence in New Moradabad for local patients.</li>
                 <li>Continues to be guided by a research-oriented outlook, reviewing patient progress and refining care based on real outcomes.</li>
@@ -122,7 +122,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Treatment typically combines herbal medicines, diet correction, and lifestyle changes rather than relying on a single method alone.</li>
                 <li>Ayurvedic care is generally considered a gradual, routine-based approach rather than an instant-result system.</li>
                 <li>At Balprada, this traditional framework is applied through structured consultation, monitored medicines, and consistent follow-up.</li>
-                <li>Patients are encouraged to see Ayurvedic treatment as a partnership between the doctor&apos;s guidance and the patient&apos;s daily discipline.</li>
+                <li>Patients are encouraged to see Ayurvedic treatment as a partnership between the doctor's guidance and the patient's daily discipline.</li>
               </ul>
             </div>
 
@@ -136,7 +136,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Patients avoid long travel to access experienced Ayurvedic consultation and treatment closer to home.</li>
-                <li>New Moradabad residents get access to the same quality of herbal medicines used across Balprada&apos;s branches.</li>
+                <li>New Moradabad residents get access to the same quality of herbal medicines used across Balprada's branches.</li>
                 <li>A local branch allows for easier follow-up visits, which are important for chronic and long-term conditions.</li>
                 <li>Local availability supports quicker initial consultation for time-sensitive health concerns.</li>
                 <li>Reduces dependency on last-minute travel for families managing elderly patients or those with mobility challenges.</li>
@@ -162,7 +162,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Cancer Supportive Care:</strong> Sensitive Ayurvedic supportive care focused on strength, diet, energy, and emotional balance during serious illness.</li>
                 <li><strong>Heart and Lifestyle Care:</strong> Integrated care for blood pressure, diabetes, weight, and stress-related concerns affecting heart health.</li>
                 <li><strong>Diabetes and Thyroid Care:</strong> Personalized support for blood sugar, thyroid function, energy, weight, and metabolic balance.</li>
-                <li><strong>Women&apos;s Wellness:</strong> Private and personalized Ayurvedic care for hormonal balance, menstrual health, and general weakness.</li>
+                <li><strong>Women's Wellness:</strong> Private and personalized Ayurvedic care for hormonal balance, menstrual health, and general weakness.</li>
                 <li>Each concern is addressed with its own dedicated approach rather than a one-size-fits-all treatment plan.</li>
                 <li>Conditions linked to lifestyle, such as obesity and stress-related issues, are managed alongside diet and routine correction.</li>
                 <li>Patients with overlapping concerns, such as diabetes affecting kidney or heart health, receive care that considers the full picture.</li>
@@ -178,10 +178,10 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Step 1 – Consultation:</strong> The doctor reviews the patient&apos;s concern, medical history, existing reports, and current medication before recommending the next step.</li>
-                <li><strong>Step 2 – Ayurvedic Plan:</strong> A personalized plan is created using Balprada&apos;s in-house herbal medicines, diet discipline, and suitable lifestyle correction.</li>
+                <li><strong>Step 1 – Consultation:</strong> The doctor reviews the patient's concern, medical history, existing reports, and current medication before recommending the next step.</li>
+                <li><strong>Step 2 – Ayurvedic Plan:</strong> A personalized plan is created using Balprada's in-house herbal medicines, diet discipline, and suitable lifestyle correction.</li>
                 <li><strong>Step 3 – Supportive Facilities:</strong> Yoga, naturopathy, panchakarma, and pathology support are added where they can help complete the treatment journey.</li>
-                <li><strong>Step 4 – Follow-Up:</strong> Regular follow-up visits allow the team to track progress, adjust the plan, and support the patient&apos;s long-term discipline and recovery.</li>
+                <li><strong>Step 4 – Follow-Up:</strong> Regular follow-up visits allow the team to track progress, adjust the plan, and support the patient's long-term discipline and recovery.</li>
                 <li>Every step is documented so that the care plan remains consistent even if a patient is seen by different team members over time.</li>
                 <li>The process is designed to be transparent, with patients encouraged to ask questions about their medicines and expected timelines.</li>
               </ul>
@@ -198,12 +198,12 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li><strong>Panchakarma:</strong> Traditional cleansing therapies planned according to individual health assessment.</li>
                 <li><strong>Yoga:</strong> Guided sessions that support balance between body, mind, and breath, building strength and calm over time.</li>
-                <li><strong>Naturopathy:</strong> Nature-based healing practices that work with the body&apos;s own recovery capacity.</li>
+                <li><strong>Naturopathy:</strong> Nature-based healing practices that work with the body's own recovery capacity.</li>
                 <li><strong>Meditation:</strong> Guided meditation and breath awareness for emotional steadiness and restorative rest.</li>
                 <li><strong>Physiotherapy:</strong> Professional support for safe movement, mobility, and strength during recovery.</li>
                 <li><strong>Pathology Lab:</strong> In-house testing for blood, urine, and other diagnostics needed to support ongoing care decisions.</li>
                 <li><strong>Organic Food:</strong> Diet planning supported with naturally grown food as part of the overall treatment approach.</li>
-                <li>Facilities are recommended selectively based on what suits the patient&apos;s condition, rather than applied uniformly to everyone.</li>
+                <li>Facilities are recommended selectively based on what suits the patient's condition, rather than applied uniformly to everyone.</li>
                 <li>The combination of clinical consultation with supportive therapies is intended to address both the physical and emotional aspects of illness.</li>
               </ul>
             </div>
@@ -280,7 +280,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 12 — Main Branch Details */}
             <div className="mb-12">
               <h2 className="text-2xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Main Branch Details
+                Balprada's Main Branch Details
               </h2>
 
 
@@ -289,7 +289,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Open daily from 10:00 AM to 2:00 PM.</li>
                 <li>Contact number: 8126364606.</li>
                 <li>Email: <a href="mailto:balpradaindia@gmail.com" className="text-blue-600 hover:underline">balpradaindia@gmail.com</a>.</li>
-                <li>This branch also hosts the ashram setting that supports the hospital&apos;s long-term care philosophy.</li>
+                <li>This branch also hosts the ashram setting that supports the hospital's long-term care philosophy.</li>
               </ul>
             </div>
 
@@ -302,7 +302,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Guidance on food timing and suitable meals based on the patient&apos;s specific health concern.</li>
+                <li>Guidance on food timing and suitable meals based on the patient's specific health concern.</li>
                 <li>Recommendations for reducing processed food, excess oil, and unhealthy eating patterns.</li>
                 <li>Encouragement of daily routines (Dinacharya) that support digestion, energy, and overall balance.</li>
                 <li>Practical suggestions for incorporating yoga or light physical activity into daily life.</li>
@@ -327,7 +327,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Confirm whether the hospital prepares its own medicines in-house, which can support better quality control.</li>
                 <li>Ask about follow-up support, since Ayurvedic treatment usually requires monitoring over weeks or months.</li>
                 <li>Consider the availability of supportive facilities such as diet guidance, yoga, or panchakarma alongside medicines.</li>
-                <li>Prefer a hospital that is transparent about timings, doctor availability, and consultation processes, as Balprada is with its OPD schedule and Vaidya ji&apos;s availability days.</li>
+                <li>Prefer a hospital that is transparent about timings, doctor availability, and consultation processes, as Balprada is with its OPD schedule and Vaidya ji's availability days.</li>
               </ul>
             </div>
 
@@ -359,7 +359,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-black mb-6">
-                Patients interested in exploring Ayurvedic treatment for their health concerns can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center&apos;s New Moradabad branch. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring extended ashram-based care, the hospital coordinates with the main branch in Village Bhidwari.
+                Patients interested in exploring Ayurvedic treatment for their health concerns can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center's New Moradabad branch. The initial consultation typically involves a detailed case history review, pulse diagnosis (Nadi Pariksha), and constitution assessment, followed by a personalized treatment plan. For patients requiring extended ashram-based care, the hospital coordinates with the main branch in Village Bhidwari.
               </p>
 
 

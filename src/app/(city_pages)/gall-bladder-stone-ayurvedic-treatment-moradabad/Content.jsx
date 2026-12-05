@@ -85,7 +85,7 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
                 <li>
                   Balprada does not promise that stones will dissolve or
                   disappear. Ayurvedic care is supportive and should be taken with
-                  proper diagnosis and your surgeon&apos;s or physician&apos;s
+                  proper diagnosis and your surgeon's or physician's
                   advice.
                 </li>
               </ul>
@@ -154,7 +154,7 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
                 </li>
                 <li>
                   Family history, age, gender and rapid weight loss may also play
-                  a part, which is why each patient&apos;s history is reviewed
+                  a part, which is why each patient's history is reviewed
                   individually.
                 </li>
               </ul>
@@ -210,7 +210,7 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Digestive and Liver Care
+                Balprada's Approach to Digestive and Liver Care
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -431,7 +431,7 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
                 </li>
                 <li>
                   Gentle yoga and breathing practices may be suggested where
-                  strength and doctor&apos;s advice allow.
+                  strength and doctor's advice allow.
                 </li>
                 <li>
                   Avoid alcohol, tobacco, packaged snacks and unnecessary
@@ -483,7 +483,7 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
                   often go together.
                 </li>
                 <li>
-                  Naturopathy works with the body&apos;s natural healing capacity
+                  Naturopathy works with the body's natural healing capacity
                   through simple, nature-led practices and supportive routines.
                 </li>
               </ul>
@@ -690,8 +690,8 @@ export default function GallBladderStoneAyurvedicTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Continue prescribed medicines and follow your surgeon&apos;s or
-                  physician&apos;s advice unless your treating doctor advises a
+                  Continue prescribed medicines and follow your surgeon's or
+                  physician's advice unless your treating doctor advises a
                   change.
                 </li>
                 <li>

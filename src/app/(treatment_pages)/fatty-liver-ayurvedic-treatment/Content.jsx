@@ -69,7 +69,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Fatty liver disease occurs when excess fat builds up in liver cells, gradually affecting the liver&apos;s ability to function efficiently.</li>
+                <li>Fatty liver disease occurs when excess fat builds up in liver cells, gradually affecting the liver's ability to function efficiently.</li>
                 <li>At Balprada Ayurvedic Hospital &amp; Research Center, we offer personalized Ayurvedic consultation, in-house herbal medicines, diet correction and lifestyle guidance to help support liver metabolism and reverse the early stages of fatty liver naturally.</li>
                 <li>With 35 years of experience in Ayurveda, an experienced team of vaidyas and a peaceful ashram-based environment, Balprada focuses on disciplined, personalized and compassionate care for every patient.</li>
               </ul>
@@ -84,8 +84,8 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Fatty liver develops when fat accumulates in liver cells beyond normal levels, interfering with the liver&apos;s regular metabolic and detoxification work.</li>
-                <li>A healthy liver contains a small amount of fat; fatty liver is diagnosed when fat exceeds 5–10% of the liver&apos;s weight.</li>
+                <li>Fatty liver develops when fat accumulates in liver cells beyond normal levels, interfering with the liver's regular metabolic and detoxification work.</li>
+                <li>A healthy liver contains a small amount of fat; fatty liver is diagnosed when fat exceeds 5–10% of the liver's weight.</li>
                 <li>Fatty liver is broadly divided into alcoholic fatty liver disease and non-alcoholic fatty liver disease (NAFLD).</li>
                 <li>NAFLD has become increasingly common due to sedentary lifestyles, poor diet and rising rates of obesity and diabetes.</li>
                 <li>Fatty liver often develops silently, with many people unaware of the condition until it is found during a routine check-up.</li>
@@ -165,7 +165,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mt-4">
-                Because outcomes differ significantly by stage, our doctors assess exactly where a patient&apos;s condition stands before recommending the intensity and pace of Ayurvedic care.
+                Because outcomes differ significantly by stage, our doctors assess exactly where a patient's condition stands before recommending the intensity and pace of Ayurvedic care.
               </p>
             </div>
 
@@ -182,7 +182,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>The liver (Yakrit) plays a key role in metabolism, and Ayurveda links its efficient functioning to strong, balanced Agni.</li>
                 <li>Weak digestion allows undigested food to convert into Ama, which can accumulate as excess fat and toxins in liver tissue.</li>
                 <li>Aggravated Kapha dosha is traditionally associated with heaviness, sluggish metabolism and fat accumulation in the body.</li>
-                <li>Ayurvedic care for fatty liver focuses on rekindling digestive fire, reducing Ama, and gently supporting the body&apos;s natural fat metabolism.</li>
+                <li>Ayurvedic care for fatty liver focuses on rekindling digestive fire, reducing Ama, and gently supporting the body's natural fat metabolism.</li>
                 <li>The approach considers diet, physical activity, daily routine and mental well-being together, rather than treating the liver in isolation.</li>
               </ul>
             </div>
@@ -196,7 +196,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-6">
-                At Balprada, Ayurvedic care for fatty liver is designed as a structured, sustainable plan that supports the liver&apos;s natural ability to recover and function well.
+                At Balprada, Ayurvedic care for fatty liver is designed as a structured, sustainable plan that supports the liver's natural ability to recover and function well.
               </p>
 
 
@@ -208,7 +208,7 @@ export default function BalpradaAyurvedicHospital() {
                     1. Detailed Consultation and Assessment
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Our doctors review the patient&apos;s history, lifestyle habits, diet patterns and any existing diagnostic reports.</li>
+                    <li>Our doctors review the patient's history, lifestyle habits, diet patterns and any existing diagnostic reports.</li>
                     <li>Assessment includes evaluating body weight, digestion, activity levels and metabolic risk factors such as sugar and cholesterol.</li>
                     <li>Ultrasound or blood test reports, if available, are reviewed to understand the stage and severity of fatty liver.</li>
                     <li>A personalized care plan is created for each patient, based on their constitution (Prakriti) and current condition.</li>
@@ -222,7 +222,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Balprada prepares its own herbal medicines to maintain consistent quality, purity and dosage.</li>
-                    <li>Formulations are selected to support digestion, balance Kapha and Pitta, and gently aid the liver&apos;s fat-metabolizing function.</li>
+                    <li>Formulations are selected to support digestion, balance Kapha and Pitta, and gently aid the liver's fat-metabolizing function.</li>
                     <li>Herbal support is generally aimed at improving appetite, digestion and overall metabolic efficiency.</li>
                     <li>All medicines are given under the supervision of experienced vaidyas and adjusted based on regular follow-up.</li>
                   </ul>
@@ -262,8 +262,8 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Select Panchakarma-based procedures may be considered for suitable patients to support detoxification and metabolic balance.</li>
-                    <li>Therapies are planned individually, based on the patient&apos;s strength, Kapha-Pitta balance and overall health status.</li>
-                    <li>Supportive therapies aim to ease heaviness, improve digestion and support the body&apos;s natural cleansing processes.</li>
+                    <li>Therapies are planned individually, based on the patient's strength, Kapha-Pitta balance and overall health status.</li>
+                    <li>Supportive therapies aim to ease heaviness, improve digestion and support the body's natural cleansing processes.</li>
                   </ul>
                 </div>
 
@@ -321,7 +321,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mt-4">
-                Herbal recommendations vary from patient to patient based on their constitution and the stage of fatty liver. Herbs should always be taken under a qualified vaidya&apos;s guidance for safe and effective results.
+                Herbal recommendations vary from patient to patient based on their constitution and the stage of fatty liver. Herbs should always be taken under a qualified vaidya's guidance for safe and effective results.
               </p>
             </div>
 

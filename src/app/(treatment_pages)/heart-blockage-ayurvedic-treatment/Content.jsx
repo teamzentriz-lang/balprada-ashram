@@ -59,7 +59,7 @@ export default function BalpradaHeartBlockageTreatment() {
                   At Balprada Ayurvedic Hospital &amp; Research Center, we offer
                   personalized Ayurvedic supportive care, in-house herbal
                   medicines, diet correction and disciplined lifestyle guidance
-                  to help support cardiovascular health alongside a patient&apos;s
+                  to help support cardiovascular health alongside a patient's
                   ongoing cardiac treatment.
                 </li>
                 <li>
@@ -230,7 +230,7 @@ export default function BalpradaHeartBlockageTreatment() {
                 <li>
                   The approach considers diet, physical activity, stress, sleep
                   and daily routine together, always working alongside a
-                  patient&apos;s prescribed cardiac treatment.
+                  patient's prescribed cardiac treatment.
                 </li>
               </ul>
             </section>
@@ -242,7 +242,7 @@ export default function BalpradaHeartBlockageTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic supportive care for heart blockage is
-                planned carefully around each patient&apos;s diagnosis, current
+                planned carefully around each patient's diagnosis, current
                 cardiac treatment and overall health.
               </p>
 
@@ -253,7 +253,7 @@ export default function BalpradaHeartBlockageTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors review the patient&apos;s cardiac history,
+                      Our doctors review the patient's cardiac history,
                       diagnostic reports, current medications and severity of
                       blockage as assessed by their cardiologist.
                     </li>
@@ -263,13 +263,13 @@ export default function BalpradaHeartBlockageTreatment() {
                       activity.
                     </li>
                     <li>
-                      Coordination with the patient&apos;s existing cardiac
+                      Coordination with the patient's existing cardiac
                       treatment plan is prioritized before suggesting any
                       Ayurvedic support.
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the dominant
+                      patient's constitution (Prakriti) and the dominant
                       dosha imbalance involved.
                     </li>
                   </ul>
@@ -291,7 +291,7 @@ export default function BalpradaHeartBlockageTreatment() {
                     </li>
                     <li>
                       Herbal support is introduced only after understanding the
-                      patient&apos;s current cardiac medications, to avoid any
+                      patient's current cardiac medications, to avoid any
                       unwanted interaction.
                     </li>
                     <li>
@@ -361,12 +361,12 @@ export default function BalpradaHeartBlockageTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Adapted yoga postures and breathing exercises (Pranayama)
-                      are recommended, based on the patient&apos;s cardiac
+                      are recommended, based on the patient's cardiac
                       status and strength.
                     </li>
                     <li>
                       Physical activity is introduced gradually and only within
-                      limits approved by the patient&apos;s cardiologist.
+                      limits approved by the patient's cardiologist.
                     </li>
                     <li>
                       The focus remains on gentle, sustainable movement rather
@@ -414,7 +414,7 @@ export default function BalpradaHeartBlockageTreatment() {
                       appointments.
                     </li>
                     <li>
-                      Open coordination between the patient&apos;s cardiac care
+                      Open coordination between the patient's cardiac care
                       team and our Ayurvedic team is always encouraged for safe,
                       integrated care.
                     </li>
@@ -488,7 +488,7 @@ export default function BalpradaHeartBlockageTreatment() {
                 Herbal recommendations vary from patient to patient and are
                 reviewed carefully against existing cardiac medication. No herb
                 should ever be self-administered without a qualified
-                vaidya&apos;s evaluation, and ideally in coordination with the
+                vaidya's evaluation, and ideally in coordination with the
                 treating cardiologist.
               </p>
             </section>
@@ -562,7 +562,7 @@ export default function BalpradaHeartBlockageTreatment() {
                 </li>
                 <li>
                   A structured, coordinated care process that respects and works
-                  alongside each patient&apos;s cardiac treatment.
+                  alongside each patient's cardiac treatment.
                 </li>
                 <li>
                   Free OPD consultation available on the 15th of every month.
@@ -582,7 +582,7 @@ export default function BalpradaHeartBlockageTreatment() {
               </ul>
             </section>
 
-            
+
 
             <section className="mb-12 rounded-2xl bg-[#F8F4EA] p-8 text-black">
               <h2 className="mb-4 font-serif text-3xl">

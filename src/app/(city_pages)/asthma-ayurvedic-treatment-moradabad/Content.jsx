@@ -138,7 +138,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
                 </li>
                 <li>
                   This is why regular follow-up is an important part of
-                  Balprada&apos;s approach.
+                  Balprada's approach.
                 </li>
               </ul>
             </section>
@@ -329,7 +329,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
                   balance, digestive strength and overall health.
                 </li>
                 <li>
-                  Balprada&apos;s in-house Ayurvedic medicines are used where
+                  Balprada's in-house Ayurvedic medicines are used where
                   suitable, with attention to quality.
                 </li>
                 <li>
@@ -447,7 +447,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
                   the elderly or pregnant women unless advised.
                 </li>
                 <li>
-                  Balprada&apos;s panchakarma facility supports cleansing, balance
+                  Balprada's panchakarma facility supports cleansing, balance
                   and recovery under supervision.
                 </li>
               </ul>
@@ -462,7 +462,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
                   the stable phase.
                 </li>
                 <li>
-                  They are chosen according to the patient&apos;s age, digestion
+                  They are chosen according to the patient's age, digestion
                   and condition.
                 </li>
               </ul>
@@ -511,7 +511,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
                 </li>
                 <li>
                   Warm water through the day, and ginger, tulsi or turmeric used
-                  as per the doctor&apos;s advice.
+                  as per the doctor's advice.
                 </li>
                 <li>Regular meal timings with a light dinner.</li>
               </ul>

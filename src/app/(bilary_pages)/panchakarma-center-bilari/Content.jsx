@@ -122,7 +122,7 @@ export default function PanchakarmaCenterBilari() {
                 </li>
                 <li>
                   Every Panchakarma plan is personalized according to an
-                  individual&apos;s body constitution, known as prakriti.
+                  individual's body constitution, known as prakriti.
                 </li>
                 <li>
                   Treatment planning also considers the current imbalance, age,
@@ -263,7 +263,7 @@ export default function PanchakarmaCenterBilari() {
                   <ul className="mt-3 list-disc space-y-3 pl-5">
                     <li>
                       A detailed consultation is conducted to understand the
-                      patient&apos;s health history, current complaints,
+                      patient's health history, current complaints,
                       lifestyle, and body constitution.
                     </li>
                     <li>
@@ -278,7 +278,7 @@ export default function PanchakarmaCenterBilari() {
                       protocol is designed.
                     </li>
                     <li>
-                      The selected therapies are matched to the individual&apos;s
+                      The selected therapies are matched to the individual's
                       condition.
                     </li>
                   </ul>
@@ -326,7 +326,7 @@ export default function PanchakarmaCenterBilari() {
                       trained Ayurvedic practitioners.
                     </li>
                     <li>
-                      Careful attention is given to the patient&apos;s comfort
+                      Careful attention is given to the patient's comfort
                       and safety throughout the procedure.
                     </li>
                     <li>
@@ -368,7 +368,7 @@ export default function PanchakarmaCenterBilari() {
 
             <section className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
-                Why Choose Balprada Hospital&apos;s Panchakarma Center
+                Why Choose Balprada Hospital's Panchakarma Center
               </h2>
 
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
@@ -399,7 +399,7 @@ export default function PanchakarmaCenterBilari() {
                   for genuine Ayurvedic care.
                 </li>
                 <li>
-                  Integration with the hospital&apos;s broader healthcare
+                  Integration with the hospital's broader healthcare
                   setup.
                 </li>
                 <li>
@@ -445,7 +445,7 @@ export default function PanchakarmaCenterBilari() {
 
             <section className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
-                The Science Behind Panchakarma&apos;s Growing Popularity
+                The Science Behind Panchakarma's Growing Popularity
               </h2>
 
               <ul className="list-disc space-y-4 pl-5 text-gray-700">
@@ -531,17 +531,17 @@ export default function PanchakarmaCenterBilari() {
                   conditions.
                 </li>
                 <li>
-                  Women&apos;s health concerns, including certain menstrual and
+                  Women's health concerns, including certain menstrual and
                   hormonal imbalances, may also be addressed through specific
                   Panchakarma protocols.
                 </li>
                 <li>
-                  Appropriate care and supervision are provided for women&apos;s
+                  Appropriate care and supervision are provided for women's
                   health-related protocols.
                 </li>
                 <li>
                   Treatment intensity, duration, and choice of therapies are
-                  adjusted according to age, strength, and the individual&apos;s
+                  adjusted according to age, strength, and the individual's
                   ability to tolerate the detoxification process.
                 </li>
               </ul>
@@ -650,7 +650,7 @@ export default function PanchakarmaCenterBilari() {
                 </li>
                 <li>
                   The consultation helps determine which therapies are
-                  appropriate for the patient&apos;s condition, age, strength,
+                  appropriate for the patient's condition, age, strength,
                   and health status.
                 </li>
                 <li>

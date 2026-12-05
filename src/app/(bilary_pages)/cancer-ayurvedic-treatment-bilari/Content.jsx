@@ -61,7 +61,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>
                   Families in Bilari searching for cancer care often want more
                   than just hospital-based treatment — they want a plan that
-                  also protects the patient&apos;s strength, digestion, sleep,
+                  also protects the patient's strength, digestion, sleep,
                   and mental peace through a long and difficult treatment
                   journey.
                 </li>
@@ -98,7 +98,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>
                   Proximity and convenience — Bilari residents no longer need
                   to travel to Delhi or other metro cities for supportive
-                  ayurvedic care; Balprada&apos;s Moradabad facility is a
+                  ayurvedic care; Balprada's Moradabad facility is a
                   short, manageable distance away.
                 </li>
                 <li>
@@ -122,7 +122,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>
                   Word-of-mouth confidence — Patients from Bilari, Katghar,
                   Thakurdwara, and nearby areas increasingly share their
-                  experiences of combining Balprada&apos;s care with their
+                  experiences of combining Balprada's care with their
                   existing cancer treatment.
                 </li>
               </ul>
@@ -190,32 +190,32 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
                   Step 1 – Detailed Case History: Doctors review the
-                  patient&apos;s cancer type, treatment stage, current oncology
+                  patient's cancer type, treatment stage, current oncology
                   reports, and medication history before suggesting any
                   supportive plan.
                 </li>
                 <li>
                   Step 2 – Dosha and Constitution Assessment: As per classical
-                  Ayurveda, the physician evaluates the patient&apos;s
+                  Ayurveda, the physician evaluates the patient's
                   Vata-Pitta-Kapha balance, since imbalance patterns often shift
                   significantly during chemotherapy and radiation.
                 </li>
                 <li>
                   Step 3 – Personalized Supportive Plan: A combination of
                   herbal formulations, diet guidance, and gentle therapies is
-                  designed specifically for the patient&apos;s current
+                  designed specifically for the patient's current
                   treatment phase (pre-treatment, mid-treatment, or recovery).
                 </li>
                 <li>
                   Step 4 – Coordination with Oncology Treatment: The ayurvedic
-                  plan is scheduled around the patient&apos;s chemotherapy or
+                  plan is scheduled around the patient's chemotherapy or
                   radiation calendar, avoiding any overlap that could interfere
                   with medical treatment.
                 </li>
                 <li>
                   Step 5 – Ongoing Monitoring: Regular follow-up visits track
                   appetite, weight, energy levels, and side-effect severity,
-                  with the plan adjusted as the patient&apos;s treatment
+                  with the plan adjusted as the patient's treatment
                   progresses.
                 </li>
               </ul>
@@ -224,15 +224,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 5 — Panchakarma */}
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Panchakarma and Cancer Patients — What&apos;s Appropriate
+                Panchakarma and Cancer Patients — What's Appropriate
               </h2>
 
               <ul >
                 <li>
                   Not all Panchakarma procedures are suitable during active
-                  cancer treatment; Balprada&apos;s physicians carefully select
+                  cancer treatment; Balprada's physicians carefully select
                   only gentle, low-intensity therapies appropriate to the
-                  patient&apos;s condition.
+                  patient's condition.
                 </li>
               </ul>
 
@@ -315,7 +315,7 @@ export default function BalpradaAyurvedicHospital() {
                 </li>
                 <li>
                   Foods rich in natural antioxidants, as appropriate for the
-                  patient&apos;s condition
+                  patient's condition
                 </li>
               </ul>
 
@@ -327,7 +327,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Fixed sleep and wake times to stabilize energy levels</li>
                 <li>
                   Gentle breathing exercises or short walks when the
-                  patient&apos;s condition allows
+                  patient's condition allows
                 </li>
                 <li>
                   Avoiding excessive physical strain during active treatment
@@ -358,7 +358,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul>
                 <li>
                   A cancer diagnosis affects the whole family, not just the
-                  patient — Balprada&apos;s consultations often include
+                  patient — Balprada's consultations often include
                   guidance for caregivers as well.
                 </li>
               </ul>
@@ -445,11 +445,11 @@ export default function BalpradaAyurvedicHospital() {
                 </li>
                 <li>
                   Families seeking a structured diet and lifestyle plan to
-                  support a loved one&apos;s treatment journey
+                  support a loved one's treatment journey
                 </li>
                 <li>
                   Anyone wanting a second layer of care focused on quality of
-                  life, used with — never instead of — their oncologist&apos;s
+                  life, used with — never instead of — their oncologist's
                   treatment plan
                 </li>
               </ul>
@@ -469,11 +469,11 @@ export default function BalpradaAyurvedicHospital() {
                 </li>
                 <li>
                   The physician will explain clearly what supportive measures
-                  are appropriate at the patient&apos;s current treatment
+                  are appropriate at the patient's current treatment
                   stage.
                 </li>
                 <li>
-                  Follow-up visits are scheduled around the patient&apos;s
+                  Follow-up visits are scheduled around the patient's
                   chemotherapy/radiation calendar for convenience.
                 </li>
                 <li>
@@ -502,7 +502,7 @@ export default function BalpradaAyurvedicHospital() {
                 </li>
                 <li>
                   Ayurvedic supportive care is planned alongside the
-                  oncologist&apos;s treatment and is not presented as a
+                  oncologist's treatment and is not presented as a
                   replacement for necessary cancer treatment.
                 </li>
               </ul>

@@ -60,7 +60,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Panchakarma is one of the most powerful branches of classical Ayurveda, designed to cleanse the body, restore balance, and support long-term health.</li>
-                <li>Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, operates a dedicated Panchakarma Treatment Center offering supervised, physician-guided therapies tailored to each patient&apos;s constitution and health condition.</li>
+                <li>Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, operates a dedicated Panchakarma Treatment Center offering supervised, physician-guided therapies tailored to each patient's constitution and health condition.</li>
               </ul>
             </div>
 
@@ -127,7 +127,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Certain chronic lifestyle conditions where Panchakarma is used as a supportive measure alongside standard medical treatment.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 6 — How Our Panchakarma Treatment Process Works */}
@@ -137,7 +137,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Initial Consultation: A detailed discussion of the patient&apos;s health history, current symptoms, medications, and lifestyle, along with a Prakriti assessment.</li>
+                <li>Initial Consultation: A detailed discussion of the patient's health history, current symptoms, medications, and lifestyle, along with a Prakriti assessment.</li>
                 <li>Suitability Assessment: Physicians determine whether Panchakarma is appropriate at this time, and if so, which specific procedures are indicated.</li>
                 <li>Purva Karma (Preparation): Preparatory therapies such as internal oleation and Abhyanga are used to prepare the body for the main detoxification process.</li>
                 <li>Pradhan Karma (Main Therapy): The core Panchakarma procedure — such as Basti, Virechana, or Vamana — is administered under close supervision over a defined number of days.</li>
@@ -173,7 +173,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Spring is often considered favourable for Vamana therapy, when Kapha accumulation from winter tends to peak.</li>
                 <li>The monsoon and early autumn periods are commonly associated with Basti therapy, as Vata dosha tends to be more active during this time.</li>
                 <li>Late summer and early autumn are often linked to Virechana therapy, coinciding with typical Pitta aggravation.</li>
-                <li>Our physicians consider the current season alongside the patient&apos;s individual constitution when recommending the right time to begin a Panchakarma program.</li>
+                <li>Our physicians consider the current season alongside the patient's individual constitution when recommending the right time to begin a Panchakarma program.</li>
                 <li>Aligning therapy with the right season can enhance results and reduce the chance of any adverse reaction to the procedures.</li>
               </ul>
             </div>
@@ -227,7 +227,7 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 12 — Why Choose Balprada's Panchakarma Treatment Center */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Why Choose Balprada&apos;s Panchakarma Treatment Center
+                Why Choose Balprada's Panchakarma Treatment Center
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
@@ -261,7 +261,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>The benefits of Panchakarma are best sustained through consistent post-therapy diet and lifestyle habits, not just the procedure itself.</li>
-                <li>Patients are usually given a phased return-to-normal-diet plan, since reintroducing heavy or oily foods too quickly can undo some of the therapy&apos;s benefits.</li>
+                <li>Patients are usually given a phased return-to-normal-diet plan, since reintroducing heavy or oily foods too quickly can undo some of the therapy's benefits.</li>
                 <li>Simple daily practices such as regular sleep timing, gentle exercise, and mindful eating are encouraged to help maintain the balance achieved during therapy.</li>
                 <li>Periodic follow-up consultations, even after the main program ends, help track whether the improvements are holding steady over time.</li>
                 <li>Many patients choose to repeat a lighter Panchakarma program on a seasonal or yearly basis as part of ongoing preventive care rather than a one-time intervention.</li>

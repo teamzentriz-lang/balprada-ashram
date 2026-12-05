@@ -330,7 +330,7 @@ export default function AyurvedicPilesTreatmentInMoradabad() {
                   digestive strength and general health.
                 </li>
                 <li>
-                  Balprada&apos;s in-house Ayurvedic medicines are used where
+                  Balprada's in-house Ayurvedic medicines are used where
                   suitable, prepared with attention to quality.
                 </li>
                 <li>
@@ -459,7 +459,7 @@ export default function AyurvedicPilesTreatmentInMoradabad() {
                   is not suitable for everyone.
                 </li>
                 <li>
-                  Balprada&apos;s panchakarma facility supports cleansing, balance
+                  Balprada's panchakarma facility supports cleansing, balance
                   and recovery under supervision.
                 </li>
               </ul>
@@ -489,7 +489,7 @@ export default function AyurvedicPilesTreatmentInMoradabad() {
                   digestion, taken fresh and not too sour.
                 </li>
                 <li>
-                  Plenty of water through the day, according to your doctor&apos;s
+                  Plenty of water through the day, according to your doctor's
                   advice.
                 </li>
               </ul>

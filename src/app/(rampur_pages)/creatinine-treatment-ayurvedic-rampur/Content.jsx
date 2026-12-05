@@ -15,7 +15,7 @@ export default function BalpradaCreatinineTreatmentAyurveda() {
     },
     {
       q: "Q3. Should I stop my current medicines?",
-      a: "No. Never stop prescribed medicines or dialysis without your treating doctor&apos;s advice.",
+      a: "No. Never stop prescribed medicines or dialysis without your treating doctor's advice.",
     },
     {
       q: "Q4. Does Balprada have a clinic in Rampur?",
@@ -372,7 +372,7 @@ export default function BalpradaCreatinineTreatmentAyurveda() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable.
                     </li>
@@ -520,7 +520,7 @@ export default function BalpradaCreatinineTreatmentAyurveda() {
                     </li>
                     <li>
                       Naturopathy uses simple, nature-led routines that work
-                      with the body&apos;s natural healing capacity.
+                      with the body's natural healing capacity.
                     </li>
                   </ul>
                 </div>

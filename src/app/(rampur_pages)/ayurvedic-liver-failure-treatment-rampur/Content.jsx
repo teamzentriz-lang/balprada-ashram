@@ -15,7 +15,7 @@ export default function BalpradaLiverFailureTreatment() {
     },
     {
       q: "Q3. Should I stop my current medicines?",
-      a: "Never. Stopping prescribed medicines without your treating doctor&apos;s advice can be dangerous.",
+      a: "Never. Stopping prescribed medicines without your treating doctor's advice can be dangerous.",
     },
     {
       q: "Q4. Does Balprada treat fatty liver and jaundice?",
@@ -77,7 +77,7 @@ export default function BalpradaLiverFailureTreatment() {
                   Care at Balprada is supportive and personalised. It combines
                   consultation, in-house Ayurvedic medicines, diet discipline
                   and regular follow-up, and it is always planned with your
-                  treating doctor&apos;s advice in mind.
+                  treating doctor's advice in mind.
                 </li>
                 <li>
                   This page explains how the liver works, what warning signs
@@ -94,7 +94,7 @@ export default function BalpradaLiverFailureTreatment() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The liver is one of the body&apos;s most important organs. It
+                  The liver is one of the body's most important organs. It
                   helps digest food, process medicines, store energy, make
                   proteins and clear toxins, so any serious damage affects the
                   whole body.
@@ -344,7 +344,7 @@ export default function BalpradaLiverFailureTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, while respecting any restrictions advised by
                       your treating specialist.
@@ -411,7 +411,7 @@ export default function BalpradaLiverFailureTreatment() {
                 <li>
                   Never take alcohol, and do not start supplements, powders or
                   herbal remedies from unverified sources without your
-                  doctor&apos;s advice.
+                  doctor's advice.
                 </li>
                 <li>
                   Protein needs vary in liver disease, so take the amount your
@@ -482,7 +482,7 @@ export default function BalpradaLiverFailureTreatment() {
                       Gentle yoga and breath awareness support calm, discipline
                       and emotional steadiness, while naturopathy offers
                       simple, nature-led routines that work with the
-                      body&apos;s natural healing capacity.
+                      body's natural healing capacity.
                     </li>
                   </ul>
                 </div>

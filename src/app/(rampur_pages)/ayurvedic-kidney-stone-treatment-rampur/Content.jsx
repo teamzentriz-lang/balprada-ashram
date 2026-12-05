@@ -15,7 +15,7 @@ export default function BalpradaKidneyStoneTreatment() {
     },
     {
       q: "Q3. How much water should I drink?",
-      a: "Follow your doctor&apos;s advice, since needs differ, especially if you have kidney weakness or swelling.",
+      a: "Follow your doctor's advice, since needs differ, especially if you have kidney weakness or swelling.",
     },
     {
       q: "Q4. Can stones come back?",
@@ -77,7 +77,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   Our Kidney and Urinary Care programme treats kidney stones as
                   part of a wider picture, supporting urinary comfort,
                   hydration routines and dietary discipline according to each
-                  patient&apos;s condition.
+                  patient's condition.
                 </li>
                 <li>
                   This page explains what kidney stones are, why they form, how
@@ -371,7 +371,7 @@ export default function BalpradaKidneyStoneTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, with attention to hydration and food habits
                       that suit your reports.
@@ -509,7 +509,7 @@ export default function BalpradaKidneyStoneTreatment() {
                       Gentle yoga and breath awareness support calm, discipline
                       and emotional steadiness, while naturopathy offers
                       simple, nature-led routines that work with the
-                      body&apos;s natural healing capacity.
+                      body's natural healing capacity.
                     </li>
                   </ul>
                 </div>

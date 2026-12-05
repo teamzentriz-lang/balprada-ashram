@@ -117,7 +117,7 @@ export default function BalpradaAyurvedicHospital() {
                     Kidney Stones
                   </h3>
                   <ul className="text-gray-700 space-y-1 list-disc pl-5">
-                    <li>Natural, herb-based approach aimed at supporting the body&apos;s process of managing kidney stones</li>
+                    <li>Natural, herb-based approach aimed at supporting the body's process of managing kidney stones</li>
                     <li>Dietary guidance focused on hydration and food choices known to influence stone formation</li>
                     <li>Routine correction to reduce recurrence risk over the long term</li>
                     <li>Doctor-led monitoring to track whether the current approach is working as expected</li>
@@ -146,7 +146,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>Ayurveda views the kidneys as organs closely tied to the body&apos;s fluid balance, digestion, and overall metabolic health</li>
+                <li>Ayurveda views the kidneys as organs closely tied to the body's fluid balance, digestion, and overall metabolic health</li>
                 <li>Poor diet, dehydration, high salt intake, and unmanaged diabetes are commonly seen as contributing factors to kidney strain</li>
                 <li>Ayurvedic approaches to kidney care generally emphasize hydration, dietary discipline, and gentle detoxification support</li>
                 <li>Herbs traditionally associated with kidney and urinary support are used only after personalized assessment, not as a one-size-fits-all formula</li>
@@ -162,10 +162,10 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li><strong>Step 1: Detailed Consultation</strong> — The doctor reviews the patient&apos;s kidney-related history, existing reports, and current medication</li>
+                <li><strong>Step 1: Detailed Consultation</strong> — The doctor reviews the patient's kidney-related history, existing reports, and current medication</li>
                 <li><strong>Step 2: Diagnostic Support</strong> — The in-house pathology lab helps confirm current kidney function markers where needed</li>
                 <li><strong>Step 3: Personalized Ayurvedic Plan</strong> — Herbal medicine, diet correction, and lifestyle guidance are combined into one plan</li>
-                <li><strong>Step 4: Supportive Therapies</strong> — Yoga, naturopathy, and physiotherapy may be added depending on the patient&apos;s overall condition</li>
+                <li><strong>Step 4: Supportive Therapies</strong> — Yoga, naturopathy, and physiotherapy may be added depending on the patient's overall condition</li>
                 <li><strong>Step 5: Ongoing Follow-Up</strong> — Regular review appointments track progress and allow the doctor to adjust the plan as needed</li>
               </ul>
             </div>
@@ -180,7 +180,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li><strong>Balprada Pathology Lab</strong> — enables regular tracking of kidney-related blood and urine markers without visiting multiple locations</li>
                 <li><strong>Diet Guidance</strong> — structured food planning suited to kidney patients, including hydration and salt-intake correction</li>
                 <li><strong>Yoga</strong> — gentle practices recommended to support circulation, digestion, and overall balance</li>
-                <li><strong>Naturopathy</strong> — nature-led practices used to support the body&apos;s own healing capacity alongside medicine</li>
+                <li><strong>Naturopathy</strong> — nature-led practices used to support the body's own healing capacity alongside medicine</li>
                 <li><strong>Physiotherapy</strong> — recommended where mobility or associated joint concerns need attention alongside kidney care</li>
                 <li><strong>Organic Food</strong> — supports the dietary discipline that is central to every kidney treatment plan at the ashram</li>
               </ul>
@@ -211,7 +211,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Families often describe the follow-up guidance as giving them a clear structure for diet, daily habits, and future consultations</li>
                 <li>Many patients highlight the calm, ashram-based environment as helpful during the stress of managing a kidney condition</li>
-                <li>The team&apos;s availability and willingness to explain each step is frequently mentioned as reassuring for both patients and families</li>
+                <li>The team's availability and willingness to explain each step is frequently mentioned as reassuring for both patients and families</li>
                 <li>Continued support after the first visit is seen as a key difference compared to a one-time consultation elsewhere</li>
               </ul>
             </div>
@@ -235,15 +235,15 @@ export default function BalpradaAyurvedicHospital() {
             {/* Section 10 — Legacy */}
             <div className="mb-12">
               <h2 className="text-3xl font-serif mb-4 text-gray-900">
-                Balprada&apos;s Legacy in Chronic Care, Including Kidney Treatment
+                Balprada's Legacy in Chronic Care, Including Kidney Treatment
               </h2>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Balprada was founded in 1991 by Sw. Vaidya Vijay Pal Singh Ji with the object of serving humanity and contributing to a better nation</li>
                 <li>Over 35 years, the institution has grown into a full ayurvedic chikitsalaya offering research, herbal wellness, pathology support, and ashram-based care</li>
                 <li>Kidney treatment has remained one of the core focus areas of the hospital since its earliest years</li>
-                <li>The founder&apos;s seva-first philosophy continues to shape how kidney patients are treated today — with patience, honesty, and long-term commitment rather than quick promises</li>
-                <li>Today&apos;s doctors carry this legacy forward while also drawing on ongoing ayurvedic research to refine kidney care approaches</li>
+                <li>The founder's seva-first philosophy continues to shape how kidney patients are treated today — with patience, honesty, and long-term commitment rather than quick promises</li>
+                <li>Today's doctors carry this legacy forward while also drawing on ongoing ayurvedic research to refine kidney care approaches</li>
               </ul>
             </div>
 

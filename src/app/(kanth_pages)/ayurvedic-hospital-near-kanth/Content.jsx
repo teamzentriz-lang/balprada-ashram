@@ -58,13 +58,13 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                 <li>
                   Balprada has served patients since 1991, and it offers
                   Ayurvedic care for kidney, liver, cancer-related support,
-                  heart, diabetes, thyroid and women&apos;s health concerns
+                  heart, diabetes, thyroid and women's health concerns
                   through two branches: the Main Branch in Tehsil Bilari and the
                   Moradabad Branch on Delhi Road.
                 </li>
                 <li>
                   The website does not list a branch in Kanth, so families should
-                  check the route on the website&apos;s map links and call before
+                  check the route on the website's map links and call before
                   travelling.
                 </li>
                 <li>
@@ -134,7 +134,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                       <a href="tel:8126364606" className="hover:underline">
                         8126364606
                       </a>{" "}
-                      and tell the team your concern, the patient&apos;s age and
+                      and tell the team your concern, the patient's age and
                       how far you are travelling, and they will guide you on the
                       branch and the timing.
                     </li>
@@ -280,9 +280,9 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, adjusted to the patient&apos;s age, strength and
+                      suitable, adjusted to the patient's age, strength and
                       condition.
                     </li>
                   </ul>
@@ -312,7 +312,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                     <li>
                       Regular follow-up lets the team review reports, symptoms,
                       diet and response to medicines, and adjust the plan as the
-                      patient&apos;s needs change.
+                      patient's needs change.
                     </li>
                   </ul>
                 </div>
@@ -373,7 +373,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                     <li>
                       Illness is stressful for the whole family, so patience,
                       calm conversation and encouragement matter, and the
-                      founder&apos;s message that staying positive gives courage
+                      founder's message that staying positive gives courage
                       in difficult circumstances remains part of the Balprada
                       culture.
                     </li>
@@ -395,7 +395,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                     <li>
                       Record dates of visits, tests, medicines and symptoms in
                       one notebook, and bring it to each follow-up so the vaidya
-                      can see the patient&apos;s progress over time.
+                      can see the patient's progress over time.
                     </li>
                   </ul>
                 </div>
@@ -427,7 +427,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                   to explain the situation, and the team can guide the next step.
                 </li>
                 <li>
-                  Keep the branch numbers saved on every family member&apos;s
+                  Keep the branch numbers saved on every family member's
                   mobile, so that anyone can reach the clinic quickly when a
                   question arises.
                 </li>
@@ -503,7 +503,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                     <li>
                       Families should tell the oncologist about every herb or
@@ -523,20 +523,20 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                       Care combines daily routines, stress management, food
                       discipline, physical activity and monitored follow-up, and
                       prescribed medicines should be changed only under the
-                      treating doctor&apos;s guidance.
+                      treating doctor's guidance.
                     </li>
                   </ul>
                 </div>
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Thyroid and Women&apos;s Health
+                    5. Thyroid and Women's Health
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Thyroid consultations review thyroid reports, energy,
-                      weight, digestion and current medicines, and women&apos;s
+                      weight, digestion and current medicines, and women's
                       wellness care covers hormonal balance, menstrual health,
                       weakness and maternal wellness with privacy and careful
                       listening.
@@ -553,7 +553,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Balprada&apos;s terms state that outcomes vary from person to
+                  Balprada's terms state that outcomes vary from person to
                   person and that no specific result is promised from any
                   Ayurvedic treatment, panchakarma or therapy.
                 </li>
@@ -626,7 +626,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
                     <li>
                       The ashram is a peaceful setting where healthcare,
                       discipline, emotional support and community service come
-                      together, and it reflects the institution&apos;s
+                      together, and it reflects the institution's
                       service-first spirit.
                     </li>
                     <li>

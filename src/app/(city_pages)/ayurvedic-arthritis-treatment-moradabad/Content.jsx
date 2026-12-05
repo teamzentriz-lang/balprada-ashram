@@ -15,7 +15,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
     },
     {
       q: "Should I stop my painkillers?",
-      a: "No. Never stop prescribed medicines without your doctor&apos;s advice.",
+      a: "No. Never stop prescribed medicines without your doctor's advice.",
     },
     {
       q: "Is physiotherapy available?",
@@ -162,7 +162,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Joint and Mobility Concerns
+                Balprada's Approach to Joint and Mobility Concerns
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -201,7 +201,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
                   responsible as pain, stiffness and reports change.
                 </li>
                 <li>
-                  Follow-up depends on the patient&apos;s condition, and the team
+                  Follow-up depends on the patient's condition, and the team
                   may review symptoms, diet, reports and response to medicine over
                   time.
                 </li>
@@ -257,7 +257,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -366,7 +366,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Naturopathy works with the body&apos;s natural healing capacity
+                  Naturopathy works with the body's natural healing capacity
                   through simple, nature-led practices and supportive routines.
                 </li>
                 <li>
@@ -444,7 +444,7 @@ export default function AyurvedicArthritisTreatmentInMoradabad() {
                 </li>
                 <li>
                   Do not copy a diet chart from the internet or another patient,
-                  because foods that suit one person&apos;s joints or uric acid
+                  because foods that suit one person's joints or uric acid
                   levels may not suit another.
                 </li>
               </ul>

@@ -245,7 +245,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic care for PCOD/PCOS is planned around each
-                patient&apos;s specific symptoms, hormonal pattern and overall
+                patient's specific symptoms, hormonal pattern and overall
                 health.
               </p>
 
@@ -257,7 +257,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors take time to understand the patient&apos;s
+                      Our doctors take time to understand the patient's
                       menstrual history, symptoms, lifestyle habits and any
                       existing diagnostic reports.
                     </li>
@@ -273,7 +273,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the dominant
+                      patient's constitution (Prakriti) and the dominant
                       dosha imbalance involved.
                     </li>
                   </ul>
@@ -406,12 +406,12 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
                     </li>
                     <li>
                       Therapies are planned individually, based on the
-                      patient&apos;s strength, dosha balance and overall health
+                      patient's strength, dosha balance and overall health
                       status.
                     </li>
                     <li>
                       Supportive therapies aim to ease heaviness, support
-                      metabolism and assist the body&apos;s natural regulatory
+                      metabolism and assist the body's natural regulatory
                       processes.
                     </li>
                   </ul>
@@ -486,7 +486,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
                 <li>
                   Herbal recommendations vary from patient to patient based on
                   their constitution and specific symptoms. Herbs should always
-                  be taken under a qualified vaidya&apos;s guidance for safe and
+                  be taken under a qualified vaidya's guidance for safe and
                   effective results.
                 </li>
               </ul>
@@ -578,7 +578,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
                 </li>
                 <li>
                   Private, respectful consultations designed around the
-                  sensitive nature of women&apos;s health concerns.
+                  sensitive nature of women's health concerns.
                 </li>
               </ul>
             </div>
@@ -586,7 +586,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
 
 
 
-            
+
 
             {/* Section 13 — CTA */}
             <div className="mb-12 rounded-2xl bg-[#F8F4EA] p-8 text-black">
@@ -698,7 +698,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
                 </Link>
               </div>
 
-              
+
             </div>
             {/* Section 12 — FAQs */}
             <div className="mb-12">
@@ -722,7 +722,7 @@ export default function BalpradaPcodPcosAyurvedicTreatment() {
               </div>
             </div>
 
-            
+
           </div>
 
           {/* Sidebar */}

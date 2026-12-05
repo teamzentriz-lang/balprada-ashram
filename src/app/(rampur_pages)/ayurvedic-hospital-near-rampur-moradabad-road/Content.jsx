@@ -27,7 +27,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
     },
     {
       q: "Q6. Which conditions do you treat?",
-      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women&apos;s health concerns.",
+      a: "We offer Ayurvedic care for kidney, liver, cancer support, heart, diabetes, thyroid and women's health concerns.",
     },
     {
       q: "Q7. How do I book an appointment?",
@@ -64,7 +64,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
                 </li>
                 <li>
                   Patients usually come to us for kidney, liver, cancer-related
-                  support, heart, diabetes, thyroid and women&apos;s health
+                  support, heart, diabetes, thyroid and women's health
                   problems, and every plan begins with a calm consultation
                   instead of a rushed prescription.
                 </li>
@@ -72,7 +72,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
                   Because the hospital is open seven days a week, patients coming
                   from Rampur do not have to wait for a special day, although a
                   short phone call before leaving helps confirm the branch and
-                  the doctor&apos;s availability.
+                  the doctor's availability.
                 </li>
               </ul>
             </section>
@@ -216,7 +216,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
                       Balprada provides sensitive Ayurvedic supportive care for
                       strength, diet, energy and emotional balance during serious
                       illness, alongside the treatment given by the
-                      patient&apos;s oncologist.
+                      patient's oncologist.
                     </li>
                     <li>
                       Families receive diet guidance, strength and recovery
@@ -247,7 +247,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -294,7 +294,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
                       suitable, and the plan is explained clearly to the patient
                       and family.
@@ -334,7 +334,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
                     <li>
                       Regular follow-up helps the team review reports, symptoms,
                       diet and response to medicine, and the timing depends on
-                      the patient&apos;s condition.
+                      the patient's condition.
                     </li>
                     <li>
                       Patients living along the Rampur–Moradabad route can plan
@@ -387,7 +387,7 @@ export default function BalpradaAyurvedicHospitalNearRampurMoradabadRoad() {
                   research and development and advises on free health camps.
                 </li>
                 <li>
-                  Balprada&apos;s in-house herbal medicines are prepared by the
+                  Balprada's in-house herbal medicines are prepared by the
                   institution itself, which supports consistent quality for
                   patients who follow long treatment plans.
                 </li>

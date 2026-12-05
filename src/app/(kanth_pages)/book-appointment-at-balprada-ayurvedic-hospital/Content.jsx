@@ -92,7 +92,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Visit the Book Appointment page on the Balprada website and
-                      enter the patient&apos;s details in the form provided.
+                      enter the patient's details in the form provided.
                     </li>
                     <li>
                       Choose the preferred branch, either the Main Branch in
@@ -102,7 +102,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
                     <li>
                       Select the health concern from the list, which includes
                       Kidney Care, Liver Care, Cancer Support, Heart Care,
-                      Diabetes and Thyroid Care, Women&apos;s Health or Other.
+                      Diabetes and Thyroid Care, Women's Health or Other.
                     </li>
                     <li>
                       Press the Submit Request button, after which the team
@@ -173,7 +173,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
                       >
                         balpradaindia@gmail.com
                       </a>{" "}
-                      with the patient&apos;s name, the health concern and the
+                      with the patient's name, the health concern and the
                       preferred branch, so that the team can reply with guidance.
                     </li>
                   </ul>
@@ -379,7 +379,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction
                       wherever suitable, and the plan is explained clearly to the
                       patient and family.
@@ -491,7 +491,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Women&apos;s Wellness
+                    5. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -581,7 +581,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Children and relatives often book for elderly parents, and
-                      they can do this by entering the patient&apos;s details in
+                      they can do this by entering the patient's details in
                       the form or by calling and explaining the concern clearly.
                     </li>
                     <li>
@@ -602,7 +602,7 @@ export default function BookAppointmentBalpradaAyurvedicHospital() {
                       Families travelling from Kanth, Rampur or other towns of
                       Uttar Pradesh should call or send a WhatsApp message before
                       leaving, so that the journey is not wasted if the
-                      doctor&apos;s schedule has changed.
+                      doctor's schedule has changed.
                     </li>
                     <li>
                       It is wise to plan the visit within consultation hours, and

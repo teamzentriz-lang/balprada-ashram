@@ -9,7 +9,7 @@ export default function BestAyurvedicDoctorNearMe() {
       q: "Is Balprada the best Ayurvedic doctor near me?",
       a: "Balprada does not claim to be the best. Use the checklist above to judge whether it suits you.",
     },
-    
+
     {
       q: "How much experience does Balprada have?",
       a: "It was founded in 1991 and describes about 35 years of experience.",
@@ -67,12 +67,12 @@ export default function BestAyurvedicDoctorNearMe() {
                 <li>
                   The best Ayurvedic doctor for one patient may not be the right
                   match for another, because it depends on the health concern, the
-                  doctor&apos;s experience and how well the care suits your
+                  doctor's experience and how well the care suits your
                   routine.
                 </li>
                 <li>
                   No website can honestly name one doctor as the best for
-                  everyone, and Balprada&apos;s website does not make that claim.
+                  everyone, and Balprada's website does not make that claim.
                 </li>
                 <li>
                   A better approach is to compare doctors on points you can check
@@ -88,7 +88,7 @@ export default function BestAyurvedicDoctorNearMe() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   This page gives a simple checklist for choosing an Ayurvedic
-                  doctor, then shows what Balprada&apos;s website states against
+                  doctor, then shows what Balprada's website states against
                   each point.
                 </li>
                 <li>
@@ -113,7 +113,7 @@ export default function BestAyurvedicDoctorNearMe() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Look for clear information about the doctor&apos;s years of
+                  Look for clear information about the doctor's years of
                   practice and areas of consultation.
                 </li>
                 <li>
@@ -240,7 +240,7 @@ export default function BestAyurvedicDoctorNearMe() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The FAQ page says follow-up depends on the patient&apos;s
+                  The FAQ page says follow-up depends on the patient's
                   condition and may include review of reports, symptoms, food
                   routine and medicine response.
                 </li>
@@ -465,7 +465,7 @@ export default function BestAyurvedicDoctorNearMe() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Women&apos;s Wellness
+                Women's Wellness
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
@@ -534,7 +534,7 @@ export default function BestAyurvedicDoctorNearMe() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Open the Book Appointment page on balpradaindia.com and enter
-                  the patient&apos;s details.
+                  the patient's details.
                 </li>
                 <li>
                   Choose a Preferred Branch, either the Main Branch or the
@@ -556,7 +556,7 @@ export default function BestAyurvedicDoctorNearMe() {
                   <a href="tel:8126364606" className="hover:underline">
                     8126364606
                   </a>{" "}
-                  with the patient&apos;s name, concern and preferred branch.
+                  with the patient's name, concern and preferred branch.
                 </li>
                 <li>
                   Call{" "}
@@ -692,7 +692,7 @@ export default function BestAyurvedicDoctorNearMe() {
                 </li>
                 <li>
                   Be careful of advice to stop prescribed medicines without your
-                  treating doctor&apos;s guidance.
+                  treating doctor's guidance.
                 </li>
                 <li>
                   Be careful of a plan offered without any questions about your
@@ -753,7 +753,7 @@ export default function BestAyurvedicDoctorNearMe() {
                 </li>
                 <li>
                   The Treatments page explains kidney, liver, cancer support,
-                  heart, diabetes, thyroid and women&apos;s care.
+                  heart, diabetes, thyroid and women's care.
                 </li>
                 <li>
                   The FAQ, Facilities, Pathology Lab and Ashram pages show how

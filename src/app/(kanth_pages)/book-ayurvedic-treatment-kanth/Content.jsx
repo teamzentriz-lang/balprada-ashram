@@ -76,7 +76,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   in plain steps that a patient or a family member can follow.
                 </li>
                 <li>
-                  Everything below comes from the hospital&apos;s own website,
+                  Everything below comes from the hospital's own website,
                   and where the website is silent, this page says so and suggests
                   a quick phone call.
                 </li>
@@ -194,7 +194,7 @@ export default function BookAyurvedicTreatmentKanth() {
                 <li>
                   The Appointment page lists these concern options: Kidney Care,
                   Liver Care, Cancer Support, Heart Care, Diabetes and Thyroid
-                  Care, Women&apos;s Health, and Other.
+                  Care, Women's Health, and Other.
                 </li>
                 <li>
                   A shorter enquiry form on the website offers Kidney, Liver,
@@ -265,7 +265,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   team can answer promptly.
                 </li>
                 <li>
-                  Tell the team the patient&apos;s name, age, main concern and
+                  Tell the team the patient's name, age, main concern and
                   how long it has been present.
                 </li>
                 <li>
@@ -292,7 +292,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   , which is the same number as the Main Branch phone.
                 </li>
                 <li>
-                  Write the patient&apos;s name, age, main concern and preferred
+                  Write the patient's name, age, main concern and preferred
                   branch in one clear message.
                 </li>
                 <li>
@@ -327,7 +327,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   , which the website lists under both branches.
                 </li>
                 <li>
-                  Use a clear subject such as the patient&apos;s name and the
+                  Use a clear subject such as the patient's name and the
                   health concern.
                 </li>
                 <li>
@@ -389,7 +389,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   may have less time with the doctor.
                 </li>
                 <li>
-                  Confirm the doctor&apos;s availability for your chosen day when
+                  Confirm the doctor's availability for your chosen day when
                   you book.
                 </li>
               </ul>
@@ -402,7 +402,7 @@ export default function BookAyurvedicTreatmentKanth() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The patient&apos;s full name, age and a working contact number.
+                  The patient's full name, age and a working contact number.
                 </li>
                 <li>
                   The main health concern and how long it has been present.
@@ -457,7 +457,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   medication before suggesting the next care step.
                 </li>
                 <li>
-                  An Ayurvedic plan is then prepared around Balprada&apos;s
+                  An Ayurvedic plan is then prepared around Balprada's
                   medicines, diet discipline and lifestyle correction where
                   suitable.
                 </li>
@@ -490,7 +490,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   are available as supportive facilities.
                 </li>
                 <li>
-                  In-house herbal medicines are prepared by Balprada&apos;s
+                  In-house herbal medicines are prepared by Balprada's
                   pharmacy arm, and product enquiries can be made by phone, email
                   or the contact form.
                 </li>
@@ -536,7 +536,7 @@ export default function BookAyurvedicTreatmentKanth() {
                   tells you which one suits your day.
                 </li>
                 <li>
-                  The vaidya&apos;s presence at the Moradabad Branch is published
+                  The vaidya's presence at the Moradabad Branch is published
                   only for Sundays, which makes confirmation especially useful
                   there.
                 </li>

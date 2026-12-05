@@ -59,7 +59,7 @@ export default function BalpradaAyurvedicHospital() {
               </h1>
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                <li>The liver is one of the body&apos;s hardest-working organs, responsible for digestion, detoxification, and metabolism.</li>
+                <li>The liver is one of the body's hardest-working organs, responsible for digestion, detoxification, and metabolism.</li>
                 <li>Due to poor eating habits, alcohol consumption, stress, and rising cases of fatty liver, liver-related concerns are becoming increasingly common across all age groups.</li>
                 <li>At Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, liver ayurvedic treatment is offered as a supportive, root-cause-focused approach that works alongside modern hepatology care to help patients manage liver health more effectively and reduce the risk of long-term complications.</li>
               </ul>
@@ -122,11 +122,11 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Nidan Parivarjan (Cause Elimination): The first step involves identifying and removing dietary and lifestyle triggers that are placing stress on the liver.</li>
-                <li>Shodhana (Detoxification): Gentle, personalised detox procedures help clear accumulated toxins and support the liver&apos;s natural cleansing function.</li>
+                <li>Shodhana (Detoxification): Gentle, personalised detox procedures help clear accumulated toxins and support the liver's natural cleansing function.</li>
                 <li>Shamana (Pacification Therapy): Herbal formulations are used to pacify aggravated Pitta dosha and support smoother liver function.</li>
                 <li>Rasayana (Rejuvenation): Once the acute imbalance is addressed, rejuvenating herbs are introduced to strengthen liver tissue and improve resilience over time.</li>
-                <li>Anuvartan (Continued Monitoring): Regular follow-ups and diet adjustments ensure the treatment plan evolves along with the patient&apos;s improving liver parameters.</li>
-                <li>Every treatment plan at Balprada is personalised based on the patient&apos;s Prakriti (body constitution), current lab reports, and the stage of liver involvement.</li>
+                <li>Anuvartan (Continued Monitoring): Regular follow-ups and diet adjustments ensure the treatment plan evolves along with the patient's improving liver parameters.</li>
+                <li>Every treatment plan at Balprada is personalised based on the patient's Prakriti (body constitution), current lab reports, and the stage of liver involvement.</li>
               </ul>
             </div>
 
@@ -139,7 +139,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Bhumyamalaki: Widely regarded for its supportive role in maintaining healthy liver enzyme levels and overall liver function.</li>
                 <li>Kutki: Traditionally used for its liver-supportive and mild detoxifying properties.</li>
-                <li>Kalmegh: Known for its role in supporting the body&apos;s natural defence mechanisms and liver health.</li>
+                <li>Kalmegh: Known for its role in supporting the body's natural defence mechanisms and liver health.</li>
                 <li>Punarnava: Used to help manage fluid retention and support overall detoxification alongside liver care.</li>
                 <li>Guduchi: Valued for its immune-supportive and anti-inflammatory properties beneficial to liver tissue.</li>
                 <li>Bhringraj: Commonly included in formulations aimed at supporting liver rejuvenation.</li>
@@ -156,8 +156,8 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Virechana (Therapeutic Purgation): Considered one of the most effective Panchakarma procedures for balancing Pitta dosha and supporting liver detoxification.</li>
                 <li>Basti (Medicated Enema Therapy): Used selectively to support overall metabolic balance alongside liver-focused treatment.</li>
-                <li>Swedana (Herbal Steam Therapy): Assists in improving circulation and supporting the body&apos;s natural elimination process.</li>
-                <li>All Panchakarma procedures are recommended only after a detailed evaluation of the patient&apos;s liver function, since not every therapy suits every stage of liver involvement.</li>
+                <li>Swedana (Herbal Steam Therapy): Assists in improving circulation and supporting the body's natural elimination process.</li>
+                <li>All Panchakarma procedures are recommended only after a detailed evaluation of the patient's liver function, since not every therapy suits every stage of liver involvement.</li>
                 <li>These procedures are always performed under close medical supervision at the hospital, particularly for patients with significantly reduced liver function.</li>
               </ul>
             </div>
@@ -196,7 +196,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>General liver weakness and early signs of reduced liver function identified during health check-ups.</li>
               </ul>
 
-              
+
             </div>
 
             {/* Section 10 — Ayurvedic Support Across Different Stages */}
@@ -256,7 +256,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Initial Consultation: A detailed discussion of symptoms, medical history, current medications, and lifestyle habits.</li>
                 <li>Diagnostic Review: Assessment of existing liver function reports, with fresh tests recommended if needed.</li>
-                <li>Prakriti Assessment: Understanding the patient&apos;s individual body constitution to design a tailored treatment plan.</li>
+                <li>Prakriti Assessment: Understanding the patient's individual body constitution to design a tailored treatment plan.</li>
                 <li>Treatment Plan Design: A combination of herbal medicines, dietary guidance, and, where appropriate, Panchakarma therapy.</li>
                 <li>Regular Follow-Up: Scheduled reviews to monitor progress and make adjustments based on response to treatment.</li>
               </ul>
@@ -270,7 +270,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>Liver damage often progresses silently for years before symptoms become noticeable, which makes early attention to diet and lifestyle especially important.</li>
-                <li>Ayurveda offers a structured, gentle way to support the liver&apos;s natural detoxification and metabolic processes without adding unnecessary strain.</li>
+                <li>Ayurveda offers a structured, gentle way to support the liver's natural detoxification and metabolic processes without adding unnecessary strain.</li>
                 <li>Combining timely medical diagnosis with a personalised Ayurvedic plan gives patients a more complete, well-rounded approach to managing liver health over the long term.</li>
                 <li>If you or a family member are experiencing early signs of liver trouble or want to explore supportive Ayurvedic care alongside existing treatment, a proper consultation is the right starting point.</li>
                 <li>The team at Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, is available to guide you through a safe, individualised liver care plan based on your current health status.</li>

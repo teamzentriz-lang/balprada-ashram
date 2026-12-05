@@ -175,7 +175,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mb-6">
-                At Balprada, Ayurvedic care for jaundice is planned around the patient&apos;s specific cause, severity and overall health, with close monitoring throughout recovery.
+                At Balprada, Ayurvedic care for jaundice is planned around the patient's specific cause, severity and overall health, with close monitoring throughout recovery.
               </p>
 
 
@@ -187,7 +187,7 @@ export default function BalpradaAyurvedicHospital() {
                     1. Detailed Consultation and Assessment
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
-                    <li>Our doctors review the patient&apos;s history, current symptoms, diagnostic reports and any existing liver or blood-related conditions.</li>
+                    <li>Our doctors review the patient's history, current symptoms, diagnostic reports and any existing liver or blood-related conditions.</li>
                     <li>Assessment includes checking digestion, appetite, energy levels, urine and stool color, and the pace at which jaundice developed.</li>
                     <li>Existing lab reports, including bilirubin and liver function tests, are reviewed before suggesting a care plan.</li>
                     <li>A personalized plan is prepared for each patient rather than a generic, standard protocol.</li>
@@ -201,7 +201,7 @@ export default function BalpradaAyurvedicHospital() {
                   </h3>
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Balprada prepares its own herbal medicines to maintain consistent quality, purity and dosage.</li>
-                    <li>Formulations are selected based on the patient&apos;s constitution (Prakriti), the type of Kamala and the severity of symptoms.</li>
+                    <li>Formulations are selected based on the patient's constitution (Prakriti), the type of Kamala and the severity of symptoms.</li>
                     <li>Herbal support is generally aimed at supporting healthy liver function, improving digestion and helping restore normal appetite.</li>
                     <li>All medicines are given under the close supervision of experienced vaidyas and monitored through regular follow-up.</li>
                   </ul>
@@ -229,7 +229,7 @@ export default function BalpradaAyurvedicHospital() {
                   <ul className="text-gray-700 space-y-2 list-disc pl-5">
                     <li>Select, gentle Panchakarma-based procedures may be considered for suitable patients based on their strength and the underlying cause of jaundice.</li>
                     <li>Therapies are planned only after proper evaluation, since not every patient with jaundice is suited for intensive detox procedures.</li>
-                    <li>Supportive care aims to ease discomfort, support digestion and assist the liver&apos;s natural recovery process.</li>
+                    <li>Supportive care aims to ease discomfort, support digestion and assist the liver's natural recovery process.</li>
                   </ul>
                 </div>
 
@@ -287,7 +287,7 @@ export default function BalpradaAyurvedicHospital() {
 
 
               <p className="text-gray-700 mt-4">
-                Herbal recommendations vary from patient to patient based on the cause and severity of jaundice. No herb should ever be self-administered without a qualified vaidya&apos;s direct evaluation, especially in infants, elderly patients or cases with high bilirubin levels.
+                Herbal recommendations vary from patient to patient based on the cause and severity of jaundice. No herb should ever be self-administered without a qualified vaidya's direct evaluation, especially in infants, elderly patients or cases with high bilirubin levels.
               </p>
             </div>
 

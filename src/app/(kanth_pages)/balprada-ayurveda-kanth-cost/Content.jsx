@@ -90,7 +90,7 @@ export default function BalpradaAyurvedaKanthCost() {
                       The Balprada website does not publish a fixed price list
                       for consultation, medicines, therapies or lab tests,
                       because the cost of Ayurvedic care depends on the
-                      patient&apos;s condition, the medicines prescribed and the
+                      patient's condition, the medicines prescribed and the
                       facilities needed.
                     </li>
                     <li>
@@ -119,7 +119,7 @@ export default function BalpradaAyurvedaKanthCost() {
                     <li>
                       Different conditions need different kinds of care, so the
                       plan for fatty liver, kidney stones, diabetes, thyroid
-                      concerns or women&apos;s wellness will not look the same,
+                      concerns or women's wellness will not look the same,
                       and neither will the expenses involved.
                     </li>
                     <li>

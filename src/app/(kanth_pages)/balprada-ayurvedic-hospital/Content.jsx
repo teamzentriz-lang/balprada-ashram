@@ -109,7 +109,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      The founder&apos;s service vow remains the heart of the
+                      The founder's service vow remains the heart of the
                       institution, and it is the reason Balprada describes itself
                       as service-first and not only as a place of treatment.
                     </li>
@@ -130,7 +130,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
                     <li>
                       The name &quot;Research Center&quot; reflects the aim of
                       studying and preparing traditional formulations with care,
-                      and the institution&apos;s traditional and patent Ayurvedic
+                      and the institution's traditional and patent Ayurvedic
                       medicines are prepared by Balprada Herbal Wellness Private
                       Limited.
                     </li>
@@ -233,7 +233,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
                     <li>
                       Ayurvedic consultation and lifestyle care are offered for
                       kidney failure, kidney stones and persistent swelling, with
-                      attention to diet, hydration habits and the patient&apos;s
+                      attention to diet, hydration habits and the patient's
                       reports.
                     </li>
                     <li>
@@ -272,7 +272,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
                       Supportive care focuses on strength and recovery,
                       easy-to-digest diet guidance, stress support and regular
                       consultation, and it is planned alongside the
-                      patient&apos;s primary medical treatment.
+                      patient's primary medical treatment.
                     </li>
                   </ul>
                 </div>
@@ -309,7 +309,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -465,7 +465,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
                     <li>
                       Regular reviews let the team check reports, symptoms and
                       diet, repeat tests when advised and adjust the plan as the
-                      patient&apos;s needs change.
+                      patient's needs change.
                     </li>
                   </ul>
                 </div>
@@ -479,7 +479,7 @@ export default function BalpradaAyurvedicHospitalResearchCenter() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  The website describes Balprada&apos;s doctors as experienced
+                  The website describes Balprada's doctors as experienced
                   and names Vaidya ji, who is available at the Moradabad Branch
                   on Sundays.
                 </li>

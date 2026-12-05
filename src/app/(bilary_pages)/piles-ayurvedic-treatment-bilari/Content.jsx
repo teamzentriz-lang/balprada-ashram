@@ -116,7 +116,7 @@ export default function PilesAyurvedicTreatmentInBilari() {
                   Bright red blood on stool paper, in the toilet or on the stool
                   is the most common sign of internal piles. The bleeding is
                   usually painless, but it should never be assumed to be piles
-                  without a doctor&apos;s opinion.
+                  without a doctor's opinion.
                 </li>
                 <li>
                   Pain, burning and a feeling of fullness in the anal area,
@@ -275,7 +275,7 @@ export default function PilesAyurvedicTreatmentInBilari() {
                   Herbs and formulations traditionally used for digestion and
                   piles include Haritaki, Triphala, Nagkesar, Kutaj, Bilva and
                   Isabgol. The final selection depends on whether the piles are
-                  dry or bleeding and on the patient&apos;s digestion, never on a
+                  dry or bleeding and on the patient's digestion, never on a
                   fixed formula for all.
                 </li>
                 <li>
@@ -396,7 +396,7 @@ export default function PilesAyurvedicTreatmentInBilari() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Balprada offers yoga and meditation guidance suited to each
-                  patient&apos;s condition. Gentle practices such as
+                  patient's condition. Gentle practices such as
                   Pawanmuktasana, Vajrasana and Malasana may support digestion and
                   bowel movement, when done as advised.
                 </li>

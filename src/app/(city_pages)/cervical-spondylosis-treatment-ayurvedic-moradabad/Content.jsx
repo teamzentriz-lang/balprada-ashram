@@ -23,7 +23,7 @@ export default function CervicalSpondylosisTreatmentAyurvedicInMoradabad() {
     },
     {
       q: "Should I stop my painkillers?",
-      a: "No. Never stop prescribed medicines without your doctor&apos;s advice.",
+      a: "No. Never stop prescribed medicines without your doctor's advice.",
     },
     {
       q: "Is there a free consultation?",
@@ -206,7 +206,7 @@ export default function CervicalSpondylosisTreatmentAyurvedicInMoradabad() {
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Balprada&apos;s Approach to Neck and Spine Concerns
+                Balprada's Approach to Neck and Spine Concerns
               </h2>
 
               <h3 className="mb-3 font-serif text-2xl text-gray-900">
@@ -245,7 +245,7 @@ export default function CervicalSpondylosisTreatmentAyurvedicInMoradabad() {
                   responsible as pain, stiffness and reports change.
                 </li>
                 <li>
-                  Follow-up depends on the patient&apos;s condition, and the team
+                  Follow-up depends on the patient's condition, and the team
                   may review symptoms, posture habits, reports and response to
                   medicine over time.
                 </li>
@@ -302,7 +302,7 @@ export default function CervicalSpondylosisTreatmentAyurvedicInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>

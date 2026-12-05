@@ -15,7 +15,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
     },
     {
       q: "Should I stop steroids or other medicines?",
-      a: "No. Never stop prescribed medicines on your own. Discuss any change with your nephrologist and Balprada&apos;s vaidya.",
+      a: "No. Never stop prescribed medicines on your own. Discuss any change with your nephrologist and Balprada's vaidya.",
     },
     {
       q: "Which reports should I bring?",
@@ -68,7 +68,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                 <li>
                   Families searching for nephrotic syndrome treatment Ayurvedic in
                   Moradabad usually want a gentle, supportive option that works
-                  alongside their nephrologist&apos;s advice and not instead of
+                  alongside their nephrologist's advice and not instead of
                   it.
                 </li>
                 <li>
@@ -86,7 +86,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                 <li>
                   Ayurvedic care here is supportive. It does not promise a cure,
                   and prescribed medicines, including steroids, should never be
-                  stopped without the treating doctor&apos;s advice.
+                  stopped without the treating doctor's advice.
                 </li>
               </ul>
             </section>
@@ -256,7 +256,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
-                  Care is planned with Balprada&apos;s Ayurvedic medicines, diet
+                  Care is planned with Balprada's Ayurvedic medicines, diet
                   discipline and lifestyle correction where suitable.
                 </li>
                 <li>
@@ -333,7 +333,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
                 <li>
                   Use a clean collection container for the urine sample and follow
-                  the laboratory&apos;s collection instructions.
+                  the laboratory's collection instructions.
                 </li>
                 <li>
                   Hydration and fasting instructions can depend on the requested
@@ -363,8 +363,8 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                   stage of kidney involvement.
                 </li>
                 <li>
-                  Balprada&apos;s consultation includes diet guidance that fits
-                  the patient&apos;s reports and local food habits, so the plan is
+                  Balprada's consultation includes diet guidance that fits
+                  the patient's reports and local food habits, so the plan is
                   realistic for Indian households.
                 </li>
                 <li>
@@ -385,7 +385,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                 </li>
                 <li>
                   Light movement and gentle breathing practices may be suggested
-                  where strength and the doctor&apos;s advice allow.
+                  where strength and the doctor's advice allow.
                 </li>
                 <li>
                   Avoid packaged snacks, pickles, excess salt, heavy fried food,
@@ -454,7 +454,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                   relapses and swelling can bring worry and fatigue.
                 </li>
                 <li>
-                  Naturopathy works with the body&apos;s natural healing capacity
+                  Naturopathy works with the body's natural healing capacity
                   through simple, nature-led practices and supportive routines.
                 </li>
               </ul>
@@ -552,7 +552,7 @@ export default function NephroticSyndromeTreatmentAyurvedicInMoradabad() {
                   surroundings.
                 </li>
                 <li>
-                  The Jansewa spirit of seva is part of the hospital&apos;s
+                  The Jansewa spirit of seva is part of the hospital's
                   identity, and visitors describe the staff as humble, kind and
                   helpful.
                 </li>

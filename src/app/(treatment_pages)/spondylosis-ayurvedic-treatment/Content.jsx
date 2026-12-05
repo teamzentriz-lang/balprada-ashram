@@ -7,7 +7,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
   const faqs = [
     {
       q: "Q1. Can Ayurveda cure spondylosis completely?",
-      a: "Spondylosis involves natural, age-related spinal changes, so complete reversal isn&apos;t always possible. However, many patients experience significant relief from pain and improved mobility with disciplined Ayurvedic care and Panchakarma therapies.",
+      a: "Spondylosis involves natural, age-related spinal changes, so complete reversal isn't always possible. However, many patients experience significant relief from pain and improved mobility with disciplined Ayurvedic care and Panchakarma therapies.",
     },
     {
       q: "Q2. What is the difference between cervical and lumbar spondylosis?",
@@ -15,11 +15,11 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
     },
     {
       q: "Q3. Is Panchakarma effective for spondylosis pain?",
-      a: "Panchakarma-based therapies, such as medicated oil massage and fomentation, are traditionally used to ease Vata-related pain and stiffness. Our doctors evaluate suitability based on each patient&apos;s specific condition.",
+      a: "Panchakarma-based therapies, such as medicated oil massage and fomentation, are traditionally used to ease Vata-related pain and stiffness. Our doctors evaluate suitability based on each patient's specific condition.",
     },
     {
       q: "Q4. How long does Ayurvedic treatment for spondylosis usually take?",
-      a: "Duration depends on the severity of the condition, the spinal region affected and the patient&apos;s response to treatment. Progress is reviewed at regular follow-up visits.",
+      a: "Duration depends on the severity of the condition, the spinal region affected and the patient's response to treatment. Progress is reviewed at regular follow-up visits.",
     },
     {
       q: "Q5. Does Balprada offer free consultation for spondylosis patients?",
@@ -152,7 +152,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                   conditions.
                 </li>
                 <li>
-                  Smoking, which can affect disc health and the body&apos;s
+                  Smoking, which can affect disc health and the body's
                   natural healing capacity.
                 </li>
               </ul>
@@ -255,7 +255,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic care for spondylosis is planned around
-                each patient&apos;s specific symptoms, affected spinal region
+                each patient's specific symptoms, affected spinal region
                 and overall physical condition.
               </p>
 
@@ -267,7 +267,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors review the patient&apos;s history, pain
+                      Our doctors review the patient's history, pain
                       pattern, posture and any existing diagnostic reports such
                       as X-ray or MRI.
                     </li>
@@ -282,7 +282,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the specific
+                      patient's constitution (Prakriti) and the specific
                       spinal region affected.
                     </li>
                   </ul>
@@ -304,7 +304,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                     </li>
                     <li>
                       Herbal support is generally aimed at reducing pain,
-                      improving flexibility and supporting the body&apos;s
+                      improving flexibility and supporting the body's
                       natural healing process.
                     </li>
                     <li>
@@ -324,11 +324,11 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                     <li>
                       Select Panchakarma therapies, such as medicated oil
                       massage and herbal fomentation, may be recommended based
-                      on the patient&apos;s condition.
+                      on the patient's condition.
                     </li>
                     <li>
                       Therapies are planned individually, with attention to the
-                      specific spinal region affected and the patient&apos;s
+                      specific spinal region affected and the patient's
                       tolerance for treatment.
                     </li>
                     <li>
@@ -338,7 +338,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                     </li>
                     <li>
                       The intensity and type of therapy are adjusted carefully as
-                      the patient&apos;s condition improves over time.
+                      the patient's condition improves over time.
                     </li>
                   </ul>
                 </div>
@@ -356,7 +356,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                     </li>
                     <li>
                       Gentle stretching and corrective exercises are introduced
-                      gradually, based on the patient&apos;s pain levels and
+                      gradually, based on the patient's pain levels and
                       progress.
                     </li>
                     <li>
@@ -401,7 +401,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Specific yoga postures and gentle stretching exercises are
-                      recommended, based on the patient&apos;s condition and
+                      recommended, based on the patient's condition and
                       tolerance.
                     </li>
                     <li>
@@ -487,7 +487,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                 <li>
                   Herbal recommendations vary from patient to patient based on
                   their constitution and the severity of the condition. Herbs
-                  should always be taken under a qualified vaidya&apos;s
+                  should always be taken under a qualified vaidya's
                   guidance for safe and effective results.
                 </li>
               </ul>
@@ -526,7 +526,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                 </li>
                 <li>
                   Prioritize adequate rest and quality sleep to support the
-                  body&apos;s natural healing process.
+                  body's natural healing process.
                 </li>
                 <li>
                   Avoid heavy lifting or sudden strenuous activity until cleared
@@ -584,11 +584,11 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
               </ul>
             </div>
 
-            
 
-            
 
-            
+
+
+
 
             {/* Section 13 — CTA */}
             <div className="mb-12 rounded-2xl bg-[#F8F4EA] p-8 text-black">
@@ -700,7 +700,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
                 </Link>
               </div>
             </div>
-            
+
             {/* Section 12 — FAQs */}
             <div className="mb-12">
               <h2 className="mb-6 font-serif text-3xl text-gray-900">
@@ -723,7 +723,7 @@ export default function BalpradaSpondylosisAyurvedicTreatment() {
               </div>
             </div>
 
-            
+
           </div>
 
           {/* Sidebar */}

@@ -40,7 +40,7 @@ export default function BalpradaAyurvedicHospital() {
           <div className="order-1 flex-1">
             <div className="mb-12">
               <h1 className="mb-4 font-serif text-3xl text-gray-900">
-                Understanding Kidney Failure and Ayurveda&apos;s Role
+                Understanding Kidney Failure and Ayurveda's Role
               </h1>
 
               <p className="mb-4 text-gray-700">
@@ -51,9 +51,9 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Kidney failure occurs when the kidneys lose their ability to filter waste and excess fluid from the blood effectively</li>
                 <li>It can develop gradually (Chronic Kidney Disease progressing to failure) or suddenly (Acute Kidney Injury)</li>
                 <li>Ayurveda views kidney function through the lens of the Mutravaha Srotas (urinary channel system) and the balance of Vata, Pitta, and Kapha doshas</li>
-                <li>Our approach focuses on supporting the body&apos;s natural functions, slowing further deterioration where possible, and improving overall quality of life</li>
+                <li>Our approach focuses on supporting the body's natural functions, slowing further deterioration where possible, and improving overall quality of life</li>
                 <li>We work in coordination with your treating nephrologist — Ayurvedic care is designed to complement, not replace, dialysis or other prescribed medical treatment</li>
-                <li>Every treatment plan begins only after reviewing the patient&apos;s current medical reports and understanding their exact stage of kidney function</li>
+                <li>Every treatment plan begins only after reviewing the patient's current medical reports and understanding their exact stage of kidney function</li>
               </ul>
             </div>
 
@@ -135,12 +135,12 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>When Apana Vata is disturbed, the body&apos;s natural filtration and elimination processes weaken</li>
+                <li>When Apana Vata is disturbed, the body's natural filtration and elimination processes weaken</li>
                 <li>Accumulated Ama (toxins from poor digestion) is believed to further burden the kidneys</li>
                 <li>Weak Agni (digestive fire) is considered a key contributing factor to the buildup of toxins over time</li>
-                <li>The goal of Ayurvedic supportive care is to pacify aggravated doshas, reduce Ama formation, and support the body&apos;s own detoxification pathways</li>
-                <li>This is done through herbs, diet, lifestyle modification, and gentle therapeutic procedures — always calibrated to the patient&apos;s current kidney function and stage of disease</li>
-                <li>Restoring balance is approached gradually, with close attention to how the patient&apos;s body and reports respond over time</li>
+                <li>The goal of Ayurvedic supportive care is to pacify aggravated doshas, reduce Ama formation, and support the body's own detoxification pathways</li>
+                <li>This is done through herbs, diet, lifestyle modification, and gentle therapeutic procedures — always calibrated to the patient's current kidney function and stage of disease</li>
+                <li>Restoring balance is approached gradually, with close attention to how the patient's body and reports respond over time</li>
               </ul>
             </div>
 
@@ -154,12 +154,12 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>Detailed case history and dosha assessment — understanding the patient&apos;s constitution, disease progression, and current medical treatment</li>
+                <li>Detailed case history and dosha assessment — understanding the patient's constitution, disease progression, and current medical treatment</li>
                 <li>Coordination with existing reports — reviewing creatinine, GFR, and other nephrology reports shared by the patient</li>
-                <li>Customized herbal support — formulations selected based on the individual&apos;s specific imbalance and stage of kidney function</li>
+                <li>Customized herbal support — formulations selected based on the individual's specific imbalance and stage of kidney function</li>
                 <li>Dietary guidance (Pathya-Apathya) — a kidney-friendly Ayurvedic diet plan that considers protein, potassium, and sodium restrictions as advised by the treating physician</li>
-                <li>Gentle lifestyle recommendations — sleep, stress management, and activity levels suited to the patient&apos;s energy and health status</li>
-                <li>Regular follow-up and monitoring — adjusting the care plan as the patient&apos;s condition and medical reports evolve</li>
+                <li>Gentle lifestyle recommendations — sleep, stress management, and activity levels suited to the patient's energy and health status</li>
+                <li>Regular follow-up and monitoring — adjusting the care plan as the patient's condition and medical reports evolve</li>
                 <li>Family counseling and support — helping families understand what to realistically expect at each stage of care</li>
               </ul>
             </div>
@@ -170,20 +170,20 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Certain classical herbs are commonly referenced in Ayurvedic texts for supporting kidney and urinary health. These are used under professional supervision and adjusted to the patient&apos;s condition.
+                Certain classical herbs are commonly referenced in Ayurvedic texts for supporting kidney and urinary health. These are used under professional supervision and adjusted to the patient's condition.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Punarnava (Boerhavia diffusa) — traditionally used to support fluid balance and reduce swelling</li>
                 <li>Gokshura (Tribulus terrestris) — supportive for the urinary system</li>
                 <li>Varuna (Crataeva nurvala) — used in traditional formulations related to urinary health</li>
-                <li>Guduchi (Tinospora cordifolia) — known for its role in supporting the body&apos;s natural immune response</li>
+                <li>Guduchi (Tinospora cordifolia) — known for its role in supporting the body's natural immune response</li>
                 <li>Shatavari (Asparagus racemosus) — used for general strength and nourishment support</li>
                 <li>Triphala — used cautiously and only when appropriate, to support digestion and elimination</li>
                 <li>Kaishore Guggulu — occasionally referenced for its supportive role in metabolic and inflammatory balance, used only when clinically appropriate</li>
               </ul>
 
-              
+
             </div>
 
             <div className="mb-12">
@@ -192,7 +192,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Diet plays a central role in managing kidney failure, and our Ayurvedic dietary recommendations are always aligned with your nephrologist&apos;s medical advice.
+                Diet plays a central role in managing kidney failure, and our Ayurvedic dietary recommendations are always aligned with your nephrologist's medical advice.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
@@ -210,7 +210,7 @@ export default function BalpradaAyurvedicHospital() {
 
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Panchakarma and Kidney Failure: What&apos;s Appropriate
+                Panchakarma and Kidney Failure: What's Appropriate
               </h2>
 
               <p className="mb-4 text-gray-700">
@@ -219,7 +219,7 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Aggressive detoxification procedures are generally avoided or significantly modified in kidney failure patients</li>
-                <li>Gentle, supportive therapies may be considered only after careful evaluation of the patient&apos;s current kidney function and fluid balance</li>
+                <li>Gentle, supportive therapies may be considered only after careful evaluation of the patient's current kidney function and fluid balance</li>
                 <li>Any therapy involving fluid shifts is approached with extreme caution and close monitoring</li>
                 <li>Mild external therapies for comfort and relaxation may be considered in stable patients, with physician approval</li>
                 <li>Our physicians decide the appropriateness of any procedure on a case-by-case basis — this is never a standard, one-size-fits-all protocol</li>
@@ -254,7 +254,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Transparent communication about what Ayurveda can and cannot do for kidney failure</li>
                 <li>In-house diagnostic support to track patient progress over time</li>
                 <li>A calm, supportive environment for patients dealing with a physically and emotionally difficult condition</li>
-                <li>Continuous coordination encouraged between our physicians and the patient&apos;s nephrologist</li>
+                <li>Continuous coordination encouraged between our physicians and the patient's nephrologist</li>
                 <li>A care team that takes time to explain each stage of the plan to patients and their families</li>
               </ul>
             </div>

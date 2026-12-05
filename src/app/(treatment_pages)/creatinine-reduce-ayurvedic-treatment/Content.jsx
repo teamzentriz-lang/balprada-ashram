@@ -39,7 +39,7 @@ export default function BalpradaAyurvedicHospital() {
         <div className="mx-auto flex max-w-7xl flex-col gap-10 lg:flex-row">
           <div className="order-1 flex-1">
             <div className="mb-12">
-              
+
 
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
                 Understanding High Creatinine and Why It Matters
@@ -53,8 +53,8 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Creatinine is filtered out of the blood by the kidneys and removed through urine</li>
                 <li>When kidney function declines, creatinine builds up in the bloodstream, and a blood test shows this as an elevated serum creatinine level</li>
                 <li>A rising creatinine level is often one of the earliest measurable signs that kidney function is being affected, even before symptoms appear</li>
-                <li>Our approach focuses on supporting the kidneys&apos; natural filtering capacity, reducing the internal toxin load, and slowing further increases where medically appropriate</li>
-                <li>Every treatment plan is built around the patient&apos;s actual lab reports, not assumptions — we always ask to see your latest creatinine and GFR values first</li>
+                <li>Our approach focuses on supporting the kidneys' natural filtering capacity, reducing the internal toxin load, and slowing further increases where medically appropriate</li>
+                <li>Every treatment plan is built around the patient's actual lab reports, not assumptions — we always ask to see your latest creatinine and GFR values first</li>
                 <li>This is supportive care, not a replacement for the nephrology treatment your creatinine levels require</li>
               </ul>
             </div>
@@ -69,7 +69,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>Normal creatinine ranges vary slightly by lab, age, gender, and muscle mass, so your doctor&apos;s reference range should always be the guide</li>
+                <li>Normal creatinine ranges vary slightly by lab, age, gender, and muscle mass, so your doctor's reference range should always be the guide</li>
                 <li>A gradually rising trend across multiple tests is often more significant than a single reading</li>
                 <li>Creatinine is usually assessed alongside GFR (Glomerular Filtration Rate) for a fuller picture of kidney function</li>
                 <li>Mildly elevated creatinine may reflect early kidney stress, while significantly high levels usually indicate more advanced kidney impairment</li>
@@ -135,9 +135,9 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Weak Agni is believed to prevent proper metabolism of waste products, contributing to their buildup in the blood</li>
-                <li>Aggravated Apana Vata is associated with reduced efficiency in the body&apos;s natural elimination processes</li>
-                <li>The goal of Ayurvedic supportive care is to strengthen digestive fire, reduce Ama accumulation, and support the kidneys&apos; own filtering capacity</li>
-                <li>This is achieved gradually, through herbs, diet, and lifestyle changes tailored to the patient&apos;s dosha and current kidney status</li>
+                <li>Aggravated Apana Vata is associated with reduced efficiency in the body's natural elimination processes</li>
+                <li>The goal of Ayurvedic supportive care is to strengthen digestive fire, reduce Ama accumulation, and support the kidneys' own filtering capacity</li>
+                <li>This is achieved gradually, through herbs, diet, and lifestyle changes tailored to the patient's dosha and current kidney status</li>
                 <li>We view creatinine reduction as a process of restoring internal balance, not a quick or guaranteed fix</li>
               </ul>
             </div>
@@ -155,7 +155,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Review of lab reports — analyzing current and past creatinine, GFR, and related kidney function tests to understand the trend</li>
                 <li>Detailed case history and dosha assessment — identifying lifestyle, dietary, and constitutional factors contributing to the elevation</li>
                 <li>Customized herbal formulations — selected to support kidney filtration and reduce toxin accumulation, based on the individual case</li>
-                <li>Diet and hydration guidance — a structured Pathya-Apathya plan aligned with the patient&apos;s protein, potassium, and sodium restrictions</li>
+                <li>Diet and hydration guidance — a structured Pathya-Apathya plan aligned with the patient's protein, potassium, and sodium restrictions</li>
                 <li>Lifestyle correction — addressing sleep, stress, and activity patterns that may be affecting kidney health</li>
                 <li>Periodic lab monitoring — reassessing creatinine and related markers at intervals to track whether the treatment plan is working</li>
                 <li>Coordination with your nephrologist — ensuring your Ayurvedic care plan does not conflict with ongoing medical treatment</li>
@@ -168,14 +168,14 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                These herbs are used in supervised formulations, adjusted to the patient&apos;s condition and current kidney function.
+                These herbs are used in supervised formulations, adjusted to the patient's condition and current kidney function.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Punarnava (Boerhavia diffusa) — traditionally used to support fluid balance and kidney function</li>
                 <li>Gokshura (Tribulus terrestris) — supportive for the urinary system and overall renal comfort</li>
                 <li>Varuna (Crataeva nurvala) — used in classical formulations for urinary and kidney health</li>
-                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body&apos;s detoxification processes</li>
+                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body's detoxification processes</li>
                 <li>Rakt Chandan (Red Sandalwood) — occasionally used in supportive formulations for its traditional cooling and purifying properties</li>
                 <li>Nishottar — used cautiously in select formulations for its traditional role in supporting elimination</li>
                 <li>Shatavari (Asparagus racemosus) — used to support overall strength and nourishment during treatment</li>
@@ -192,7 +192,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Diet is one of the most important factors in supporting creatinine management, and our recommendations are always aligned with your nephrologist&apos;s advice.
+                Diet is one of the most important factors in supporting creatinine management, and our recommendations are always aligned with your nephrologist's advice.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
@@ -218,7 +218,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>Maintaining consistent, adequate sleep to support the body&apos;s natural repair processes</li>
+                <li>Maintaining consistent, adequate sleep to support the body's natural repair processes</li>
                 <li>Avoiding self-medication, especially over-the-counter painkillers, which can worsen kidney stress</li>
                 <li>Managing stress through gentle practices such as breathing exercises, as tolerated</li>
                 <li>Engaging in light, doctor-approved physical activity to support overall metabolic health</li>
@@ -229,7 +229,7 @@ export default function BalpradaAyurvedicHospital() {
 
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Panchakarma and Creatinine Management: What&apos;s Appropriate
+                Panchakarma and Creatinine Management: What's Appropriate
               </h2>
 
               <p className="mb-4 text-gray-700">
@@ -238,10 +238,10 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Aggressive detoxification procedures are generally avoided in patients with significantly reduced kidney function</li>
-                <li>Any therapy is chosen only after reviewing the patient&apos;s current creatinine level, GFR, and overall stability</li>
+                <li>Any therapy is chosen only after reviewing the patient's current creatinine level, GFR, and overall stability</li>
                 <li>Mild, closely monitored supportive therapies may be considered in stable patients, with physician approval</li>
                 <li>Therapies involving significant fluid shifts are approached with particular caution</li>
-                <li>This is never applied as a standard protocol — every decision is based on the individual patient&apos;s reports and condition</li>
+                <li>This is never applied as a standard protocol — every decision is based on the individual patient's reports and condition</li>
               </ul>
             </div>
 
@@ -255,7 +255,7 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>Ayurveda may support the body&apos;s natural processes, but it cannot guarantee a specific reduction in creatinine for every patient</li>
+                <li>Ayurveda may support the body's natural processes, but it cannot guarantee a specific reduction in creatinine for every patient</li>
                 <li>Results vary significantly depending on the underlying cause, stage of kidney disease, and how early treatment begins</li>
                 <li>Ayurvedic supportive care should never replace prescribed nephrology treatment, dialysis, or medication</li>
                 <li>Patients should continue all medical treatment and keep their nephrologist informed about any supportive Ayurvedic care they are undergoing</li>
@@ -273,7 +273,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Treatment plans built around actual lab reports and trends, not generic protocols</li>
                 <li>In-house diagnostic facilities to help track creatinine and related markers over time</li>
                 <li>Transparent communication about realistic outcomes and treatment timelines</li>
-                <li>Encouraged coordination between our physicians and the patient&apos;s treating nephrologist</li>
+                <li>Encouraged coordination between our physicians and the patient's treating nephrologist</li>
                 <li>A calm, structured environment for patients managing an often stressful health concern</li>
               </ul>
             </div>
@@ -284,7 +284,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-6 text-black">
-                Patients with elevated creatinine can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Our physicians review your latest and previous creatinine, GFR, and related kidney function reports before designing a personalized supportive care plan alongside your nephrologist&apos;s treatment.
+                Patients with elevated creatinine can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Our physicians review your latest and previous creatinine, GFR, and related kidney function reports before designing a personalized supportive care plan alongside your nephrologist's treatment.
               </p>
 
               <div className="mb-6 space-y-4">

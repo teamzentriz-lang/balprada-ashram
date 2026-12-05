@@ -92,7 +92,7 @@ export default function GallBladderStoneAyurvedicTreatmentInBilari() {
                 <li>
                   Classical thought describes stone-like conditions as Ashmari,
                   and gall stones are understood in this broad family. The
-                  vaidya studies the patient&apos;s digestion, bile flow and
+                  vaidya studies the patient's digestion, bile flow and
                   constitution to plan care.
                 </li>
                 <li>
@@ -274,7 +274,7 @@ export default function GallBladderStoneAyurvedicTreatmentInBilari() {
                 <li>
                   Herbs traditionally used for liver, bile and digestive support
                   include Bhumi Amla, Kutki, Punarnava, Gokshura, Varuna and
-                  Pashanbhed. The choice depends on the patient&apos;s
+                  Pashanbhed. The choice depends on the patient's
                   digestion, strength and reports.
                 </li>
                 <li>

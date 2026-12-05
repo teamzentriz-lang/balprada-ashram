@@ -258,7 +258,7 @@ export default function BalpradaSlipDiscTreatment() {
 
               <p className="mb-6 text-gray-700">
                 At Balprada, Ayurvedic care for slip disc is planned around
-                each patient&apos;s specific symptoms, severity and overall
+                each patient's specific symptoms, severity and overall
                 physical condition.
               </p>
 
@@ -269,7 +269,7 @@ export default function BalpradaSlipDiscTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Our doctors review the patient&apos;s history, pain
+                      Our doctors review the patient's history, pain
                       pattern, movement restrictions and any existing
                       diagnostic reports such as MRI or X-ray.
                     </li>
@@ -284,7 +284,7 @@ export default function BalpradaSlipDiscTreatment() {
                     </li>
                     <li>
                       A personalized care plan is created based on the
-                      patient&apos;s constitution (Prakriti) and the specific
+                      patient's constitution (Prakriti) and the specific
                       area affected.
                     </li>
                   </ul>
@@ -305,7 +305,7 @@ export default function BalpradaSlipDiscTreatment() {
                     </li>
                     <li>
                       Herbal support is generally aimed at reducing pain,
-                      improving flexibility and supporting the body&apos;s
+                      improving flexibility and supporting the body's
                       natural healing process.
                     </li>
                     <li>
@@ -324,11 +324,11 @@ export default function BalpradaSlipDiscTreatment() {
                     <li>
                       Select Panchakarma therapies, such as medicated oil
                       massage and herbal fomentation, may be recommended based
-                      on the patient&apos;s condition.
+                      on the patient's condition.
                     </li>
                     <li>
                       Therapies are planned individually, with attention to the
-                      specific spinal area affected and the patient&apos;s
+                      specific spinal area affected and the patient's
                       tolerance for treatment.
                     </li>
                     <li>
@@ -338,7 +338,7 @@ export default function BalpradaSlipDiscTreatment() {
                     </li>
                     <li>
                       The intensity and type of therapy are adjusted carefully
-                      as the patient&apos;s condition improves over time.
+                      as the patient's condition improves over time.
                     </li>
                   </ul>
                 </div>
@@ -354,7 +354,7 @@ export default function BalpradaSlipDiscTreatment() {
                     </li>
                     <li>
                       Gentle stretching and corrective exercises are introduced
-                      gradually, based on the patient&apos;s pain levels and
+                      gradually, based on the patient's pain levels and
                       progress.
                     </li>
                     <li>
@@ -397,7 +397,7 @@ export default function BalpradaSlipDiscTreatment() {
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Specific yoga postures and gentle stretching exercises are
-                      recommended, based on the patient&apos;s condition and
+                      recommended, based on the patient's condition and
                       tolerance.
                     </li>
                     <li>
@@ -502,7 +502,7 @@ export default function BalpradaSlipDiscTreatment() {
               <p className="mt-4 text-gray-700">
                 Herbal recommendations vary from patient to patient based on
                 their constitution and the severity of the condition. Herbs
-                should always be taken under a qualified vaidya&apos;s guidance
+                should always be taken under a qualified vaidya's guidance
                 for safe and effective results.
               </p>
             </section>
@@ -540,7 +540,7 @@ export default function BalpradaSlipDiscTreatment() {
                 </li>
                 <li>
                   Prioritize adequate rest and quality sleep to support the
-                  body&apos;s natural healing process.
+                  body's natural healing process.
                 </li>
                 <li>
                   Avoid heavy lifting or sudden strenuous activity until cleared
@@ -598,7 +598,7 @@ export default function BalpradaSlipDiscTreatment() {
               </ul>
             </section>
 
-            
+
             {/* CTA */}
             <section className="mb-12 rounded-2xl bg-[#F8F4EA] p-8 text-black">
               <h2 className="mb-4 font-serif text-3xl">

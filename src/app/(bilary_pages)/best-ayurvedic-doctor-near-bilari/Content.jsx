@@ -51,8 +51,8 @@ export default function BalpradaBestAyurvedicDoctor() {
 
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
-                  Finding the &quot;best&quot; Ayurvedic doctor isn&apos;t about
-                  a single label — it&apos;s about finding a practitioner who
+                  Finding the &quot;best&quot; Ayurvedic doctor isn't about
+                  a single label — it's about finding a practitioner who
                   diagnoses carefully, treats honestly, and stays with you
                   through the full course of your recovery.
                 </li>
@@ -62,7 +62,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                   separates a good Ayurvedic doctor from an average one.
                 </li>
                 <li>
-                  This guide also explains how Balprada Hospital&apos;s approach
+                  This guide also explains how Balprada Hospital's approach
                   to consultation and treatment reflects those standards.
                 </li>
               </ul>
@@ -82,9 +82,9 @@ export default function BalpradaBestAyurvedicDoctor() {
                   passed down without structured training.
                 </li>
                 <li>
-                  Thorough diagnostic process – The best doctors don&apos;t
+                  Thorough diagnostic process – The best doctors don't
                   rush to prescribe. They take time to understand the
-                  patient&apos;s full history, lifestyle, and current condition
+                  patient's full history, lifestyle, and current condition
                   before suggesting any treatment.
                 </li>
                 <li>
@@ -107,7 +107,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 </li>
                 <li>
                   Consistent follow-up care – Quality Ayurvedic treatment
-                  isn&apos;t a one-time visit; a good doctor tracks patient
+                  isn't a one-time visit; a good doctor tracks patient
                   progress over multiple sessions and adjusts the plan as
                   needed.
                 </li>
@@ -176,7 +176,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 </li>
                 <li>
                   Check for a proper clinical setting – Hygienic, organized
-                  treatment spaces reflect a doctor&apos;s commitment to
+                  treatment spaces reflect a doctor's commitment to
                   patient safety and professional standards.
                 </li>
                 <li>
@@ -215,13 +215,13 @@ export default function BalpradaBestAyurvedicDoctor() {
               <ul className="mb-6 list-disc space-y-2 pl-5 text-gray-700">
                 <li>
                   Every consultation begins with a comprehensive discussion
-                  covering the patient&apos;s symptoms, medical history, daily
+                  covering the patient's symptoms, medical history, daily
                   routine, and dietary habits.
                 </li>
                 <li>
                   Classical diagnostic methods, including pulse examination
                   (Nadi Pariksha), are used alongside a general physical
-                  evaluation to build an accurate picture of the patient&apos;s
+                  evaluation to build an accurate picture of the patient's
                   condition.
                 </li>
               </ul>
@@ -252,7 +252,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 <li>
                   Follow-up visits are scheduled to monitor how the patient is
                   responding, and the treatment plan is adjusted if progress
-                  isn&apos;t as expected.
+                  isn't as expected.
                 </li>
                 <li>
                   For chronic conditions, this ongoing relationship allows the
@@ -268,9 +268,9 @@ export default function BalpradaBestAyurvedicDoctor() {
               <ul className="list-disc space-y-2 pl-5 text-gray-700">
                 <li>
                   If a condition requires evaluation or treatment outside
-                  Ayurveda&apos;s scope, patients are advised clearly rather
+                  Ayurveda's scope, patients are advised clearly rather
                   than being kept solely within Ayurvedic treatment when it
-                  isn&apos;t appropriate.
+                  isn't appropriate.
                 </li>
                 <li>
                   This honest, patient-first approach is central to how
@@ -309,7 +309,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                   alongside conventional treatment.
                 </li>
                 <li>
-                  Women&apos;s health concerns, including menstrual
+                  Women's health concerns, including menstrual
                   irregularities and general hormonal balance.
                 </li>
                 <li>
@@ -426,7 +426,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                   responsible, patient-first care.
                 </li>
                 <li>
-                  Absence of any follow-up structure – If there&apos;s no plan
+                  Absence of any follow-up structure – If there's no plan
                   to review progress or adjust treatment over time, the approach
                   is unlikely to be genuinely personalized or effective for
                   chronic conditions.
@@ -443,7 +443,7 @@ export default function BalpradaBestAyurvedicDoctor() {
             {/* Section 10 — Complex Cases */}
             <div className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                How Balprada Hospital&apos;s Doctors Approach Complex or
+                How Balprada Hospital's Doctors Approach Complex or
                 Long-Standing Cases
               </h2>
 
@@ -456,7 +456,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 </li>
                 <li>
                   Rather than repeating previously ineffective approaches,
-                  doctors look closely at what has and hasn&apos;t worked
+                  doctors look closely at what has and hasn't worked
                   before, using that information to refine the current
                   treatment strategy.
                 </li>
@@ -475,7 +475,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 <li>
                   Regular reassessment is built into the treatment plan for
                   these cases, ensuring the approach evolves as the
-                  patient&apos;s condition changes rather than staying fixed on
+                  patient's condition changes rather than staying fixed on
                   an initial diagnosis indefinitely.
                 </li>
               </ul>
@@ -494,7 +494,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                   recommending treatment.
                 </li>
                 <li>
-                  Don&apos;t hesitate to ask direct questions about
+                  Don't hesitate to ask direct questions about
                   qualifications, treatment reasoning, and expected outcomes —
                   a confident, transparent doctor will welcome these questions
                   rather than avoid them.
@@ -507,7 +507,7 @@ export default function BalpradaBestAyurvedicDoctor() {
                 </li>
                 <li>
                   Trust your own observations about the clinical environment,
-                  the doctor&apos;s communication style, and how comfortable
+                  the doctor's communication style, and how comfortable
                   you feel discussing your health openly.
                 </li>
                 <li>

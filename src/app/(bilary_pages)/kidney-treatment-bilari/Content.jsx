@@ -107,7 +107,7 @@ export default function BalpradaAyurvedicHospital() {
                   Detailed assessment first: Every kidney patient undergoes a full case history review along with lab testing to confirm the current stage of kidney function.
                 </li>
                 <li>
-                  Personalized herbal formulations: Treatment is not a fixed package — formulations are chosen based on the patient&apos;s specific kidney function level, other health conditions, and body constitution.
+                  Personalized herbal formulations: Treatment is not a fixed package — formulations are chosen based on the patient's specific kidney function level, other health conditions, and body constitution.
                 </li>
                 <li>
                   Diet as a core component: Patients receive a written diet plan covering protein intake, salt restriction, and other adjustments specific to their kidney function stage.
@@ -157,7 +157,7 @@ export default function BalpradaAyurvedicHospital() {
                       More structured herbal protocols combined with closer monitoring of lab markers.
                     </li>
                     <li>
-                      Stricter dietary guidelines, often including protein and salt restrictions tailored to the patient&apos;s test results.
+                      Stricter dietary guidelines, often including protein and salt restrictions tailored to the patient's test results.
                     </li>
                     <li>
                       Regular follow-up to catch and respond to any further decline promptly.
@@ -217,13 +217,13 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>
-                  For patients with advanced kidney disease already under a nephrologist&apos;s care, Ayurvedic treatment is offered as a supportive addition, not a replacement for prescribed medication or dialysis planning.
+                  For patients with advanced kidney disease already under a nephrologist's care, Ayurvedic treatment is offered as a supportive addition, not a replacement for prescribed medication or dialysis planning.
                 </li>
                 <li>
                   Patients are never advised to stop nephrologist-prescribed medication without consulting their treating doctor.
                 </li>
                 <li>
-                  The Ayurvedic physician may coordinate treatment focus areas — such as diet and herbal support — while remaining mindful of the patient&apos;s ongoing nephrology management and any restrictions it requires.
+                  The Ayurvedic physician may coordinate treatment focus areas — such as diet and herbal support — while remaining mindful of the patient's ongoing nephrology management and any restrictions it requires.
                 </li>
                 <li>
                   For patients in earlier stages without a nephrologist yet involved, Ayurvedic treatment can serve as a first structured intervention, combined with regular monitoring to catch any need for specialist referral.
@@ -239,13 +239,13 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="text-gray-700 space-y-2 list-disc pl-5">
                 <li>
-                  A written, condition-specific diet plan is provided, covering protein sources, salt intake, and fluid guidance based on the patient&apos;s exact kidney function stage.
+                  A written, condition-specific diet plan is provided, covering protein sources, salt intake, and fluid guidance based on the patient's exact kidney function stage.
                 </li>
                 <li>
                   Patients are counseled to avoid unverified home remedies or supplements that could add strain to already-compromised kidneys.
                 </li>
                 <li>
-                  Family members are briefed on how to support the patient&apos;s diet at home, since consistent adherence matters more than occasional strict days.
+                  Family members are briefed on how to support the patient's diet at home, since consistent adherence matters more than occasional strict days.
                 </li>
                 <li>
                   Simple daily habits — regular sleep timing, avoiding excessive salt, and following the prescribed hydration guidance — are emphasized as part of long-term management.
@@ -270,7 +270,7 @@ export default function BalpradaAyurvedicHospital() {
                   As the condition stabilizes, follow-up intervals may be spaced out, though regular testing continues throughout treatment.
                 </li>
                 <li>
-                  Each visit includes a review of recent lab results alongside the patient&apos;s reported symptoms and diet adherence.
+                  Each visit includes a review of recent lab results alongside the patient's reported symptoms and diet adherence.
                 </li>
                 <li>
                   If markers show worsening rather than improvement, the physician reassesses the approach and may recommend additional evaluation.
@@ -406,7 +406,7 @@ export default function BalpradaAyurvedicHospital() {
               </ul>
             </div>
 
-            
+
 
             {/* Section 15 — CTA (kidney-focused text, same structure) */}
             <div className="mb-12 bg-[#F8F4EA] text-black rounded-2xl p-8">

@@ -55,7 +55,7 @@ export default function LiverCirrhosisAyurvedicTreatmentInBilari() {
                   Cirrhosis is a serious, long-term liver condition, and
                   Balprada approaches it with honesty and care. Ayurvedic
                   guidance is offered to support strength, digestion and comfort,
-                  and it is planned alongside the patient&apos;s existing medical
+                  and it is planned alongside the patient's existing medical
                   care.
                 </li>
                 <li>
@@ -277,7 +277,7 @@ export default function LiverCirrhosisAyurvedicTreatmentInBilari() {
                 <li>
                   Herbs traditionally used for liver support include Bhumi Amla,
                   Kutki, Punarnava, Guduchi and Kalmegh. The choice depends on
-                  the patient&apos;s strength, digestion and condition, and
+                  the patient's strength, digestion and condition, and
                   strong herbs may be avoided when the liver is weak.
                 </li>
                 <li>
@@ -410,7 +410,7 @@ export default function LiverCirrhosisAyurvedicTreatmentInBilari() {
                 <li>
                   Naturopathy, physiotherapy, yoga and meditation facilities can
                   support movement, sleep and emotional steadiness. They are
-                  linked to the main plan and adjusted to the patient&apos;s
+                  linked to the main plan and adjusted to the patient's
                   condition.
                 </li>
                 <li>

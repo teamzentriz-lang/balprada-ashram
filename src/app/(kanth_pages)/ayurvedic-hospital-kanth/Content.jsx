@@ -59,7 +59,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                   Balprada supports people living with long-standing or serious
                   health concerns such as kidney problems, liver and digestive
                   disorders, cancer-related weakness, heart and blood pressure
-                  concerns, diabetes, thyroid imbalance and women&apos;s health
+                  concerns, diabetes, thyroid imbalance and women's health
                   issues.
                 </li>
                 <li>
@@ -70,7 +70,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                 <li>
                   The ashram and clinic are open seven days a week, and a short
                   phone call before leaving Kanth helps confirm the branch, the
-                  timing and the doctor&apos;s availability.
+                  timing and the doctor's availability.
                 </li>
               </ul>
             </section>
@@ -120,7 +120,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                       lives.
                     </li>
                     <li>
-                      The founder&apos;s message that staying positive gives
+                      The founder's message that staying positive gives
                       courage in difficult times is part of daily practice,
                       because hope and discipline are treated as real support
                       during long treatment journeys.
@@ -186,7 +186,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                       Balprada offers sensitive Ayurvedic supportive care for
                       strength, diet, energy and emotional balance during serious
                       illness, and it is meant to work alongside the
-                      patient&apos;s oncology treatment.
+                      patient's oncology treatment.
                     </li>
                     <li>
                       Strength and recovery support, diet guidance and stress
@@ -233,7 +233,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -275,9 +275,9 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned with Balprada&apos;s own Ayurvedic
+                      Care is planned with Balprada's own Ayurvedic
                       medicines, diet discipline and lifestyle correction where
-                      suitable, and each plan is adjusted to the patient&apos;s
+                      suitable, and each plan is adjusted to the patient's
                       age, strength and condition.
                     </li>
                   </ul>
@@ -353,7 +353,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                       to suit their energy.
                     </li>
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple routines, and guided meditation
                       supports emotional steadiness and restful sleep.
                     </li>
@@ -416,7 +416,7 @@ export default function BalpradaAyurvedicHospitalForKanthPatients() {
                     <li>
                       Medicines should be taken only as explained by the vaidya,
                       because the right choice and timing depend on the
-                      patient&apos;s condition.
+                      patient's condition.
                     </li>
                   </ul>
                 </div>

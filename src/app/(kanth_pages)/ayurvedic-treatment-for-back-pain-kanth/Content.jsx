@@ -56,8 +56,8 @@ export default function AyurvedicTreatmentForBackPainKanth() {
                   district.
                 </li>
                 <li>
-                  Balprada&apos;s listed treatment areas are kidney, liver,
-                  cancer support, heart, diabetes and thyroid, and women&apos;s
+                  Balprada's listed treatment areas are kidney, liver,
+                  cancer support, heart, diabetes and thyroid, and women's
                   wellness, and the website does not publish a dedicated back
                   pain or spine programme, so this page explains honestly what
                   the vaidya, physiotherapy and supportive therapies can offer.
@@ -189,7 +189,7 @@ export default function AyurvedicTreatmentForBackPainKanth() {
                       vaidya plans guidance around what you already take.
                     </li>
                     <li>
-                      Balprada&apos;s in-house pathology lab provides blood and
+                      Balprada's in-house pathology lab provides blood and
                       urine tests, but imaging such as X-ray or MRI is not listed
                       on the website, so carry your own scan reports.
                     </li>
@@ -203,7 +203,7 @@ export default function AyurvedicTreatmentForBackPainKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      The vaidya will tell you whether Balprada&apos;s supportive
+                      The vaidya will tell you whether Balprada's supportive
                       care suits your situation or whether you should first see
                       an orthopaedic doctor, a spine specialist or a physician.
                     </li>
@@ -294,7 +294,7 @@ export default function AyurvedicTreatmentForBackPainKanth() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy supports the body&apos;s own healing through
+                      Naturopathy supports the body's own healing through
                       natural therapies, detox support and lifestyle correction,
                       using simple, nature-based methods and steady routines.
                     </li>
@@ -573,7 +573,7 @@ export default function AyurvedicTreatmentForBackPainKanth() {
                 </li>
                 <li>
                   Step 4, follow-up: regular reviews let the team check progress
-                  and adjust the plan as the patient&apos;s needs change.
+                  and adjust the plan as the patient's needs change.
                 </li>
               </ul>
             </section>

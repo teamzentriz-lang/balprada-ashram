@@ -186,11 +186,11 @@ export default function BalpradaHospitalServices() {
                       Ayurvedic consultation and lifestyle care is offered for
                       kidney failure, kidney stones, swelling and diabetes-linked
                       kidney concerns, with each plan built around the
-                      patient&apos;s reports and daily routine.
+                      patient's reports and daily routine.
                     </li>
                     <li>
                       Kidney care at Balprada supports the regular treatment
-                      advised by the patient&apos;s own doctor, and patients are
+                      advised by the patient's own doctor, and patients are
                       never asked to stop prescribed medicines or dialysis
                       without proper medical guidance.
                     </li>
@@ -278,14 +278,14 @@ export default function BalpradaHospitalServices() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    6. Women&apos;s Wellness
+                    6. Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Private, sensitive and personalized care is available for
                       hormonal balance, menstrual health and general weakness,
-                      with enough time given to listen to each woman&apos;s
+                      with enough time given to listen to each woman's
                       concerns.
                     </li>
                   </ul>
@@ -345,7 +345,7 @@ export default function BalpradaHospitalServices() {
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Naturopathy works with the body&apos;s natural healing
+                      Naturopathy works with the body's natural healing
                       capacity through simple, nature-led practices, detox
                       support and lifestyle correction that patients can continue
                       at home.
@@ -566,7 +566,7 @@ export default function BalpradaHospitalServices() {
                     </li>
                     <li>
                       The doctors can read lab reports from Balprada Labs
-                      together with the patient&apos;s symptoms, so decisions at
+                      together with the patient's symptoms, so decisions at
                       follow-up visits are based on actual results rather than
                       guesswork.
                     </li>
@@ -619,7 +619,7 @@ export default function BalpradaHospitalServices() {
                 <li>
                   No honest practitioner can promise guaranteed results, because
                   outcomes depend on the condition, its stage, the
-                  patient&apos;s discipline and regular follow-up, and the
+                  patient's discipline and regular follow-up, and the
                   Balprada team explains this openly from the first visit.
                 </li>
               </ul>

@@ -23,7 +23,7 @@ export default function AyurvedicCKDTreatmentInBilari() {
     },
     {
       q: "Can I stop dialysis or my medicines?",
-      a: "No, please never stop dialysis or prescribed medicines without your nephrologist&apos;s advice. Ayurvedic care is offered as support only.",
+      a: "No, please never stop dialysis or prescribed medicines without your nephrologist's advice. Ayurvedic care is offered as support only.",
     },
     {
       q: "Is free consultation available?",
@@ -55,7 +55,7 @@ export default function AyurvedicCKDTreatmentInBilari() {
                   CKD is a long-term condition in which the kidneys slowly lose
                   their filtering power. Balprada approaches it with honesty and
                   patience, offering Ayurvedic guidance to support strength,
-                  digestion and comfort alongside the patient&apos;s medical
+                  digestion and comfort alongside the patient's medical
                   care.
                 </li>
                 <li>
@@ -276,7 +276,7 @@ export default function AyurvedicCKDTreatmentInBilari() {
                 <li>
                   Herbs traditionally used for urinary and kidney support include
                   Punarnava, Gokshura, Varuna, Pashanbhed and Guduchi. The choice
-                  depends on the patient&apos;s stage, strength and reports, and
+                  depends on the patient's stage, strength and reports, and
                   unsuitable herbs are avoided in weak kidneys.
                 </li>
                 <li>
@@ -373,7 +373,7 @@ export default function AyurvedicCKDTreatmentInBilari() {
                 <li>
                   Simple breathing practices and meditation can help reduce
                   stress and support blood pressure. Balprada offers yoga and
-                  meditation guidance suited to each patient&apos;s strength and
+                  meditation guidance suited to each patient's strength and
                   condition.
                 </li>
                 <li>
@@ -409,7 +409,7 @@ export default function AyurvedicCKDTreatmentInBilari() {
                 <li>
                   Naturopathy, physiotherapy, yoga and meditation facilities can
                   support movement, sleep and emotional steadiness. They are
-                  linked to the main plan and adjusted to the patient&apos;s
+                  linked to the main plan and adjusted to the patient's
                   condition.
                 </li>
                 <li>

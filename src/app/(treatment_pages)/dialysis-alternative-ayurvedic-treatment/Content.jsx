@@ -44,13 +44,13 @@ export default function BalpradaAyurvedicHospital() {
               </h1>
 
               <p className="mb-4 text-gray-700">
-                Many patients and families search for a &quot;dialysis alternative&quot; hoping to avoid or delay this treatment. At Balprada Ayurvedic Hospital &amp; Research Center, we believe it&apos;s important to address this search directly and honestly before going further: Ayurveda is not a medical substitute for dialysis in patients who need it. What we offer is supportive, complementary Ayurvedic care that works alongside dialysis and nephrology treatment — never as a replacement for it.
+                Many patients and families search for a &quot;dialysis alternative&quot; hoping to avoid or delay this treatment. At Balprada Ayurvedic Hospital &amp; Research Center, we believe it's important to address this search directly and honestly before going further: Ayurveda is not a medical substitute for dialysis in patients who need it. What we offer is supportive, complementary Ayurvedic care that works alongside dialysis and nephrology treatment — never as a replacement for it.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Dialysis is a life-sustaining medical treatment for patients whose kidneys can no longer filter blood adequately on their own</li>
                 <li>No herbal or Ayurvedic treatment can perform the filtering function that dialysis provides once kidney function has declined to that stage</li>
-                <li>Our role is to support the patient&apos;s overall well-being, help manage symptoms, and work alongside the dialysis and nephrology team — not to delay or replace a medically necessary treatment</li>
+                <li>Our role is to support the patient's overall well-being, help manage symptoms, and work alongside the dialysis and nephrology team — not to delay or replace a medically necessary treatment</li>
                 <li>Patients considering reducing or stopping dialysis in favor of Ayurveda alone should discuss this only with their nephrologist, never on the basis of herbal treatment claims</li>
                 <li>This page is written to give clear, responsible information, not to suggest dialysis can be avoided through Ayurveda</li>
               </ul>
@@ -113,7 +113,7 @@ export default function BalpradaAyurvedicHospital() {
               </ul>
 
               <p className="text-gray-700">
-                In these situations, we strongly encourage patients to follow their nephrologist&apos;s guidance and not delay dialysis based on Ayurvedic treatment alone.
+                In these situations, we strongly encourage patients to follow their nephrologist's guidance and not delay dialysis based on Ayurvedic treatment alone.
               </p>
             </div>
 
@@ -128,9 +128,9 @@ export default function BalpradaAyurvedicHospital() {
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Strengthening digestive fire is believed to reduce the internal toxin load the kidneys must process</li>
-                <li>Balancing Apana Vata is thought to support the body&apos;s natural elimination processes</li>
+                <li>Balancing Apana Vata is thought to support the body's natural elimination processes</li>
                 <li>These principles guide our supportive treatment approach, but they do not override the physiological reality of advanced kidney failure, which requires mechanical filtration through dialysis</li>
-                <li>Our physicians are trained to recognize when a patient&apos;s condition is beyond what Ayurvedic support alone can meaningfully influence</li>
+                <li>Our physicians are trained to recognize when a patient's condition is beyond what Ayurvedic support alone can meaningfully influence</li>
               </ul>
             </div>
 
@@ -144,12 +144,12 @@ export default function BalpradaAyurvedicHospital() {
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
-                <li>Review of current nephrology reports — understanding GFR, creatinine trends, and the nephrologist&apos;s current recommendations</li>
-                <li>Honest conversation about disease stage — explaining clearly whether the patient&apos;s condition allows room for supportive-only care or requires dialysis</li>
-                <li>Customized herbal and dietary support — designed to work alongside, not instead of, the patient&apos;s current medical treatment</li>
+                <li>Review of current nephrology reports — understanding GFR, creatinine trends, and the nephrologist's current recommendations</li>
+                <li>Honest conversation about disease stage — explaining clearly whether the patient's condition allows room for supportive-only care or requires dialysis</li>
+                <li>Customized herbal and dietary support — designed to work alongside, not instead of, the patient's current medical treatment</li>
                 <li>Symptom-focused care for dialysis patients — addressing fatigue, appetite, sleep, and general comfort</li>
                 <li>Coordination with the treating nephrologist — we encourage and support open communication between our physicians and your medical team</li>
-                <li>Ongoing monitoring — tracking reports over time rather than making one-time assumptions about the patient&apos;s condition</li>
+                <li>Ongoing monitoring — tracking reports over time rather than making one-time assumptions about the patient's condition</li>
               </ul>
             </div>
 
@@ -159,18 +159,18 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                These herbs are used only within supervised formulations, adjusted to the patient&apos;s stage of kidney function and current treatment.
+                These herbs are used only within supervised formulations, adjusted to the patient's stage of kidney function and current treatment.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Punarnava (Boerhavia diffusa) — traditionally used to support fluid balance</li>
                 <li>Gokshura (Tribulus terrestris) — supportive for general urinary comfort</li>
                 <li>Varuna (Crataeva nurvala) — used in classical formulations related to urinary and kidney health</li>
-                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body&apos;s detoxification processes</li>
+                <li>Guduchi (Tinospora cordifolia) — traditionally valued for supporting the body's detoxification processes</li>
                 <li>Shatavari (Asparagus racemosus) — used for general strength and nourishment support</li>
               </ul>
 
-              
+
             </div>
 
             <div className="mb-12">
@@ -179,7 +179,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-4 text-gray-700">
-                Diet plays an important supportive role, always aligned with the patient&apos;s current medical restrictions.
+                Diet plays an important supportive role, always aligned with the patient's current medical restrictions.
               </p>
 
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
@@ -223,7 +223,7 @@ export default function BalpradaAyurvedicHospital() {
                 <li>Claims that Ayurveda can fully replace dialysis are not medically accurate and can be dangerous if they lead patients to delay necessary treatment</li>
                 <li>Kidney failure that has progressed to requiring dialysis involves a level of function loss that herbal treatment cannot reverse</li>
                 <li>Our responsibility as healthcare providers is to support patients safely, not to promise outcomes we cannot deliver</li>
-                <li>We would rather lose a patient&apos;s business than compromise their safety with misleading claims</li>
+                <li>We would rather lose a patient's business than compromise their safety with misleading claims</li>
               </ul>
             </div>
 
@@ -235,7 +235,7 @@ export default function BalpradaAyurvedicHospital() {
               <ul className="mb-4 list-disc space-y-2 pl-5 text-gray-700">
                 <li>Experienced Ayurvedic physicians who give clear, honest guidance about what is realistically possible</li>
                 <li>A structured approach based on actual medical reports, not generic promises</li>
-                <li>Genuine coordination encouraged with the patient&apos;s nephrology team</li>
+                <li>Genuine coordination encouraged with the patient's nephrology team</li>
                 <li>Support focused on comfort, symptom relief, and quality of life for dialysis patients</li>
                 <li>A calm, understanding environment for patients and families navigating a difficult diagnosis</li>
               </ul>
@@ -247,7 +247,7 @@ export default function BalpradaAyurvedicHospital() {
               </h2>
 
               <p className="mb-6 text-black">
-                Patients and families exploring supportive Ayurvedic care alongside dialysis or nephrology treatment can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Our physicians review current medical reports, discuss the patient&apos;s stage and treatment needs honestly, and design a safe supportive care plan without advising patients to stop or delay medically necessary dialysis.
+                Patients and families exploring supportive Ayurvedic care alongside dialysis or nephrology treatment can book a consultation at Balprada Ayurvedic Hospital &amp; Research Center in Moradabad. Our physicians review current medical reports, discuss the patient's stage and treatment needs honestly, and design a safe supportive care plan without advising patients to stop or delay medically necessary dialysis.
               </p>
 
               <div className="mb-6 space-y-4">

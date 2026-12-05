@@ -66,7 +66,7 @@ export default function BalpradaHospitalReviews() {
                     </li>
                     <li>
                       Reviews show how a hospital behaves in real moments: the
-                      thoroughness of the vaidya&apos;s pulse reading and consultation,
+                      thoroughness of the vaidya's pulse reading and consultation,
                       the purity of herbal medicines, and the warmth of the
                       supporting team.
                     </li>
@@ -87,7 +87,7 @@ export default function BalpradaHospitalReviews() {
                     <li>
                       Ayurvedic healing operates deeply at the root cause,
                       requiring patience, lifestyle alignment, and herbal
-                      consistency. A single review reflects one individual&apos;s
+                      consistency. A single review reflects one individual's
                       unique health constitution (Prakriti and Vikriti).
                     </li>
                     <li>
@@ -121,7 +121,7 @@ export default function BalpradaHospitalReviews() {
                     </li>
                     <li>
                       Rather than rushing to write prescriptions, our doctors
-                      explain the &apos;why&apos; behind the health condition and
+                      explain the 'why' behind the health condition and
                       the precise role of herbs and dietary corrections in
                       recovery.
                     </li>

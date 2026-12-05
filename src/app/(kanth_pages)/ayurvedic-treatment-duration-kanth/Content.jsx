@@ -238,8 +238,8 @@ export default function AyurvedicTreatmentDurationKanth() {
                     </li>
                     <li>
                       Cancer supportive care is planned responsibly alongside the
-                      patient&apos;s primary medical treatment, so its timeline
-                      follows the patient&apos;s overall treatment.
+                      patient's primary medical treatment, so its timeline
+                      follows the patient's overall treatment.
                     </li>
                   </ul>
                 </div>
@@ -264,7 +264,7 @@ export default function AyurvedicTreatmentDurationKanth() {
                       interval, so the vaidya tells each patient when to return.
                     </li>
                     <li>
-                      Follow-up depends on the patient&apos;s condition, and the
+                      Follow-up depends on the patient's condition, and the
                       team reviews reports, symptoms, diet and how the patient
                       responds to medicine.
                     </li>
@@ -409,13 +409,13 @@ export default function AyurvedicTreatmentDurationKanth() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    5. Thyroid and Women&apos;s Wellness
+                    5. Thyroid and Women's Wellness
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
                       Thyroid consultations review reports, energy, weight,
-                      digestion and current medicines, and women&apos;s wellness
+                      digestion and current medicines, and women's wellness
                       care covers hormonal balance, menstrual health, weakness
                       and maternal wellness, each planned individually.
                     </li>

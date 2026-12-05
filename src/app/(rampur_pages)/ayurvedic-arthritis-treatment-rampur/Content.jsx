@@ -7,11 +7,11 @@ export default function BalpradaArthritisAyurvedicTreatment() {
   const faqs = [
     {
       q: "Q1. Can Ayurveda cure arthritis?",
-      a: "No. Ayurvedic care is supportive and works alongside your doctor&apos;s treatment, never in place of it.",
+      a: "No. Ayurvedic care is supportive and works alongside your doctor's treatment, never in place of it.",
     },
     {
       q: "Q2. Should I stop my arthritis medicines?",
-      a: "Never. Stopping steroids or disease-modifying medicines suddenly can be harmful, so change them only on your doctor&apos;s advice.",
+      a: "Never. Stopping steroids or disease-modifying medicines suddenly can be harmful, so change them only on your doctor's advice.",
     },
     {
       q: "Q3. Does Balprada offer physiotherapy and panchakarma?",
@@ -58,7 +58,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                   holding a cup or simply getting out of bed painful, and many
                   people in Rampur, Uttar Pradesh look for gentle Ayurvedic
                   support that can work alongside proper tests and their
-                  doctor&apos;s treatment.
+                  doctor's treatment.
                 </li>
                 <li>
                   Balprada Ayurvedic Hospital &amp; Research Center has offered
@@ -70,7 +70,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                   Our care for joint problems is supportive and personalised.
                   It combines consultation, in-house Ayurvedic medicines, diet
                   guidance, therapy and movement support, and it is always
-                  planned with your treating doctor&apos;s advice in mind.
+                  planned with your treating doctor's advice in mind.
                 </li>
                 <li>
                   This page explains the common types of arthritis, which signs
@@ -101,7 +101,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                 <li>
                   Inflammatory forms such as rheumatoid arthritis can damage
                   joints if left untreated, so patients on disease-modifying
-                  medicines must continue them under their rheumatologist&apos;s
+                  medicines must continue them under their rheumatologist's
                   guidance.
                 </li>
                 <li>
@@ -130,7 +130,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                 </li>
                 <li>
                   Rheumatoid arthritis is an inflammatory condition in which
-                  the body&apos;s own defence system affects the joints, often
+                  the body's own defence system affects the joints, often
                   causing morning stiffness and swelling in small joints on
                   both sides of the body.
                 </li>
@@ -345,7 +345,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                       <ul className="list-disc space-y-3 pl-5">
                         <li>
                           Naturopathy uses simple, nature-led practices and
-                          supportive routines that work with the body&apos;s
+                          supportive routines that work with the body's
                           natural healing capacity and fit comfortably with a
                           joint care plan.
                         </li>
@@ -396,7 +396,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                   </h3>
                   <ul className="list-disc space-y-3 pl-5">
                     <li>
-                      Care is planned using Balprada&apos;s Ayurvedic
+                      Care is planned using Balprada's Ayurvedic
                       medicines, diet discipline and suitable therapy, while
                       respecting the treatment advised by your rheumatologist
                       or orthopaedic doctor.
@@ -456,7 +456,7 @@ export default function BalpradaArthritisAyurvedicTreatment() {
                   general inflammation.
                 </li>
                 <li>
-                  If you have gout, follow your doctor&apos;s advice on foods
+                  If you have gout, follow your doctor's advice on foods
                   that raise uric acid, limit alcohol and drink enough water
                   unless fluids are restricted for another condition.
                 </li>
