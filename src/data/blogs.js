@@ -9000,7 +9000,7 @@ export const blogs = [
             "Vamana, Virechana and Basti are three of the five main cleansing therapies of Panchakarma in Ayurveda.",
             "People often hear the names together and are unsure how they differ.",
             "In simple terms, each one is traditionally linked with one dosha and one route of the body.",
-            "Link: <a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained-step-by-step' style='color:#2563eb;'>Panchakarma: 5 Therapies Explained Step by Step</a>.",
+            "<a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained-step-by-step' style='color:#2563eb;'>Panchakarma: 5 Therapies Explained Step by Step</a>.",
             "This guide focuses on comparing these three.",
             "These are medical procedures. They are planned and supervised by a qualified Ayurvedic doctor, and they are not home remedies or do-it-yourself detox."
           ]}
@@ -9015,7 +9015,7 @@ export const blogs = [
             "<strong>Virechana</strong> is therapeutic purgation, meaning controlled bowel cleansing. It is traditionally linked with Pitta and is classically associated with autumn.",
             "<strong>Basti</strong> is a medicated enema given through the rectum. It is traditionally linked with Vata, which is why it is often called the most important of the five therapies. It is classically associated with the monsoon.",
             "Seasons are a traditional guide and not a fixed rule.",
-            "Link: <a href='https://www.balpradaindia.com/blog/ritucharya-what-to-eat-and-avoid-in-each-season' style='color:#2563eb;'>Ritucharya guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/ritucharya-what-to-eat-and-avoid-in-each-season' style='color:#2563eb;'>Ritucharya guide</a>."
           ]}
         ]
       },
@@ -9058,7 +9058,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Pitta related conditions such as acidity, certain skin complaints and digestive problems, as decided by the doctor.",
             "It is also discussed in traditional care for liver related complaints, but people with liver disease must never try it without medical supervision.",
-            "Link: <a href='https://www.balpradaindia.com/blog/ayurvedic-diet-for-fatty-liver-weekly-meal-plan' style='color:#2563eb;'>Ayurvedic Diet for Fatty Liver guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/ayurvedic-diet-for-fatty-liver-weekly-meal-plan' style='color:#2563eb;'>Ayurvedic Diet for Fatty Liver guide</a>."
           ]},
           { type: "subheading", text: "What to Expect" },
           { type: "bullets", items: [
@@ -9107,7 +9107,7 @@ export const blogs = [
         content: [
           { type: "bullets", items: [
             "The doctor studies your body type (Prakriti), the current imbalance, the strength of digestion, age, season and medical history.",
-            "Link: <a href='https://www.balpradaindia.com/blog/what-is-ayurveda-history-principles-how-it-works' style='color:#2563eb;'>Vata, Pitta, Kapha and Prakriti guide</a> and <a href='https://www.balpradaindia.com/blog/agni-in-ayurveda-why-digestion-fire-matters' style='color:#2563eb;'>Agni guide</a>.",
+            "<a href='https://www.balpradaindia.com/blog/what-is-ayurveda-history-principles-how-it-works' style='color:#2563eb;'>Vata, Pitta, Kapha and Prakriti guide</a> and <a href='https://www.balpradaindia.com/blog/agni-in-ayurveda-why-digestion-fire-matters' style='color:#2563eb;'>Agni guide</a>.",
             "Tests may be advised first, such as blood and urine tests, to check that the therapy is safe for you.",
             "Preparation with oil and sweating is usually done before these therapies, and a gradual diet is followed after.",
             "Skipping these steps can make the process unsafe.",
@@ -9133,7 +9133,7 @@ export const blogs = [
           { type: "bullets", items: [
             "Never attempt vomiting, purging or enemas at home with herbs, castor oil, laxatives or detox kits. Wrong use can cause dehydration, low blood pressure, salt loss, weakness and, in some cases, danger to life.",
             "Tell your doctor about all medicines, including those for blood pressure, diabetes, heart disease and kidney disease.",
-            "Link: <a href='https://www.balpradaindia.com/blog/is-ayurvedic-treatment-safe-what-to-check-before-you-start' style='color:#2563eb;'>Is Ayurvedic Treatment Safe? guide</a>.",
+            "<a href='https://www.balpradaindia.com/blog/is-ayurvedic-treatment-safe-what-to-check-before-you-start' style='color:#2563eb;'>Is Ayurvedic Treatment Safe? guide</a>.",
             "Do not stop prescribed medicines for other conditions on your own.",
             "Stop and call the doctor if you have dizziness, fainting, repeated vomiting beyond what was expected, black stool, blood in the stool, chest pain, breathlessness or severe stomach pain."
           ]}
@@ -9148,7 +9148,7 @@ export const blogs = [
             "<strong>Myth:</strong> more purging means more cleansing. <strong>Fact:</strong> more purging causes weakness and dehydration, not more benefit.",
             "<strong>Myth:</strong> Basti is the same as a home enema. <strong>Fact:</strong> it uses specific herbal preparations, preparation steps and supervision.",
             "<strong>Myth:</strong> these therapies guarantee a cure. <strong>Fact:</strong> no therapy can guarantee a result.",
-            "Link: <a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Donts During Ayurvedic Treatment guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Donts During Ayurvedic Treatment guide</a>."
           ]}
         ]
       },
@@ -9172,7 +9172,7 @@ export const blogs = [
             "Balprada has its own pathology lab that supports blood, urine and other diagnostic testing, and the ashram offers a calm space for rest and recovery.",
             "Patients from Bilari, Moradabad, Rampur and nearby areas can visit our clinic, open 7 days a week from 10:00 AM to 2:00 PM, with free OPD on the 15th of every month.",
             "🔗 <strong>Book a consultation:</strong> call or WhatsApp <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>, or visit <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>.",
-            "Link: <a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
+            "<a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
           ]}
         ]
       }
@@ -9271,9 +9271,9 @@ export const blogs = [
             "Abhyanga is the Ayurvedic practice of massaging the whole body with warm oil.",
             "The word comes from Sanskrit, where Abhi means towards and Anga means body or limb.",
             "It is one of the best known parts of the Ayurvedic daily routine.",
-            "Link: <a href='https://www.balpradaindia.com/blog/ayurvedic-daily-routine-dinacharya-for-better-health' style='color:#2563eb;'>Dinacharya guide</a>.",
+            "<a href='https://www.balpradaindia.com/blog/ayurvedic-daily-routine-dinacharya-for-better-health' style='color:#2563eb;'>Dinacharya guide</a>.",
             "It is also a preparation step for Panchakarma, where oil is used in a stage called Snehana before therapies such as Vamana, Virechana and Basti.",
-            "Link: <a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained-step-by-step' style='color:#2563eb;'>Panchakarma guide</a>.",
+            "<a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained-step-by-step' style='color:#2563eb;'>Panchakarma guide</a>.",
             "Abhyanga is different from a spa massage. The focus is on the oil, the warmth, the stroke and the person, not only on deep pressure."
           ]}
         ]
@@ -9288,7 +9288,7 @@ export const blogs = [
             "Classical texts describe regular oil massage as supporting skin softness, strength, sleep and a feeling of steadiness.",
             "These descriptions come from classical texts and traditional practice.",
             "The choice of oil, the amount and the timing depend on your body type and your health.",
-            "Link: <a href='https://www.balpradaindia.com/blog/what-is-ayurveda-history-principles-how-it-works' style='color:#2563eb;'>Vata, Pitta, Kapha and Prakriti guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/what-is-ayurveda-history-principles-how-it-works' style='color:#2563eb;'>Vata, Pitta, Kapha and Prakriti guide</a>."
           ]}
         ]
       },
@@ -9303,7 +9303,7 @@ export const blogs = [
           { type: "subheading", text: "Calm and Sleep" },
           { type: "bullets", items: [
             "It is traditionally linked with a calm mind and better sleep, and is often paired with a warm bath.",
-            "Link: <a href='https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep' style='color:#2563eb;'>Ayurvedic Tips for Better Sleep guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep' style='color:#2563eb;'>Ayurvedic Tips for Better Sleep guide</a>."
           ]},
           { type: "subheading", text: "Joints and Muscles" },
           { type: "bullets", items: [
@@ -9369,7 +9369,7 @@ export const blogs = [
             "A home Abhyanga often takes about 15 to 20 minutes. This is a general guide and not a rule.",
             "Some people do it daily and others a few times a week.",
             "In winter or dry weather it is often done more often.",
-            "Link: <a href='https://www.balpradaindia.com/blog/ritucharya-what-to-eat-and-avoid-in-each-season' style='color:#2563eb;'>Ritucharya guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/ritucharya-what-to-eat-and-avoid-in-each-season' style='color:#2563eb;'>Ritucharya guide</a>."
           ]}
         ]
       },
@@ -9405,7 +9405,7 @@ export const blogs = [
             "Never use hot oil, as it can burn the skin.",
             "Stop and rinse off if you notice itching, rash, burning, swelling or breathlessness.",
             "Oil massage supports comfort and routine. It does not replace medicines or medical care.",
-            "Link: <a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Donts During Ayurvedic Treatment guide</a>."
+            "<a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Donts During Ayurvedic Treatment guide</a>."
           ]}
         ]
       },
@@ -9439,7 +9439,7 @@ export const blogs = [
             "Panchakarma is part of the wider care, and the doctors begin with a consultation to decide whether it suits the patient, including the preparation steps that come first.",
             "Patients from Bilari, Moradabad, Rampur and nearby areas can visit our clinic, open 7 days a week from 10:00 AM to 2:00 PM, with free OPD on the 15th of every month.",
             "🔗 <strong>Book a consultation:</strong> call or WhatsApp <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>, or visit <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>.",
-            "Link: <a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
+            "<a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
           ]}
         ]
       }
@@ -9483,6 +9483,856 @@ export const blogs = [
       card: "summary_large_image",
       title: "Abhyanga (Ayurvedic Oil Massage): Benefits and Process",
       description: "Learn what Abhyanga is, its traditional benefits, how to do it step by step, which oil to choose and who should avoid it. Guidance from Balprada, Bilari.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 32,
+  slug: "shirodhara-what-happens-and-who-can-try-it",
+  title: "Shirodhara: What Happens and Who Can Try It | Balprada",
+  subtitle: "Learn what happens in Shirodhara, its traditional benefits, the step-by-step process, who can try it and who should avoid it. Guidance from Balprada, Bilari.",
+  category: "Ayurveda | Panchakarma",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-05",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796816038/shirodhara-what-happens-and-who-can-try-it.jpg",
+  content: "Shirodhara is an Ayurvedic therapy in which a steady stream of warm liquid, usually medicated oil, is poured gently over the forehead. Learn the process, benefits and who should avoid it.",
+  tags: [
+    "Shirodhara",
+    "Shirodhara Treatment",
+    "Shirodhara Benefits",
+    "What Is Shirodhara",
+    "Shirodhara Procedure",
+    "Shirodhara Step by Step",
+    "Shirodhara Therapy",
+    "Ayurvedic Shirodhara",
+    "Shirodhara Oil",
+    "Shirodhara for Stress",
+    "Shirodhara for Sleep",
+    "Shirodhara for Anxiety",
+    "Shirodhara Session",
+    "Shirodhara Duration",
+    "Who Can Do Shirodhara",
+    "Who Should Avoid Shirodhara",
+    "Shirodhara Side Effects",
+    "Shirodhara Precautions",
+    "Takradhara",
+    "Ayurvedic Head Oil Therapy",
+    "Panchakarma Therapy",
+    "Ayurvedic Stress Relief",
+    "Ayurvedic Hospital Bilari",
+    "Ayurvedic Doctor Moradabad",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Shirodhara is an Ayurvedic therapy in which a steady stream of warm liquid, usually medicated oil, is poured gently over the forehead. It is traditionally used for calm, rest and mental ease, and it is often offered as part of wider Panchakarma-style care.",
+
+    sections: [
+      {
+        heading: "What Is Shirodhara?",
+        content: [
+          { type: "bullets", items: [
+            "Shirodhara comes from Sanskrit. Shiro means head and Dhara means flow.",
+            "A thin, continuous stream of warm oil, herbal decoction, buttermilk or milk is poured over the forehead.",
+            "It belongs to the group of head therapies described in classical Ayurvedic texts.",
+            "It is done by trained therapists in a clinic. It is not a home practice.",
+            "It is different from a spa treatment. The liquid, the temperature and the number of sessions are chosen after a doctor&apos;s assessment.",
+            "<a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained' style='color:#2563eb;'>Panchakarma guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Shirodhara in Ayurvedic Thinking",
+        content: [
+          { type: "bullets", items: [
+            "Ayurveda sees the head as the seat of the senses and the mind.",
+            "Stress, restlessness and poor sleep are traditionally linked with Vata and Pitta imbalance.",
+            "Warm, soothing liquid on the forehead is traditionally said to settle the mind and the nervous system.",
+            "The choice of liquid depends on your body type, your health and the season.",
+            "These descriptions come from classical texts and traditional practice.",
+            "<a href='https://www.balpradaindia.com/blog/vata-pitta-kapha-find-your-body-type-prakriti' style='color:#2563eb;'>Vata, Pitta, Kapha and Prakriti guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Types of Shirodhara",
+        content: [
+          { type: "subheading", text: "Taila Dhara (Oil)" },
+          { type: "bullets", items: [
+            "Warm medicated oil, often sesame-based, is used.",
+            "It is the best-known form and is traditionally chosen when dryness and restlessness are the concern."
+          ]},
+          { type: "subheading", text: "Takra Dhara (Buttermilk)" },
+          { type: "bullets", items: [
+            "Medicated buttermilk is used.",
+            "It is traditionally chosen for cooling and for some scalp and head complaints."
+          ]},
+          { type: "subheading", text: "Ksheera Dhara (Milk)" },
+          { type: "bullets", items: [
+            "Warm, medicated milk is used.",
+            "It is traditionally chosen for heat-related or Pitta-type complaints."
+          ]},
+          { type: "subheading", text: "Kashaya Dhara (Herbal Decoction)" },
+          { type: "bullets", items: [
+            "A lukewarm herbal decoction is used when a lighter liquid suits the person."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Happens in a Shirodhara Session: Step by Step",
+        content: [
+          { type: "subheading", text: "Before the Session" },
+          { type: "bullets", items: [
+            "The doctor reviews your history, current medicines and reports.",
+            "Have only a light meal, and avoid coming on a very full or very empty stomach.",
+            "Use the toilet beforehand, as you will lie still for a while."
+          ]},
+          { type: "subheading", text: "During the Session" },
+          { type: "bullets", items: [
+            "You lie on your back on a therapy table, with the head slightly supported.",
+            "The eyes are covered with a soft pad or cloth.",
+            "Many centres begin with a gentle head and scalp massage.",
+            "A vessel hung above you lets the warm liquid flow in a steady, thin stream over the forehead.",
+            "The therapist moves the stream gently from side to side and checks the temperature. It should be warm, never hot.",
+            "A session usually lasts about 30 to 45 minutes. This is a general guide."
+          ]},
+          { type: "subheading", text: "After the Session" },
+          { type: "bullets", items: [
+            "Excess oil is wiped off and the head is covered.",
+            "Rest quietly for 10 to 15 minutes.",
+            "Bathe in lukewarm water as advised, and avoid cold wind, direct air conditioning and heavy food that day.",
+            "Follow the doctor&apos;s advice on head wash, diet and rest."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Many Sessions Are Needed?",
+        content: [
+          { type: "bullets", items: [
+            "Some people take a single session for relaxation.",
+            "In many Ayurvedic plans, Shirodhara is given on consecutive days, often for 7 to 21 days.",
+            "The number of days depends on your condition, your response and your doctor&apos;s judgement.",
+            "More sessions do not always mean more benefit, so follow the plan advised for you."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Traditional Benefits of Shirodhara",
+        content: [
+          { type: "subheading", text: "Calm Mind and Stress Relief" },
+          { type: "bullets", items: [
+            "It is traditionally used to ease mental tiredness, restlessness and tension."
+          ]},
+          { type: "subheading", text: "Sleep Support" },
+          { type: "bullets", items: [
+            "It is traditionally linked with a calmer mind and easier sleep, especially when paired with a regular night routine.",
+            "<a href='https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep' style='color:#2563eb;'>Ayurvedic Tips for Better Sleep guide</a>"
+          ]},
+          { type: "subheading", text: "Head and Scalp Comfort" },
+          { type: "bullets", items: [
+            "It is traditionally used for a heavy head feeling and a dry scalp."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Does Modern Research Say?",
+        content: [
+          { type: "bullets", items: [
+            "Studies on Shirodhara are limited. Some small trials suggest benefits for relaxation, stress scores and sleep quality, but their methods and quality vary.",
+            "It is not correct to say that Shirodhara cures insomnia, migraine, high blood pressure, depression or anxiety disorders.",
+            "It is fair to say that it is a traditional therapy many people find deeply relaxing, and that better research is needed."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Can Try Shirodhara?",
+        content: [
+          { type: "bullets", items: [
+            "Suitability is always individual, but Shirodhara is traditionally considered for:",
+            "Adults with everyday stress, mental tiredness or restlessness.",
+            "People who find it hard to wind down at night.",
+            "People with tension-type head heaviness, after other causes are ruled out.",
+            "People whose Ayurvedic doctor includes it in a wider care plan.",
+            "People who can lie still and comfortably for 30 to 45 minutes."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Should Avoid Shirodhara or Take Advice First",
+        content: [
+          { type: "bullets", items: [
+            "Avoid it during fever, cold, cough, sinus congestion or any acute infection.",
+            "Avoid it when digestion is very weak or right after a heavy meal.",
+            "Avoid it with head injury, scalp wounds, or infected or inflamed scalp skin.",
+            "Ask your doctor first if you have uncontrolled high or low blood pressure or a heart condition.",
+            "Ask your doctor first if you are pregnant or have had recent surgery.",
+            "Ask your doctor first if you have a serious mental health condition. It should not replace psychiatric care.",
+            "Do a patch test if you are prone to allergies, as some oils and herbs can cause rash or itching.",
+            "Children should have it only on a paediatrician&apos;s advice."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Safety Points",
+        content: [
+          { type: "bullets", items: [
+            "Take Shirodhara only from a qualified therapist under medical supervision.",
+            "Never try it at home, as hot liquid near the face and eyes can burn.",
+            "Tell the therapist at once if you feel dizzy, nauseous, or feel burning or itching.",
+            "Keep taking your regular medicines unless your doctor changes them.",
+            "Shirodhara supports comfort and routine. It does not replace medical care.",
+            "<a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Don&apos;ts During Ayurvedic Treatment guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Myths",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Myth:</strong> Shirodhara is just oil poured on the forehead. <strong>Fact:</strong> The liquid, temperature, timing and course are planned for each person.",
+            "<strong>Myth:</strong> Hotter liquid works better. <strong>Fact:</strong> It should be warm, not hot, as hot liquid can burn the skin.",
+            "<strong>Myth:</strong> One session fixes sleep problems for good. <strong>Fact:</strong> Benefits vary, and lifestyle and routine matter just as much."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to See a Doctor",
+        content: [
+          { type: "bullets", items: [
+            "Seek medical advice if sleeplessness, anxiety or low mood lasts more than a few weeks.",
+            "See a doctor for severe or sudden headaches, vision changes, numbness or weakness.",
+            "Seek urgent care for chest pain, fainting or thoughts of self-harm."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Guidance at Balprada Ayurvedic Hospital, Bilari",
+        content: [
+          { type: "bullets", items: [
+            "Balprada Ayurvedic Hospital &amp; Research Center in Bilari, Moradabad has offered Ayurvedic care for 35 years, with consultation, diet and routine-based care and regular follow-up.",
+            "Our doctors begin with a consultation to decide whether a therapy such as Shirodhara suits you, including any preparation that comes first.",
+            "Patients from Bilari, Moradabad, Rampur and nearby areas can visit our clinic, open 7 days a week from 10:00 AM to 2:00 PM, with free OPD on the 15th of every month.",
+            "🔗 <strong>Book a consultation:</strong> call or WhatsApp <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>, or visit <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>.",
+            "<a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "What is Shirodhara?",
+      answer: "It is an Ayurvedic therapy where warm medicated liquid is poured in a steady stream over the forehead."
+    },
+    {
+      question: "Is Shirodhara painful?",
+      answer: "No. Most people find it calming. Tell the therapist if the liquid feels too warm or you feel uncomfortable."
+    },
+    {
+      question: "How long does a Shirodhara session take?",
+      answer: "A session usually lasts about 30 to 45 minutes, but the exact time depends on your plan."
+    },
+    {
+      question: "Who should not take Shirodhara?",
+      answer: "People with fever, infection, scalp wounds or uncontrolled blood pressure should avoid it or ask their doctor first."
+    },
+    {
+      question: "Can I do Shirodhara at home?",
+      answer: "No. It needs trained therapists, correct temperature control and medical supervision."
+    }
+  ],
+
+  metaTags: {
+    title: "Shirodhara: What Happens and Who Can Try It | Balprada",
+    description: "Learn what happens in Shirodhara, its traditional benefits, the step-by-step process, who can try it and who should avoid it. Guidance from Balprada, Bilari.",
+    keywords: "Shirodhara, Shirodhara treatment, Shirodhara benefits, what is Shirodhara, Shirodhara procedure, Shirodhara step by step, Shirodhara therapy, Ayurvedic Shirodhara, Shirodhara oil, Shirodhara for stress, Shirodhara for sleep, Shirodhara for anxiety, Shirodhara session, Shirodhara duration, who can do Shirodhara, who should avoid Shirodhara, Shirodhara side effects, Shirodhara precautions, Takradhara, Ayurvedic head oil therapy, Panchakarma therapy, Ayurvedic stress relief, Ayurvedic hospital Bilari, Ayurvedic doctor Moradabad, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/shirodhara-what-happens-and-who-can-try-it"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/shirodhara-what-happens-and-who-can-try-it",
+      title: "Shirodhara: What Happens and Who Can Try It | Balprada",
+      description: "Learn what happens in Shirodhara, its traditional benefits, the step-by-step process, who can try it and who should avoid it. Guidance from Balprada, Bilari.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Shirodhara: What Happens and Who Can Try It — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Shirodhara: What Happens and Who Can Try It | Balprada",
+      description: "Learn what happens in Shirodhara, its traditional benefits, the step-by-step process, who can try it and who should avoid it. Guidance from Balprada, Bilari.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 33,
+  slug: "preparing-for-panchakarma-diet-before-and-after",
+  title: "Preparing for Panchakarma: Diet Before and After | Balprada",
+  subtitle: "Learn what to eat before and after Panchakarma, foods to avoid, the step-by-step diet after therapy, and key safety tips. Guidance from Balprada, Bilari.",
+  category: "Ayurveda | Panchakarma",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-07",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796816101/preparing-for-panchakarma-diet-before-and-after.jpg",
+  content: "Panchakarma is a planned Ayurvedic programme, and food is a big part of it. Learn the traditional diet steps before and after therapy, foods to avoid and key safety tips.",
+  tags: [
+    "Panchakarma Diet",
+    "Diet Before Panchakarma",
+    "Diet After Panchakarma",
+    "Panchakarma Preparation",
+    "Panchakarma Food Rules",
+    "What to Eat Before Panchakarma",
+    "What to Eat After Panchakarma",
+    "Foods to Avoid During Panchakarma",
+    "Panchakarma Diet Plan",
+    "Purvakarma",
+    "Paschat Karma",
+    "Samsarjana Krama",
+    "Snehana",
+    "Swedana",
+    "Panchakarma Khichdi",
+    "Panchakarma Precautions",
+    "Panchakarma Aftercare",
+    "Ayurvedic Detox Diet",
+    "Ayurvedic Diet Plan",
+    "Ayurvedic Digestion Care",
+    "Panchakarma at Home Dos and Don'ts",
+    "Panchakarma Treatment Moradabad",
+    "Ayurvedic Hospital Bilari",
+    "Ayurvedic Doctor Moradabad",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Panchakarma is a planned Ayurvedic programme, and food is a big part of it. What you eat in the days before and after therapy helps decide how comfortable and complete the process feels. This guide explains the traditional diet steps, in simple language.",
+
+    sections: [
+      {
+        heading: "Why Diet Matters in Panchakarma",
+        content: [
+          { type: "bullets", items: [
+            "Panchakarma works in three stages: preparation (Purvakarma), main therapies (Pradhana Karma) and aftercare (Paschat Karma).",
+            "Ayurveda says digestion (Agni) should be steady before and after the therapies, and food is the main way to support it.",
+            "A light, warm diet is traditionally said to prepare the body, and a slow return to normal food is said to protect it afterwards.",
+            "Diet advice is always personal. It depends on your health, body type, season and the therapies planned.",
+            " <a href='https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained' style='color:#2563eb;'>Panchakarma guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Diet Before Panchakarma: The Preparation Stage",
+        content: [
+          { type: "subheading", text: "What Happens in Purvakarma" },
+          { type: "bullets", items: [
+            "The doctor first checks your health, digestion and medicines.",
+            "Preparation often includes Snehana (oil therapy) and Swedana (sweating therapy).",
+            "Your food plan is set to match this stage.",
+            " <a href='https://www.balpradaindia.com/blog/abhyanga-ayurvedic-oil-massage-benefits-and-process' style='color:#2563eb;'>Abhyanga guide</a>"
+          ]},
+          { type: "subheading", text: "Foods Usually Advised" },
+          { type: "bullets", items: [
+            "Warm, freshly cooked, simple meals.",
+            "Moong dal soup or thin dal water.",
+            "Khichdi made with rice, moong dal and light spices such as cumin and turmeric.",
+            "Cooked seasonal vegetables such as bottle gourd, ridge gourd, pumpkin and spinach.",
+            "Warm or lukewarm water through the day, as advised.",
+            "Small amounts of cow ghee in food, only if your doctor says so."
+          ]},
+          { type: "subheading", text: "Foods Usually Avoided" },
+          { type: "bullets", items: [
+            "Fried, oily and very spicy food.",
+            "Cold drinks, ice cream and chilled food.",
+            "Heavy sweets, bakery items and packaged snacks.",
+            "Curd at night, leftover food and stale food.",
+            "Alcohol, tobacco and late-night eating.",
+            "Incompatible food pairs such as milk with fish.",
+            " <a href='https://www.balpradaindia.com/blog/viruddha-ahara-food-combinations-to-avoid' style='color:#2563eb;'>Viruddha Ahara guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habits to Follow Before Therapy",
+        content: [
+          { type: "subheading", text: "Meals" },
+          { type: "bullets", items: [
+            "Eat at regular times and only when you feel hungry.",
+            "Stop eating when you are about three-quarters full.",
+            "Do not skip meals or fast on your own. Extreme dieting can upset digestion."
+          ]},
+          { type: "subheading", text: "Daily Routine" },
+          { type: "bullets", items: [
+            "Sleep and wake up at fixed times.",
+            "Avoid sleeping in the daytime unless your doctor advises it.",
+            "Keep stress low, and follow your doctor&apos;s advice on light walking and yoga.",
+            " <a href='https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep' style='color:#2563eb;'>Ayurvedic Tips for Better Sleep guide</a>"
+          ]},
+          { type: "subheading", text: "Medicines" },
+          { type: "bullets", items: [
+            "Keep taking your regular medicines unless your doctor changes them.",
+            "Tell the doctor about every medicine, herb and supplement you use."
+          ]}
+        ]
+      },
+
+      {
+        heading: "A Note on Internal Ghee (Snehapana)",
+        content: [
+          { type: "bullets", items: [
+            "Some Panchakarma plans include taking medicated ghee by mouth in rising doses for a few days.",
+            "This is a medical step. It should be done only under a doctor&apos;s supervision.",
+            "Never start it on your own from a video or a friend&apos;s advice. The dose and days depend on your digestion and health."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Diet After Panchakarma: Paschat Karma",
+        content: [
+          { type: "subheading", text: "Why Aftercare Matters" },
+          { type: "bullets", items: [
+            "After the main therapies, digestion is traditionally described as sensitive.",
+            "Going straight back to heavy food is said to undo the benefit and upset the stomach.",
+            "Ayurveda therefore uses a step-by-step return to normal food called Samsarjana Krama."
+          ]},
+          { type: "subheading", text: "Samsarjana Krama: Gradual Diet Steps" },
+          { type: "bullets", items: [
+            "First days: thin rice gruel (peya), warm and lightly salted.",
+            "Next stage: thicker rice gruel (vilepi) as appetite returns.",
+            "Next stage: soft rice with thin dal soup and a little ghee.",
+            "Final stage: soft khichdi and cooked vegetables, then regular home food.",
+            "The number of days and the meals depend on the therapy done and the doctor&apos;s advice.",
+            "Treat this as a general outline and not as a fixed schedule."
+          ]},
+          { type: "subheading", text: "Foods Usually Advised After Therapy" },
+          { type: "bullets", items: [
+            "Warm, soft, home-cooked food.",
+            "Light khichdi, rice with dal soup and cooked vegetables.",
+            "Warm water or herbal water as advised.",
+            "Fresh buttermilk during the day, only if the doctor allows it."
+          ]},
+          { type: "subheading", text: "Foods Usually Avoided After Therapy" },
+          { type: "bullets", items: [
+            "Spicy, fried, sour and heavy food for the period advised.",
+            "Cold water, cold drinks and refrigerated food.",
+            "Outside food, fast food and packaged items.",
+            "Overeating and eating again before the last meal is digested."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Lifestyle Care After Panchakarma",
+        content: [
+          { type: "bullets", items: [
+            "Rest well and avoid heavy physical work, travel and long exposure to cold wind or heat.",
+            "Avoid late nights, loud noise and emotional stress where possible.",
+            "Follow the doctor&apos;s advice on bathing, oil use and exercise.",
+            "Keep follow-up visits so the doctor can adjust your diet.",
+            "<a href='https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment' style='color:#2563eb;'>Dos and Don&apos;ts During Ayurvedic Treatment guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Does Modern Research Say?",
+        content: [
+          { type: "bullets", items: [
+            "Research on Panchakarma diets is limited. Some small studies report changes in comfort, digestion and wellbeing, but their methods and quality vary.",
+            "It is not correct to say that Panchakarma or its diet cures diabetes, kidney disease, fatty liver or cancer, or that it removes toxins in a proven way.",
+            "It is fair to say that light, regular, freshly cooked meals are widely seen as good eating habits, and that more good research is needed."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Should Take Medical Advice First",
+        content: [
+          { type: "bullets", items: [
+            "People with diabetes need advice first, as changes in meals can affect blood sugar and medicines.",
+            "People with kidney disease, liver disease or heart conditions should check with their specialist before any diet change.",
+            "Pregnant women, older adults, children and very weak patients need individual advice.",
+            "People with ulcers, severe indigestion, fever or acute illness should speak to a doctor before starting.",
+            "People with food allergies should tell the doctor before the plan is made.",
+            " <a href='https://www.balpradaindia.com/blog/ayurvedic-diet-for-kidney-patients-weekly-meal-plan' style='color:#2563eb;'>Ayurvedic Diet for Kidney Patients guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Myths",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Myth:</strong> You should fast completely before Panchakarma. <strong>Fact:</strong> Light, regular meals are usually advised, and crash dieting can upset digestion.",
+            "<strong>Myth:</strong> You can eat normally once the therapy is over. <strong>Fact:</strong> A gradual return to normal food is the traditional advice.",
+            "<strong>Myth:</strong> More ghee means more benefit. <strong>Fact:</strong> Ghee should be taken only in the amount and form the doctor prescribes."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to See a Doctor",
+        content: [
+          { type: "bullets", items: [
+            "Contact your doctor if you have vomiting, loose motions, severe weakness or dizziness during or after therapy.",
+            "See a doctor if you have stomach pain, fever or rash after a food change.",
+            "Seek urgent care for chest pain, breathlessness or fainting."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Guidance at Balprada Ayurvedic Hospital, Bilari",
+        content: [
+          { type: "bullets", items: [
+            "Balprada Ayurvedic Hospital &amp; Research Center in Bilari, Moradabad has offered Ayurvedic care for 35 years, with consultation, diet and routine-based care and regular follow-up.",
+            "Panchakarma is part of the wider care. The doctors begin with a consultation to decide whether it suits the patient, including the preparation and diet that come first.",
+            "Patients from Bilari, Moradabad, Rampur and nearby areas can visit our clinic, open 7 days a week from 10:00 AM to 2:00 PM, with free OPD on the 15th of every month.",
+            "🔗 <strong>Book a consultation:</strong> call or WhatsApp <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>, or visit <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>.",
+            "<a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation?</a>"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "What should I eat before Panchakarma?",
+      answer: "Light, warm, freshly cooked food such as moong dal soup and khichdi is usually advised, but your doctor will set the plan."
+    },
+    {
+      question: "What should I avoid before Panchakarma?",
+      answer: "Fried, spicy, cold, heavy and packaged food, alcohol and tobacco are usually avoided."
+    },
+    {
+      question: "What is the diet after Panchakarma?",
+      answer: "Most plans start with thin rice gruel and move step by step to soft rice, dal soup and then normal food."
+    },
+    {
+      question: "How long does the after-therapy diet last?",
+      answer: "It depends on the therapy and your digestion. Your doctor will tell you how many days to follow it."
+    },
+    {
+      question: "Can I take ghee before Panchakarma on my own?",
+      answer: "No. Internal ghee is a medical step and should be taken only under a doctor&apos;s supervision."
+    }
+  ],
+
+  metaTags: {
+    title: "Preparing for Panchakarma: Diet Before and After | Balprada",
+    description: "Learn what to eat before and after Panchakarma, foods to avoid, the step-by-step diet after therapy, and key safety tips. Guidance from Balprada, Bilari.",
+    keywords: "Panchakarma diet, diet before Panchakarma, diet after Panchakarma, Panchakarma preparation, Panchakarma food rules, what to eat before Panchakarma, what to eat after Panchakarma, foods to avoid during Panchakarma, Panchakarma diet plan, Purvakarma, Paschat karma, Samsarjana krama, Snehana, Swedana, Panchakarma khichdi, Panchakarma precautions, Panchakarma aftercare, Ayurvedic detox diet, Ayurvedic diet plan, Ayurvedic digestion care, Panchakarma at home dos and don'ts, Panchakarma treatment Moradabad, Ayurvedic hospital Bilari, Ayurvedic doctor Moradabad, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/preparing-for-panchakarma-diet-before-and-after"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/preparing-for-panchakarma-diet-before-and-after",
+      title: "Preparing for Panchakarma: Diet Before and After | Balprada",
+      description: "Learn what to eat before and after Panchakarma, foods to avoid, the step-by-step diet after therapy, and key safety tips. Guidance from Balprada, Bilari.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Preparing for Panchakarma: Diet Before and After — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Preparing for Panchakarma: Diet Before and After | Balprada",
+      description: "Learn what to eat before and after Panchakarma, foods to avoid, the step-by-step diet after therapy, and key safety tips. Guidance from Balprada, Bilari.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 34,
+  slug: "early-signs-of-kidney-problems-and-when-to-see-a-doctor",
+  title: "Early Signs of Kidney Problems and When to See a Doctor",
+  subtitle: "Know the early signs of kidney problems, who is at risk, which tests help and when to see a doctor. Guidance from Balprada Ayurvedic Hospital, Bilari.",
+  category: "Kidney Health | Ayurveda",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-09",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796879664/early-signs-of-kidney-problems-and-when-to-see-a-doctor.jpg",
+  content: "Kidney disease is often silent in the early stages. Learn the common early signs, who is at higher risk, which tests help and when to see a doctor.",
+  tags: [
+    "Early Signs of Kidney Problems",
+    "Kidney Disease Symptoms",
+    "Early Signs of Kidney Disease",
+    "Signs of Kidney Damage",
+    "Silent Kidney Disease",
+    "Foamy Urine Causes",
+    "Swelling in Feet and Face Kidney",
+    "Kidney Problem Symptoms in Urine",
+    "When to See a Doctor for Kidney Problems",
+    "Kidney Function Tests",
+    "Creatinine Test",
+    "eGFR Test",
+    "Urine Protein Test",
+    "High Blood Pressure and Kidney Disease",
+    "Diabetes and Kidney Disease",
+    "Kidney Disease Risk Factors",
+    "Painkillers and Kidney Damage",
+    "Kidney Health Tips",
+    "Kidney Myths",
+    "Chronic Kidney Disease Signs",
+    "Kidney Care Ayurveda",
+    "Kidney Care Bilari",
+    "Ayurvedic Hospital Bilari",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "The kidneys filter waste and extra fluid from the blood, help control blood pressure and keep the balance of salts in the body. Kidney disease is often called a silent problem, and finding it early gives doctors more time to slow it down. This guide explains the common early signs, who is at higher risk, which tests help, and when to see a doctor.",
+
+    sections: [
+      {
+        heading: "Why Early Signs Matter",
+        content: [
+          { type: "bullets", items: [
+            "The kidneys filter waste and extra fluid from the blood, help control blood pressure and keep the balance of salts in the body.",
+            "When they are not working well, the effects spread through the whole body.",
+            "Kidney disease is often called a silent problem.",
+            "In the early stages, many people have no symptoms at all, or only mild ones that are easy to put down to age, stress or a busy life.",
+            "Finding a problem early gives doctors more time to slow it down.",
+            "This guide explains the common early signs, who is at higher risk, which tests help, and when to see a doctor."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How the Kidneys Work",
+        content: [
+          { type: "bullets", items: [
+            "Chronic kidney disease means the kidneys have been damaged or have worked less well for more than three months.",
+            "It usually develops slowly over years.",
+            "In Ayurveda, the urinary channels are called Mutravaha Srotas, and care is taken to support them with food and routine.",
+            "<a href='https://www.balpradaindia.com/blog/foods-that-strain-the-kidneys-in-ayurveda' style='color:#2563eb;'>Foods That Strain the Kidneys in Ayurveda guide</a>",
+            "This is a traditional view and not a substitute for medical tests."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Early Signs of Kidney Problems",
+        content: [
+          { type: "subheading", text: "Changes in Urine" },
+          { type: "bullets", items: [
+            "Foamy or bubbly urine that stays after you flush, which can be a sign of protein leaking into the urine.",
+            "Needing to pass urine more often than usual, especially at night.",
+            "Passing much less urine than usual.",
+            "Dark, tea coloured, pink or red urine, which can mean blood."
+          ]},
+          { type: "subheading", text: "Swelling" },
+          { type: "bullets", items: [
+            "Puffiness around the eyes, especially in the morning.",
+            "Swollen feet, ankles, legs or hands, which can come from fluid the kidneys cannot remove."
+          ]},
+          { type: "subheading", text: "Tiredness and Weakness" },
+          { type: "bullets", items: [
+            "Constant tiredness, weakness or difficulty concentrating.",
+            "Kidney problems can cause anaemia and a build-up of waste, and both can make you feel drained."
+          ]},
+          { type: "subheading", text: "Digestive Signs" },
+          { type: "bullets", items: [
+            "Loss of appetite, nausea, vomiting or a metallic taste in the mouth, especially as waste builds up."
+          ]},
+          { type: "subheading", text: "Skin and Muscle Signs" },
+          { type: "bullets", items: [
+            "Dry, itchy skin that does not improve with moisturiser.",
+            "Muscle cramps, especially in the legs, and restless legs at night."
+          ]},
+          { type: "subheading", text: "Breathing" },
+          { type: "bullets", items: [
+            "Shortness of breath, which may come from fluid in the lungs or from anaemia."
+          ]},
+          { type: "subheading", text: "Blood Pressure" },
+          { type: "bullets", items: [
+            "New or hard to control high blood pressure.",
+            "High blood pressure can damage the kidneys, and kidney disease can raise blood pressure, so each can make the other worse."
+          ]},
+          { type: "subheading", text: "Back or Side Pain" },
+          { type: "bullets", items: [
+            "Pain in the side or lower back can come from kidney stones or infection.",
+            "Chronic kidney disease itself often causes no pain."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Some Important Things About These Signs",
+        content: [
+          { type: "bullets", items: [
+            "These signs are not specific to the kidneys.",
+            "Many other conditions can cause them, so they are a reason for a check-up and not a diagnosis.",
+            "You can have kidney damage with no signs at all, so people at risk need tests even when they feel well."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Is at Higher Risk",
+        content: [
+          { type: "bullets", items: [
+            "People with diabetes or high blood pressure, which are the most common causes of kidney damage.",
+            "=<a href='https://www.balpradaindia.com/blog/ayurvedic-habits-for-healthy-blood-sugar' style='color:#2563eb;'>Ayurvedic Habits for Healthy Blood Sugar guide</a>",
+            "People with heart disease, obesity or a family history of kidney disease.",
+            "Older adults, and people who smoke.",
+            "People who take painkillers such as ibuprofen or diclofenac often or for a long time without medical advice.",
+            "People with repeated kidney stones or repeated urinary infections.",
+            "People who use unregulated herbal or supplement products, as some may contain harmful contaminants.",
+            "<a href='https://www.balpradaindia.com/blog/herbal-medicines-and-heavy-metals-how-to-check-quality' style='color:#2563eb;'>Herbal Medicines and Heavy Metals guide</a>"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Tests That Check Kidney Health",
+        content: [
+          { type: "bullets", items: [
+            "Urine test for protein or albumin, and for blood. A urine albumin to creatinine ratio is more sensitive for early damage.",
+            "Blood test for serum creatinine, which is used to calculate the estimated glomerular filtration rate (eGFR), a measure of how well the kidneys filter.",
+            "Blood pressure check, and blood sugar tests such as fasting sugar and HbA1c.",
+            "An ultrasound of the kidneys, which can show size, stones or blockage.",
+            "A normal creatinine does not always rule out early damage, because creatinine may rise only after a good part of kidney function is lost. This is why the urine test and eGFR matter.",
+            "People at higher risk are usually advised to get tested at least once a year, and your doctor will advise what is right for you."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to See a Doctor",
+        content: [
+          { type: "subheading", text: "See a Doctor Soon" },
+          { type: "bullets", items: [
+            "Foamy urine, changes in how often you pass urine, or blood in the urine, even if it happens only once.",
+            "Swelling of the eyes, feet or body that lasts or keeps returning.",
+            "Constant tiredness, poor appetite or itching with no clear cause.",
+            "New or hard to control high blood pressure.",
+            "Repeated urinary infections or kidney stones.",
+            "You have diabetes, high blood pressure or another risk factor and have not had your kidneys checked this year."
+          ]},
+          { type: "subheading", text: "Get Urgent Care" },
+          { type: "bullets", items: [
+            "Very little or no urine for many hours.",
+            "Severe swelling, shortness of breath or chest pain.",
+            "Confusion, fainting or severe weakness.",
+            "Severe vomiting or inability to keep fluids down.",
+            "Severe side pain, or fever with chills and urinary symptoms.",
+            "Blood clots in the urine or being unable to pass urine at all."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What You Can Do Now",
+        content: [
+          { type: "bullets", items: [
+            "Get a basic kidney check if you are at risk.",
+            "<a href='https://www.balpradaindia.com/blog/what-happens-in-the-first-ayurvedic-consultation' style='color:#2563eb;'>What Happens in the First Ayurvedic Consultation? guide</a>",
+            "Keep blood pressure and blood sugar under control with your doctor.",
+            "Eat fresh, home cooked, lightly salted food and limit processed food.",
+            "<a href='https://www.balpradaindia.com/blog/ayurvedic-diet-for-kidney-patients-weekly-meal-plan' style='color:#2563eb;'>Ayurvedic Diet for Kidney Patients</a> and <a href='https://www.balpradaindia.com/blog/foods-that-strain-the-kidneys-in-ayurveda' style='color:#2563eb;'>Foods That Strain the Kidneys</a> guides.",
+            "Drink enough water through the day unless your doctor has set a fluid limit, as people with advanced kidney disease or swelling often need a limit.",
+            "Do not use painkillers regularly without advice.",
+            "Tell every doctor about all herbs, supplements and medicines you take."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Myths",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Myth:</strong> no symptoms means the kidneys are fine. <strong>Fact:</strong> early kidney disease often has no symptoms, so tests are the only way to know.",
+            "<strong>Myth:</strong> normal creatinine means normal kidneys. <strong>Fact:</strong> creatinine can stay normal in early disease, and urine protein and eGFR give a fuller picture.",
+            "<strong>Myth:</strong> a herbal kidney cleanse can reverse kidney damage. <strong>Fact:</strong> there is no proof of this, and some products can harm the kidneys."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Support for Kidney Health",
+        content: [
+          { type: "bullets", items: [
+            "Ayurveda can support kidney health through food, routine and medicines chosen by a qualified doctor, alongside modern medical care and tests.",
+            "It should never replace prescribed medicines or dialysis, and you should not start herbs on your own.",
+            "<a href='https://www.balpradaindia.com/blog/punarnava-benefits-uses-and-precautions' style='color:#2563eb;'>Punarnava guide</a> and <a href='https://www.balpradaindia.com/blog/gokshura-benefits-uses-and-precautions' style='color:#2563eb;'>Gokshura guide</a>."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Kidney Care Guidance at Balprada Ayurvedic Hospital, Bilari",
+        content: [
+          { type: "bullets", items: [
+            "Balprada Ayurvedic Hospital &amp; Research Center in Bilari, Moradabad has offered Ayurvedic care for 35 years, including consultation-based care for kidney function, swelling, stones and diabetes-linked kidney concerns.",
+            "Our doctors review your concern, history, reports and current medicines before suggesting any plan.",
+            "Balprada has its own pathology lab that supports blood, urine and other diagnostic testing.",
+            "Patients from Bilari, Moradabad, Rampur and nearby areas can visit our ashram and clinic, open 7 days a week from 10:00 AM to 2:00 PM, with free OPD on the 15th of every month.",
+            "🔗 <strong>Book a consultation:</strong> call or WhatsApp <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>, or visit <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "What are the first signs of kidney problems?",
+      answer: "Foamy urine, changes in urine, swelling around the eyes or feet, tiredness and high blood pressure are common early signs, but many people have none."
+    },
+    {
+      question: "Can kidney disease be present without symptoms?",
+      answer: "Yes. It is often silent in the early stages, so people at risk should be tested."
+    },
+    {
+      question: "Which tests check the kidneys?",
+      answer: "Urine tests for protein, blood tests for creatinine and eGFR, blood pressure checks and sometimes an ultrasound."
+    },
+    {
+      question: "When should I see a doctor for kidney problems?",
+      answer: "See a doctor soon for foamy urine, blood in urine, lasting swelling or new high blood pressure, and seek urgent care for very little urine, breathlessness or confusion."
+    }
+  ],
+
+  metaTags: {
+    title: "Early Signs of Kidney Problems and When to See a Doctor",
+    description: "Know the early signs of kidney problems, who is at risk, which tests help and when to see a doctor. Guidance from Balprada Ayurvedic Hospital, Bilari.",
+    keywords: "early signs of kidney problems, kidney disease symptoms, early signs of kidney disease, signs of kidney damage, silent kidney disease, foamy urine causes, swelling in feet and face kidney, kidney problem symptoms in urine, when to see a doctor for kidney problems, kidney function tests, creatinine test, eGFR test, urine protein test, high blood pressure and kidney disease, diabetes and kidney disease, kidney disease risk factors, painkillers and kidney damage, kidney health tips, kidney myths, chronic kidney disease signs, kidney care Ayurveda, kidney care Bilari, Ayurvedic hospital Bilari, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/early-signs-of-kidney-problems-and-when-to-see-a-doctor"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/early-signs-of-kidney-problems-and-when-to-see-a-doctor",
+      title: "Early Signs of Kidney Problems and When to See a Doctor",
+      description: "Know the early signs of kidney problems, who is at risk, which tests help and when to see a doctor. Guidance from Balprada Ayurvedic Hospital, Bilari.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Early Signs of Kidney Problems and When to See a Doctor — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Early Signs of Kidney Problems and When to See a Doctor",
+      description: "Know the early signs of kidney problems, who is at risk, which tests help and when to see a doctor. Guidance from Balprada Ayurvedic Hospital, Bilari.",
       images: ["/icon.png"]
     },
     icons: { icon: "/icon.png" }
