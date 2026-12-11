@@ -576,29 +576,11 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
               </h2>
 
               <div className="space-y-8 text-gray-700">
-                <div>
-                  <h3 className="mb-3 font-semibold text-gray-900">
-                    1. Doctors and Team
-                  </h3>
 
-                  <ul className="list-disc space-y-3 pl-5">
-                    <li>
-                      Dr. U. S. Sharma has more than 20 years of experience in
-                      Ayurvedic practice and consults on kidney, liver and other
-                      chronic concerns at Balprada.
-                    </li>
-                    <li>
-                      Dr. Chetan Anand, associated with Balprada Herbal Wellness
-                      Private Limited, has over seven years of experience in
-                      herbal product research and development and advises on free
-                      health camps.
-                    </li>
-                  </ul>
-                </div>
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    2. Medicines and Wellness Products
+                    1. Medicines and Wellness Products
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">
@@ -619,7 +601,7 @@ export default function AyurvedicHospitalNearKanthFamilyCareGuide() {
 
                 <div>
                   <h3 className="mb-3 font-semibold text-gray-900">
-                    3. Ashram and Jansewa
+                    2. Ashram and Jansewa
                   </h3>
 
                   <ul className="list-disc space-y-3 pl-5">

@@ -331,35 +331,7 @@ export default function AyurvedicHospitalKanthReviews() {
               </ul>
             </section>
 
-            <section className="mb-12">
-              <h2 className="mb-4 font-serif text-3xl text-gray-900">
-                Doctors and Team
-              </h2>
 
-              <ul className="list-disc space-y-3 pl-5 text-gray-700">
-                <li>
-                  Dr. U. S. Sharma serves as CMS at Balprada Ayurvedic Hospital
-                  and Research Centre and has more than 20 years of experience in
-                  Ayurvedic practice, consulting for kidney, liver and other
-                  chronic health concerns.
-                </li>
-                <li>
-                  Dr. Chetan Anand is associated with Balprada Herbal Wellness
-                  Private Limited and brings more than 7 years of experience in
-                  herbal product research, pharmacy development and advisory work
-                  in free health camps.
-                </li>
-                <li>
-                  Vaidya ji is available at the Moradabad branch on Sundays, so
-                  patients should call or WhatsApp before travelling.
-                </li>
-                <li>
-                  The wider team of doctors, researchers and service-minded staff
-                  works together so that consultation, medicines and follow-up
-                  stay connected.
-                </li>
-              </ul>
-            </section>
 
             <section className="mb-12">
               <h2 className="mb-4 font-serif text-3xl text-gray-900">
