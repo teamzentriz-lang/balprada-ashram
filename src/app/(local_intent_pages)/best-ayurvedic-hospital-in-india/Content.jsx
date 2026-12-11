@@ -624,7 +624,7 @@ export default function BestAyurvedicHospitalInIndia() {
               </ul>
 
               <h3 className="mb-3 font-serif text-2xl">
-                Important Note for Patients
+                Important Things for Patients
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-black">

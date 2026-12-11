@@ -78,7 +78,7 @@ export default function BalpradaAyurvedicHospital() {
                   toll of cancer treatment.
                 </li>
                 <li>
-                  Important note: Ayurveda at Balprada is offered as a
+                  Ayurveda at Balprada is offered as a
                   complementary, supportive therapy. It is not presented as a
                   cure for cancer, and patients are always encouraged to
                   continue their prescribed oncology treatment (surgery,

@@ -468,7 +468,7 @@ export default function AsthmaAyurvedicTreatmentInMoradabad() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Important Note on Inhalers and Current Medicines
+                Important Things about Inhalers and Current Medicines
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">

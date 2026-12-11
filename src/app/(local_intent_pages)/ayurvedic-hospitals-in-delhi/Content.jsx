@@ -569,7 +569,7 @@ export default function AyurvedicHospitalsInDelhi() {
               </ul>
 
               <h3 className="mb-3 mt-8 font-serif text-2xl text-gray-900">
-                Important Note for Patients
+                Important things for Patients
               </h3>
 
               <ul className="list-disc space-y-3 pl-5 text-gray-700">
