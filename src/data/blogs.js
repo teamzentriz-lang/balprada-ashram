@@ -10337,6 +10337,1289 @@ export const blogs = [
     },
     icons: { icon: "/icon.png" }
   }
+},
+
+{
+  id: 35,
+  slug: "early-signs-of-liver-damage-you-should-not-ignore",
+  title: "Early Signs of Liver Damage You Should Not Ignore | Balprada",
+  subtitle: "Know the early signs of liver damage, from fatigue to jaundice, their causes, tests and when to see a doctor. Ayurvedic care at Balprada, Moradabad.",
+  category: "Liver Health | Ayurveda",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-10",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1797231386/early-signs-of-liver-damage-you-should-not-ignore.jpg",
+  content: "Liver damage often develops slowly and may show no clear symptoms at first. Learn the early signs, warning signs, causes, tests and when to see a doctor.",
+  tags: [
+    "Early Signs of Liver Damage",
+    "Liver Damage Symptoms",
+    "Symptoms of Liver Disease",
+    "Warning Signs of Liver Problems",
+    "Fatty Liver Symptoms",
+    "Jaundice Symptoms",
+    "Liver Weakness Symptoms",
+    "Causes of Liver Damage",
+    "Liver Function Test",
+    "Pain in Upper Right Abdomen",
+    "Dark Urine and Liver",
+    "Pale Stool Causes",
+    "Swelling in Abdomen",
+    "Liver Cirrhosis Symptoms",
+    "Hepatitis Symptoms",
+    "Ayurvedic Treatment for Liver",
+    "Ayurvedic Treatment for Fatty Liver",
+    "Liver Care Diet",
+    "How to Keep Liver Healthy",
+    "Liver Doctor in Moradabad",
+    "Ayurvedic Hospital in Moradabad",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Your liver works every day to process food, filter harmful substances and support digestion. Liver damage often develops slowly and may show no clear symptoms in the beginning. Noticing changes early and getting tested can help you take timely action.",
+
+    sections: [
+      {
+        heading: "Early Signs of Liver Damage You Should Not Ignore",
+        content: [
+          { type: "bullets", items: [
+            "Your liver works every day to process food, filter harmful substances and support digestion.",
+            "Liver damage often develops slowly and may show no clear symptoms in the beginning.",
+            "Many people mistake early warning signs for tiredness, acidity or weakness.",
+            "Noticing changes early and getting tested can help you take timely action."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Why Is the Liver So Important?",
+        content: [
+          { type: "subheading", text: "Key Functions of the Liver" },
+          { type: "bullets", items: [
+            "Produces bile, which helps your body digest fats.",
+            "Processes nutrients from the food you eat.",
+            "Stores energy in the form of glycogen.",
+            "Breaks down medicines, alcohol and other substances.",
+            "Makes proteins that help your blood clot.",
+            "Removes bilirubin, a yellow pigment formed from old red blood cells."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Is Liver Damage?",
+        content: [
+          { type: "bullets", items: [
+            "Liver damage means injury that affects how the liver works.",
+            "It may begin with fat build-up or inflammation.",
+            "Long-term injury can lead to scarring, known as fibrosis.",
+            "Severe and permanent scarring is called cirrhosis.",
+            "The liver can often recover when the cause is found and managed early."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Early Signs of Liver Damage",
+        content: [
+          { type: "subheading", text: "1. Constant Tiredness and Weakness" },
+          { type: "bullets", items: [
+            "You feel exhausted even after proper rest.",
+            "Daily activities start to feel more difficult.",
+            "Tiredness has many causes, so testing is important if it continues."
+          ]},
+          { type: "subheading", text: "2. Loss of Appetite" },
+          { type: "bullets", items: [
+            "You feel less hungry than usual.",
+            "You feel full after eating only a small amount.",
+            "A continued loss of appetite may lead to weight loss and weakness."
+          ]},
+          { type: "subheading", text: "3. Nausea and Indigestion" },
+          { type: "bullets", items: [
+            "Frequent nausea or an unsettled stomach.",
+            "Vomiting without a clear reason.",
+            "Discomfort or heaviness after meals."
+          ]},
+          { type: "subheading", text: "4. Discomfort in the Upper Right Abdomen" },
+          { type: "bullets", items: [
+            "A dull ache or heaviness below the right ribs.",
+            "A feeling of fullness or pressure in that area.",
+            "Gallbladder and digestive problems can cause similar pain, so proper diagnosis is needed."
+          ]},
+          { type: "subheading", text: "5. Itchy Skin" },
+          { type: "bullets", items: [
+            "Itching that continues for days or weeks.",
+            "It may occur without any visible rash.",
+            "It can be linked to poor bile flow."
+          ]},
+          { type: "subheading", text: "6. Easy Bruising" },
+          { type: "bullets", items: [
+            "Bruises appear after very minor injuries.",
+            "Small cuts may bleed longer than usual.",
+            "This can happen when the liver makes fewer clotting proteins."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Warning Signs That Need Prompt Medical Attention",
+        content: [
+          { type: "subheading", text: "Yellow Eyes and Skin" },
+          { type: "bullets", items: [
+            "Yellowing of the eyes or skin is called jaundice.",
+            "It happens when bilirubin builds up in the body.",
+            "New jaundice should be checked by a doctor without delay."
+          ]},
+          { type: "subheading", text: "Changes in Urine and Stool" },
+          { type: "bullets", items: [
+            "Urine becomes unusually dark, even when you drink enough water.",
+            "Stool turns pale or clay-coloured.",
+            "These changes may point to a problem with the liver or bile ducts."
+          ]},
+          { type: "subheading", text: "Swelling in the Belly, Legs or Feet" },
+          { type: "bullets", items: [
+            "The abdomen becomes swollen or tight.",
+            "Ankles and feet may look puffy.",
+            "Swelling can be a sign of advanced liver disease and may also involve the heart or kidneys."
+          ]},
+          { type: "subheading", text: "Emergency Symptoms" },
+          { type: "bullets", items: [
+            "Vomiting blood or material that looks like coffee grounds.",
+            "Black, sticky stools.",
+            "Confusion, unusual behaviour or extreme sleepiness.",
+            "Sudden jaundice with severe weakness.",
+            "Go to the nearest hospital emergency department immediately if any of these occur."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Causes of Liver Damage",
+        content: [
+          { type: "subheading", text: "Lifestyle-Related Causes" },
+          { type: "bullets", items: [
+            "Regular or heavy alcohol use.",
+            "Excess body weight, especially around the waist.",
+            "Diets high in sugar, refined flour and fried foods.",
+            "Lack of physical activity."
+          ]},
+          { type: "subheading", text: "Medical and Other Causes" },
+          { type: "bullets", items: [
+            "Viral infections such as hepatitis A, B, C and E.",
+            "Type 2 diabetes, high cholesterol or high triglycerides.",
+            "Overuse of painkillers and other medicines.",
+            "Unverified herbal products or supplements taken without medical advice.",
+            "Autoimmune and inherited liver conditions."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Should Get the Liver Checked?",
+        content: [
+          { type: "subheading", text: "People at Higher Risk" },
+          { type: "bullets", items: [
+            "Those with fatty liver, diabetes or obesity.",
+            "People who drink alcohol regularly.",
+            "Anyone with a family history of liver disease.",
+            "Those with a past hepatitis infection or possible exposure.",
+            "People taking long-term medicines."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Is Liver Damage Diagnosed?",
+        content: [
+          { type: "subheading", text: "Common Tests" },
+          { type: "bullets", items: [
+            "<strong>Liver Function Test (LFT):</strong> Checks liver enzymes, bilirubin and proteins.",
+            "<strong>Ultrasound:</strong> Helps detect fatty liver and structural changes.",
+            "<strong>Hepatitis Tests:</strong> Identify viral infections.",
+            "<strong>Complete Blood Count and Clotting Tests:</strong> Give more information about your condition.",
+            "<strong>FibroScan or Other Imaging:</strong> May be advised to assess liver stiffness."
+          ]},
+          { type: "subheading", text: "Why Testing Matters" },
+          { type: "bullets", items: [
+            "Symptoms alone cannot confirm liver disease.",
+            "Some people have liver damage while feeling completely well.",
+            "A doctor reads test results along with your history and symptoms."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Protect Your Liver",
+        content: [
+          { type: "subheading", text: "Eat a Balanced Diet" },
+          { type: "bullets", items: [
+            "Include seasonal vegetables, fruits, pulses and whole grains.",
+            "Limit sweets, sugary drinks and deep-fried foods.",
+            "Choose freshly cooked, hygienic meals.",
+            "Drink clean and safe water."
+          ]},
+          { type: "subheading", text: "Build Healthy Daily Habits" },
+          { type: "bullets", items: [
+            "Aim for about 30 minutes of activity on most days, as your health allows.",
+            "Maintain a healthy body weight.",
+            "Avoid alcohol.",
+            "Get enough sleep and manage stress."
+          ]},
+          { type: "subheading", text: "Prevent Infection and Medicine-Related Harm" },
+          { type: "bullets", items: [
+            "Ask your doctor about hepatitis A and B vaccination.",
+            "Do not share razors, needles or toothbrushes.",
+            "Avoid self-medication.",
+            "Tell your doctor about every allopathic, Ayurvedic and herbal product you take."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Care for Liver Health at Balprada",
+        content: [
+          { type: "subheading", text: "About Balprada Ayurvedic Hospital &amp; Research Center" },
+          { type: "bullets", items: [
+            "Offering Ayurvedic care since 1991 in an ashram-based setting.",
+            "Built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.",
+            "Liver and digestive care covers fatty liver, jaundice and weak digestion.",
+            "Care includes consultation, Ayurvedic medicines, diet guidance and lifestyle correction."
+          ]},
+          { type: "subheading", text: "Supportive Facilities" },
+          { type: "bullets", items: [
+            "Panchakarma, planned according to individual assessment.",
+            "Yoga, meditation and naturopathy.",
+            "Pathology lab for blood, urine and diagnostic testing support.",
+            "Regular follow-up to observe progress and adjust guidance."
+          ]},
+          { type: "subheading", text: "Visit Us" },
+          { type: "bullets", items: [
+            "<strong>Main Branch:</strong> Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau, Tehsil Bilari, District Moradabad, Uttar Pradesh 244415",
+            "<strong>Main Branch Timing:</strong> Daily, 10:00 AM to 2:00 PM",
+            "<strong>Main Branch Phone:</strong> <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>",
+            "<strong>Moradabad Branch:</strong> F-19, Sector-13, New Moradabad, Delhi Road, Moradabad, Uttar Pradesh 244001",
+            "<strong>Moradabad Branch Visit:</strong> Vaidya ji is available on Sundays; call before visiting on <a href='tel:9410447000' style='color:#2563eb;'>9410447000</a>",
+            "<strong>Free OPD:</strong> On the 15th of every month"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "What is usually the first sign of liver damage?",
+      answer: "There is often no clear first sign. Tiredness, poor appetite and mild discomfort may appear in some people."
+    },
+    {
+      question: "Can liver damage be reversed?",
+      answer: "Early damage, such as fatty liver, can often improve with proper care. Advanced scarring is usually difficult to reverse."
+    },
+    {
+      question: "Does liver damage always cause jaundice?",
+      answer: "No. Many people with liver disease do not have jaundice in the early stages."
+    },
+    {
+      question: "Which test should I get first?",
+      answer: "Doctors commonly begin with a Liver Function Test and may advise an ultrasound."
+    },
+    {
+      question: "Can fatty liver occur without drinking alcohol?",
+      answer: "Yes. It is commonly linked to excess weight, diabetes and high blood fats."
+    },
+    {
+      question: "Can I take herbal remedies on my own for liver problems?",
+      answer: "No. Some herbal products can harm the liver, so take them only under qualified guidance."
+    },
+    {
+      question: "When should I see a doctor?",
+      answer: "See a doctor if symptoms persist or you have risk factors. Seek emergency care for confusion, vomiting blood or black stools."
+    }
+  ],
+
+  metaTags: {
+    title: "Early Signs of Liver Damage You Should Not Ignore | Balprada",
+    description: "Know the early signs of liver damage, from fatigue to jaundice, their causes, tests and when to see a doctor. Ayurvedic care at Balprada, Moradabad.",
+    keywords: "early signs of liver damage, liver damage symptoms, symptoms of liver disease, warning signs of liver problems, fatty liver symptoms, jaundice symptoms, liver weakness symptoms, causes of liver damage, liver function test, pain in upper right abdomen, dark urine and liver, pale stool causes, swelling in abdomen, liver cirrhosis symptoms, hepatitis symptoms, Ayurvedic treatment for liver, Ayurvedic treatment for fatty liver, liver care diet, how to keep liver healthy, liver doctor in Moradabad, Ayurvedic hospital in Moradabad, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/early-signs-of-liver-damage-you-should-not-ignore"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/early-signs-of-liver-damage-you-should-not-ignore",
+      title: "Early Signs of Liver Damage You Should Not Ignore | Balprada",
+      description: "Know the early signs of liver damage, from fatigue to jaundice, their causes, tests and when to see a doctor. Ayurvedic care at Balprada, Moradabad.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Early Signs of Liver Damage You Should Not Ignore — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Early Signs of Liver Damage You Should Not Ignore | Balprada",
+      description: "Know the early signs of liver damage, from fatigue to jaundice, their causes, tests and when to see a doctor. Ayurvedic care at Balprada, Moradabad.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 36,
+  slug: "kidney-function-tests-creatinine-urea-egfr",
+  title: "Kidney Function Tests: Creatinine, Urea &amp; eGFR | Balprada",
+  subtitle: "Understand kidney function tests, including creatinine, urea and eGFR, their normal ranges and what results mean. Ayurvedic kidney care at Balprada.",
+  category: "Kidney Health | Ayurveda",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-11",
+  readTime: "10 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1797231513/kidney-function-tests-creatinine-urea-egfr.jpg",
+  content: "Simple blood and urine tests show how well your kidneys are working. Understand creatinine, urea and eGFR, their normal ranges and what your results mean.",
+  tags: [
+    "Kidney Function Test",
+    "KFT Test",
+    "Renal Function Test",
+    "Serum Creatinine Test",
+    "Creatinine Normal Range",
+    "High Creatinine Symptoms",
+    "Blood Urea Test",
+    "Urea Normal Range",
+    "BUN Test",
+    "eGFR Test",
+    "eGFR Normal Range",
+    "eGFR by Age",
+    "Chronic Kidney Disease Stages",
+    "Urine Albumin Test",
+    "uACR Test",
+    "Kidney Disease Symptoms",
+    "Causes of High Creatinine",
+    "How to Keep Kidneys Healthy",
+    "Ayurvedic Treatment for Kidney",
+    "Kidney Care in Moradabad",
+    "Ayurvedic Hospital in Moradabad",
+    "Balprada Pathology Lab",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Your kidneys filter waste and extra water from the blood to make urine. Kidney problems often cause no clear symptoms in the early stages, but simple blood and urine tests can show how well your kidneys are working. Understanding your report helps you ask better questions and act on time.",
+
+    sections: [
+      {
+        heading: "Understanding Kidney Function Tests: Creatinine, Urea, eGFR",
+        content: [
+          { type: "bullets", items: [
+            "Your kidneys filter waste and extra water from the blood to make urine.",
+            "Kidney problems often cause no clear symptoms in the early stages.",
+            "Simple blood and urine tests can show how well your kidneys are working.",
+            "Understanding your report helps you ask better questions and act on time."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Is a Kidney Function Test?",
+        content: [
+          { type: "subheading", text: "Meaning of KFT" },
+          { type: "bullets", items: [
+            "A Kidney Function Test (KFT) is also called a Renal Function Test (RFT).",
+            "It is a group of tests that checks waste products and minerals in your body.",
+            "A KFT commonly includes creatinine, urea, uric acid and electrolytes.",
+            "eGFR is often calculated from the creatinine result."
+          ]},
+          { type: "subheading", text: "Why Are Kidneys Important?" },
+          { type: "bullets", items: [
+            "Remove waste products from the blood.",
+            "Balance water, salt and minerals.",
+            "Help control blood pressure.",
+            "Support the production of red blood cells.",
+            "Help keep bones healthy."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Serum Creatinine Test",
+        content: [
+          { type: "subheading", text: "What Is Creatinine?" },
+          { type: "bullets", items: [
+            "Creatinine is a waste product formed during normal muscle activity.",
+            "Healthy kidneys remove it from the blood through urine.",
+            "A raised level may suggest that the kidneys are not filtering properly."
+          ]},
+          { type: "subheading", text: "Typical Creatinine Range in Adults" },
+          { type: "bullets", items: [
+            "<strong>Men:</strong> About 0.7 to 1.3 mg/dL.",
+            "<strong>Women:</strong> About 0.6 to 1.1 mg/dL.",
+            "Ranges differ between laboratories, so check the range printed on your report."
+          ]},
+          { type: "subheading", text: "Why Creatinine May Be High" },
+          { type: "bullets", items: [
+            "Acute kidney injury or chronic kidney disease.",
+            "Dehydration.",
+            "Blockage in the urinary tract.",
+            "Certain medicines, including some painkillers.",
+            "High muscle mass, heavy exercise or a large meat intake."
+          ]},
+          { type: "subheading", text: "Important Point" },
+          { type: "bullets", items: [
+            "A normal creatinine value does not always rule out early kidney disease.",
+            "Your doctor may also look at eGFR and urine test results."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Blood Urea Test",
+        content: [
+          { type: "subheading", text: "What Is Urea?" },
+          { type: "bullets", items: [
+            "Urea is a waste product formed when the body breaks down protein.",
+            "It is made in the liver and removed mainly by the kidneys.",
+            "Some reports show Blood Urea Nitrogen (BUN) instead of urea."
+          ]},
+          { type: "subheading", text: "Typical Urea Range in Adults" },
+          { type: "bullets", items: [
+            "<strong>Blood Urea:</strong> About 15 to 40 mg/dL.",
+            "<strong>BUN:</strong> About 7 to 20 mg/dL.",
+            "Urea and BUN are different measurements, so do not compare them directly."
+          ]},
+          { type: "subheading", text: "Why Urea May Be High" },
+          { type: "bullets", items: [
+            "Reduced kidney function.",
+            "Low fluid intake or dehydration.",
+            "High-protein diet.",
+            "Bleeding in the stomach or intestines.",
+            "Fever, severe infection, heart problems or certain medicines."
+          ]},
+          { type: "subheading", text: "Why Urea May Be Low" },
+          { type: "bullets", items: [
+            "Very low protein intake.",
+            "Severe liver disease.",
+            "Excess fluid in the body or pregnancy."
+          ]}
+        ]
+      },
+
+      {
+        heading: "eGFR Test",
+        content: [
+          { type: "subheading", text: "What Is eGFR?" },
+          { type: "bullets", items: [
+            "eGFR means estimated Glomerular Filtration Rate.",
+            "It estimates how much blood your kidneys filter each minute.",
+            "It is usually calculated using creatinine, age and sex.",
+            "It is reported as mL/min/1.73 m²."
+          ]},
+          { type: "subheading", text: "eGFR Stages" },
+          { type: "bullets", items: [
+            "<strong>Stage 1 (90 or above):</strong> Normal filtration, but other signs of kidney damage are present.",
+            "<strong>Stage 2 (60 to 89):</strong> Mild reduction, with signs of kidney damage.",
+            "<strong>Stage 3a (45 to 59):</strong> Mild to moderate loss of function.",
+            "<strong>Stage 3b (30 to 44):</strong> Moderate to severe loss of function.",
+            "<strong>Stage 4 (15 to 29):</strong> Severe loss of function.",
+            "<strong>Stage 5 (below 15):</strong> Kidney failure."
+          ]},
+          { type: "subheading", text: "How to Read Your eGFR" },
+          { type: "bullets", items: [
+            "One low result does not confirm chronic kidney disease.",
+            "Chronic kidney disease is usually considered when the problem lasts three months or longer.",
+            "eGFR naturally declines with age.",
+            "An eGFR of 60 to 89 without other signs of damage may not mean kidney disease.",
+            "Results may be less accurate during pregnancy, sudden illness or unusual muscle mass."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Other Helpful Kidney Tests",
+        content: [
+          { type: "subheading", text: "Urine Tests" },
+          { type: "bullets", items: [
+            "<strong>Urine Albumin-to-Creatinine Ratio (uACR):</strong> Detects protein leaking into urine.",
+            "A uACR below 30 mg/g is generally considered normal.",
+            "<strong>Urine Routine:</strong> Checks for protein, blood, sugar and signs of infection."
+          ]},
+          { type: "subheading", text: "Blood and Imaging Tests" },
+          { type: "bullets", items: [
+            "<strong>Electrolytes:</strong> Measure sodium, potassium and chloride.",
+            "<strong>Uric Acid:</strong> Helps assess gout and some stone risks.",
+            "<strong>Calcium and Phosphorus:</strong> Check mineral balance.",
+            "<strong>Ultrasound:</strong> Looks at kidney size, stones and blockage."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Who Should Get Kidneys Tested?",
+        content: [
+          { type: "subheading", text: "People at Higher Risk" },
+          { type: "bullets", items: [
+            "People with diabetes or high blood pressure.",
+            "Those with heart disease or obesity.",
+            "Adults above 60 years of age.",
+            "Anyone with a family history of kidney disease.",
+            "People with repeated kidney stones or urine infections.",
+            "Regular users of painkillers."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Warning Signs You Should Not Ignore",
+        content: [
+          { type: "subheading", text: "Common Symptoms" },
+          { type: "bullets", items: [
+            "Swelling in the feet, ankles or around the eyes.",
+            "Foamy urine or blood in urine.",
+            "Passing much less or much more urine than usual.",
+            "Tiredness, poor appetite, nausea or itching.",
+            "Muscle cramps."
+          ]},
+          { type: "subheading", text: "When to Seek Urgent Care" },
+          { type: "bullets", items: [
+            "Very little or no urine.",
+            "Breathlessness or chest pain.",
+            "Confusion, fainting or fits.",
+            "Severe weakness or irregular heartbeat.",
+            "Go to the nearest hospital emergency department immediately in these cases."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Prepare for a KFT",
+        content: [
+          { type: "subheading", text: "Before the Test" },
+          { type: "bullets", items: [
+            "Ask the laboratory whether fasting is required.",
+            "Tell your doctor about all allopathic, Ayurvedic and herbal medicines.",
+            "Avoid heavy exercise just before testing.",
+            "Drink water normally unless your doctor advises otherwise."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Protect Your Kidneys",
+        content: [
+          { type: "subheading", text: "Healthy Daily Habits" },
+          { type: "bullets", items: [
+            "Keep blood sugar and blood pressure under control.",
+            "Limit salt and packaged foods.",
+            "Stay active and maintain a healthy weight.",
+            "Avoid smoking.",
+            "Do not use painkillers or herbal products without medical advice.",
+            "Follow your doctor&apos;s advice on water and protein, especially if you have kidney disease."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Kidney Care at Balprada",
+        content: [
+          { type: "subheading", text: "About Balprada Ayurvedic Hospital &amp; Research Center" },
+          { type: "bullets", items: [
+            "Offering Ayurvedic care since 1991 in an ashram-based setting.",
+            "Built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.",
+            "Kidney and urinary care covers kidney function, swelling, stones and diabetes-linked kidney concerns.",
+            "Care includes consultation, report review, Ayurvedic medicines, diet guidance and follow-up.",
+            "Balprada Pathology Lab supports blood and urine testing.",
+            "Do not stop prescribed medicines or dialysis without your treating doctor&apos;s advice."
+          ]},
+          { type: "subheading", text: "Visit Us" },
+          { type: "bullets", items: [
+            "<strong>Main Branch:</strong> Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau, Tehsil Bilari, District Moradabad, Uttar Pradesh 244415",
+            "<strong>Main Branch Timing:</strong> Daily, 10:00 AM to 2:00 PM",
+            "<strong>Main Branch Phone:</strong> <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>",
+            "<strong>Moradabad Branch:</strong> F-19, Sector-13, New Moradabad, Delhi Road, Moradabad, Uttar Pradesh 244001",
+            "<strong>Moradabad Branch Visit:</strong> Vaidya ji is available on Sundays; call before visiting on <a href='tel:9410447000' style='color:#2563eb;'>9410447000</a>",
+            "<strong>Free OPD:</strong> On the 15th of every month"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Which is more useful, creatinine or eGFR?",
+      answer: "Both matter. eGFR uses creatinine to give a clearer estimate of filtration."
+    },
+    {
+      question: "Can dehydration raise creatinine and urea?",
+      answer: "Yes. Both can rise when the body lacks fluids."
+    },
+    {
+      question: "Does high creatinine always mean kidney failure?",
+      answer: "No. It needs to be read with symptoms, history and other tests."
+    },
+    {
+      question: "Can eGFR improve?",
+      answer: "It may improve if the cause is temporary. Chronic damage is usually not fully reversible."
+    },
+    {
+      question: "How often should I test my kidneys?",
+      answer: "People at higher risk are often advised to test at least once a year."
+    },
+    {
+      question: "Is a blood test enough?",
+      answer: "Not always. A urine albumin test can detect damage that blood tests may miss."
+    },
+    {
+      question: "Can I have kidney disease without symptoms?",
+      answer: "Yes. Early kidney disease often causes no symptoms."
+    }
+  ],
+
+  metaTags: {
+    title: "Kidney Function Tests: Creatinine, Urea &amp; eGFR | Balprada",
+    description: "Understand kidney function tests, including creatinine, urea and eGFR, their normal ranges and what results mean. Ayurvedic kidney care at Balprada.",
+    keywords: "kidney function test, KFT test, renal function test, serum creatinine test, creatinine normal range, high creatinine symptoms, blood urea test, urea normal range, BUN test, eGFR test, eGFR normal range, eGFR by age, chronic kidney disease stages, urine albumin test, uACR test, kidney disease symptoms, causes of high creatinine, how to keep kidneys healthy, Ayurvedic treatment for kidney, kidney care in Moradabad, Ayurvedic hospital in Moradabad, Balprada pathology lab, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/kidney-function-tests-creatinine-urea-egfr"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/kidney-function-tests-creatinine-urea-egfr",
+      title: "Kidney Function Tests: Creatinine, Urea &amp; eGFR | Balprada",
+      description: "Understand kidney function tests, including creatinine, urea and eGFR, their normal ranges and what results mean. Ayurvedic kidney care at Balprada.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Kidney Function Tests: Creatinine, Urea &amp; eGFR — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Kidney Function Tests: Creatinine, Urea &amp; eGFR | Balprada",
+      description: "Understand kidney function tests, including creatinine, urea and eGFR, their normal ranges and what results mean. Ayurvedic kidney care at Balprada.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 37,
+  slug: "liver-function-tests-sgot-sgpt-bilirubin",
+  title: "Liver Function Tests: SGOT, SGPT &amp; Bilirubin | Balprada",
+  subtitle: "Understand liver function tests, including SGOT, SGPT and bilirubin, their normal ranges and what high values mean. Ayurvedic liver care at Balprada.",
+  category: "Liver Health | Ayurveda",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-12",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1797232146/liver-function-tests-sgot-sgpt-bilirubin.jpg",
+  content: "A simple blood test can give useful clues about liver health. Understand SGOT, SGPT and bilirubin, their normal ranges and what high values mean.",
+  tags: [
+    "Liver Function Test",
+    "LFT Test",
+    "LFT Normal Range",
+    "SGOT Test",
+    "SGPT Test",
+    "SGOT Normal Range",
+    "SGPT Normal Range",
+    "High SGPT Causes",
+    "High SGOT Causes",
+    "AST and ALT Test",
+    "Bilirubin Test",
+    "Bilirubin Normal Range",
+    "High Bilirubin Symptoms",
+    "Jaundice Test",
+    "Alkaline Phosphatase Test",
+    "Serum Albumin Test",
+    "Fatty Liver Test",
+    "How to Reduce SGPT",
+    "Ayurvedic Treatment for Liver",
+    "Ayurvedic Treatment for Fatty Liver",
+    "Liver Care in Moradabad",
+    "Ayurvedic Hospital in Moradabad",
+    "Balprada Pathology Lab",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Your liver helps with digestion, stores energy and filters harmful substances. Liver problems may stay silent in the early stages, and a simple blood test can give useful clues about liver health. Understanding your report helps you discuss it clearly with your doctor.",
+
+    sections: [
+      {
+        heading: "Understanding Liver Function Tests: SGOT, SGPT, Bilirubin",
+        content: [
+          { type: "bullets", items: [
+            "Your liver helps with digestion, stores energy and filters harmful substances.",
+            "Liver problems may stay silent in the early stages.",
+            "A simple blood test can give useful clues about liver health.",
+            "Understanding your report helps you discuss it clearly with your doctor."
+          ]}
+        ]
+      },
+
+      {
+        heading: "What Is a Liver Function Test?",
+        content: [
+          { type: "subheading", text: "Meaning of LFT" },
+          { type: "bullets", items: [
+            "A Liver Function Test (LFT) is a group of blood tests.",
+            "It measures certain enzymes, proteins and bilirubin in the blood.",
+            "Some values point to liver injury, while others show how well the liver is working."
+          ]},
+          { type: "subheading", text: "Why Is an LFT Advised?" },
+          { type: "bullets", items: [
+            "To investigate jaundice, tiredness, nausea or abdominal discomfort.",
+            "To check for hepatitis and other liver conditions.",
+            "To monitor known liver disease.",
+            "To watch for side effects of certain medicines."
+          ]},
+          { type: "subheading", text: "What Does an LFT Include?" },
+          { type: "bullets", items: [
+            "SGOT (AST) and SGPT (ALT).",
+            "Total, direct and indirect bilirubin.",
+            "Alkaline Phosphatase (ALP).",
+            "Albumin, globulin and total protein.",
+            "Gamma-Glutamyl Transferase (GGT) in some panels."
+          ]}
+        ]
+      },
+
+      {
+        heading: "SGPT (ALT) Test",
+        content: [
+          { type: "subheading", text: "What Is SGPT?" },
+          { type: "bullets", items: [
+            "SGPT is also known as Alanine Aminotransferase (ALT).",
+            "It is an enzyme found mainly in liver cells.",
+            "When liver cells are injured, more of it enters the blood."
+          ]},
+          { type: "subheading", text: "Typical SGPT Range" },
+          { type: "bullets", items: [
+            "<strong>Adults:</strong> About 7 to 55 U/L.",
+            "Ranges vary with the laboratory, sex and age."
+          ]},
+          { type: "subheading", text: "Common Causes of High SGPT" },
+          { type: "bullets", items: [
+            "Fatty liver disease.",
+            "Viral hepatitis.",
+            "Alcohol use.",
+            "Certain medicines, supplements or herbal products.",
+            "Obesity and diabetes."
+          ]}
+        ]
+      },
+
+      {
+        heading: "SGOT (AST) Test",
+        content: [
+          { type: "subheading", text: "What Is SGOT?" },
+          { type: "bullets", items: [
+            "SGOT is also known as Aspartate Aminotransferase (AST).",
+            "It is found in the liver, heart, muscles and other organs.",
+            "A high value does not always mean the liver is the cause."
+          ]},
+          { type: "subheading", text: "Typical SGOT Range" },
+          { type: "bullets", items: [
+            "<strong>Adults:</strong> About 8 to 48 U/L.",
+            "Always compare your result with the range on your report."
+          ]},
+          { type: "subheading", text: "Common Causes of High SGOT" },
+          { type: "bullets", items: [
+            "Liver inflammation or damage.",
+            "Alcohol-related liver disease.",
+            "Muscle injury or intense exercise.",
+            "Heart-related conditions.",
+            "Certain medicines."
+          ]}
+        ]
+      },
+
+      {
+        heading: "SGOT and SGPT: How Are They Read?",
+        content: [
+          { type: "subheading", text: "Looking at the Pattern" },
+          { type: "bullets", items: [
+            "A higher SGPT than SGOT is often seen in fatty liver.",
+            "A SGOT level about twice the SGPT may suggest alcohol-related injury.",
+            "These patterns are only clues and cannot confirm a diagnosis."
+          ]},
+          { type: "subheading", text: "How High Is the Value?" },
+          { type: "bullets", items: [
+            "Mild rises are common and may be temporary.",
+            "Very high values may indicate acute injury and need prompt medical review.",
+            "The number alone does not show the full extent of liver damage."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Bilirubin Test",
+        content: [
+          { type: "subheading", text: "What Is Bilirubin?" },
+          { type: "bullets", items: [
+            "Bilirubin is a yellow pigment formed when old red blood cells break down.",
+            "The liver processes it and sends it out through bile.",
+            "High levels can turn the eyes and skin yellow, known as jaundice."
+          ]},
+          { type: "subheading", text: "Types of Bilirubin" },
+          { type: "bullets", items: [
+            "<strong>Indirect Bilirubin:</strong> The form before the liver processes it.",
+            "<strong>Direct Bilirubin:</strong> The form after the liver processes it.",
+            "<strong>Total Bilirubin:</strong> Direct and indirect bilirubin together."
+          ]},
+          { type: "subheading", text: "Typical Bilirubin Range in Adults" },
+          { type: "bullets", items: [
+            "<strong>Total Bilirubin:</strong> About 0.1 to 1.2 mg/dL.",
+            "<strong>Direct Bilirubin:</strong> Usually up to about 0.3 mg/dL."
+          ]},
+          { type: "subheading", text: "Common Causes of High Bilirubin" },
+          { type: "bullets", items: [
+            "Hepatitis and other liver diseases.",
+            "Gallstones or a blocked bile duct.",
+            "Faster breakdown of red blood cells.",
+            "Gilbert&apos;s syndrome, a common and usually harmless inherited condition.",
+            "Certain medicines."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Other Important LFT Values",
+        content: [
+          { type: "subheading", text: "Alkaline Phosphatase (ALP)" },
+          { type: "bullets", items: [
+            "Typical adult range is about 40 to 129 U/L.",
+            "High levels may relate to bile duct blockage, liver disease or bone conditions."
+          ]},
+          { type: "subheading", text: "Albumin" },
+          { type: "bullets", items: [
+            "Typical range is about 3.5 to 5.0 g/dL.",
+            "Low levels may occur in long-term liver disease, kidney disease or poor nutrition."
+          ]},
+          { type: "subheading", text: "GGT and Prothrombin Time" },
+          { type: "bullets", items: [
+            "GGT can rise with alcohol use and bile duct problems.",
+            "Prothrombin Time (PT/INR) shows how quickly blood clots.",
+            "A raised PT/INR may indicate reduced liver function."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Prepare for an LFT",
+        content: [
+          { type: "subheading", text: "Before the Test" },
+          { type: "bullets", items: [
+            "Ask the laboratory whether fasting is needed.",
+            "Tell your doctor about all allopathic, Ayurvedic and herbal medicines.",
+            "Avoid alcohol and heavy exercise before testing.",
+            "Do not stop prescribed medicines unless your doctor tells you to."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to See a Doctor",
+        content: [
+          { type: "subheading", text: "Symptoms to Watch" },
+          { type: "bullets", items: [
+            "Yellow eyes or skin.",
+            "Dark urine or pale stool.",
+            "Ongoing tiredness, nausea or loss of appetite.",
+            "Itching or pain in the upper right abdomen.",
+            "Swelling in the belly or legs."
+          ]},
+          { type: "subheading", text: "Emergency Signs" },
+          { type: "bullets", items: [
+            "Vomiting blood or passing black stools.",
+            "Confusion or unusual sleepiness.",
+            "Sudden jaundice with severe weakness.",
+            "Go to the nearest hospital emergency department immediately in these cases."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Support Liver Health",
+        content: [
+          { type: "subheading", text: "Daily Habits" },
+          { type: "bullets", items: [
+            "Eat fresh vegetables, fruits, pulses and whole grains.",
+            "Limit sugary drinks and fried foods.",
+            "Avoid alcohol.",
+            "Stay physically active and maintain a healthy weight.",
+            "Drink safe water and follow good hygiene.",
+            "Avoid self-medication."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Liver Care at Balprada",
+        content: [
+          { type: "subheading", text: "About Balprada Ayurvedic Hospital &amp; Research Center" },
+          { type: "bullets", items: [
+            "Offering Ayurvedic care since 1991 in an ashram-based setting.",
+            "Built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.",
+            "Liver and digestive care covers fatty liver, jaundice and weak digestion.",
+            "Care includes consultation, report review, Ayurvedic medicines, diet guidance and follow-up.",
+            "Balprada Pathology Lab supports blood, urine and diagnostic testing."
+          ]},
+          { type: "subheading", text: "Visit Us" },
+          { type: "bullets", items: [
+            "<strong>Main Branch:</strong> Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau, Tehsil Bilari, District Moradabad, Uttar Pradesh 244415",
+            "<strong>Main Branch Timing:</strong> Daily, 10:00 AM to 2:00 PM",
+            "<strong>Main Branch Phone:</strong> <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>",
+            "<strong>Moradabad Branch:</strong> F-19, Sector-13, New Moradabad, Delhi Road, Moradabad, Uttar Pradesh 244001",
+            "<strong>Moradabad Branch Visit:</strong> Vaidya ji is available on Sundays; call before visiting on <a href='tel:9410447000' style='color:#2563eb;'>9410447000</a>",
+            "<strong>Free OPD:</strong> On the 15th of every month"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Are SGPT and ALT the same?",
+      answer: "Yes. SGPT is the older name for ALT."
+    },
+    {
+      question: "Is SGOT the same as AST?",
+      answer: "Yes. Both names refer to the same enzyme."
+    },
+    {
+      question: "Can I have liver disease with normal LFT results?",
+      answer: "Yes. Some people with fatty liver, hepatitis or cirrhosis have normal values."
+    },
+    {
+      question: "Does high SGPT always mean serious disease?",
+      answer: "No. It may be temporary, but it should be reviewed and rechecked as advised."
+    },
+    {
+      question: "Does high bilirubin always mean liver damage?",
+      answer: "No. Gallstones, blood conditions and Gilbert&apos;s syndrome can also raise it."
+    },
+    {
+      question: "Which value matters most?",
+      answer: "No single value is enough. Doctors read the pattern along with your symptoms and history."
+    },
+    {
+      question: "How often should an LFT be done?",
+      answer: "It depends on your health, risk factors and medicines. Follow your doctor&apos;s advice."
+    }
+  ],
+
+  metaTags: {
+    title: "Liver Function Tests: SGOT, SGPT &amp; Bilirubin | Balprada",
+    description: "Understand liver function tests, including SGOT, SGPT and bilirubin, their normal ranges and what high values mean. Ayurvedic liver care at Balprada.",
+    keywords: "liver function test, LFT test, LFT normal range, SGOT test, SGPT test, SGOT normal range, SGPT normal range, high SGPT causes, high SGOT causes, AST and ALT test, bilirubin test, bilirubin normal range, high bilirubin symptoms, jaundice test, alkaline phosphatase test, serum albumin test, fatty liver test, how to reduce SGPT, Ayurvedic treatment for liver, Ayurvedic treatment for fatty liver, liver care in Moradabad, Ayurvedic hospital in Moradabad, Balprada pathology lab, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/liver-function-tests-sgot-sgpt-bilirubin"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/liver-function-tests-sgot-sgpt-bilirubin",
+      title: "Liver Function Tests: SGOT, SGPT &amp; Bilirubin | Balprada",
+      description: "Understand liver function tests, including SGOT, SGPT and bilirubin, their normal ranges and what high values mean. Ayurvedic liver care at Balprada.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Liver Function Tests: SGOT, SGPT &amp; Bilirubin — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Liver Function Tests: SGOT, SGPT &amp; Bilirubin | Balprada",
+      description: "Understand liver function tests, including SGOT, SGPT and bilirubin, their normal ranges and what high values mean. Ayurvedic liver care at Balprada.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 38,
+  slug: "diabetes-complications-lifestyle-care-tips",
+  title: "Diabetes Complications: Lifestyle Care Tips | Balprada",
+  subtitle: "Learn the common diabetes complications and how diet, exercise, foot care and regular tests can help lower your risk. Ayurvedic support at Balprada.",
+  category: "Diabetes Care | Ayurveda",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-14",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1797232269/diabetes-complications-lifestyle-care-tips.jpg",
+  content: "High blood sugar over a long period can damage blood vessels and nerves. Learn the common diabetes complications and how daily habits and regular tests can help lower your risk.",
+  tags: [
+    "Diabetes Complications",
+    "How to Prevent Diabetes Complications",
+    "Lifestyle Care for Diabetes",
+    "High Blood Sugar Effects",
+    "Diabetic Neuropathy Symptoms",
+    "Diabetic Retinopathy",
+    "Diabetic Kidney Disease",
+    "Diabetes and Heart Disease",
+    "Diabetic Foot Care",
+    "HbA1c Test",
+    "Blood Sugar Control",
+    "Diabetes Diet Plan",
+    "Exercise for Diabetes",
+    "Yoga for Diabetes",
+    "Type 2 Diabetes Care",
+    "Diabetes Warning Signs",
+    "Ayurvedic Care for Diabetes",
+    "Naturopathy for Diabetes",
+    "Diabetes Care in Moradabad",
+    "Ayurvedic Hospital in Moradabad",
+    "Balprada Pathology Lab",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Diabetes affects how your body uses sugar for energy. High blood sugar over a long period can damage blood vessels and nerves, and many complications develop slowly without clear early symptoms. Healthy daily habits, regular testing and medical care can help lower the risk.",
+
+    sections: [
+      {
+        heading: "Diabetes Complications: How Lifestyle Care Can Help",
+        content: [
+          { type: "bullets", items: [
+            "Diabetes affects how your body uses sugar for energy.",
+            "High blood sugar over a long period can damage blood vessels and nerves.",
+            "Many complications develop slowly, without clear early symptoms.",
+            "Healthy daily habits, regular testing and medical care can help lower the risk."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Why Does Diabetes Cause Complications?",
+        content: [
+          { type: "subheading", text: "Effect of High Blood Sugar" },
+          { type: "bullets", items: [
+            "Extra sugar in the blood can injure small and large blood vessels.",
+            "Damaged vessels reduce the supply of oxygen and nutrients to organs.",
+            "Nerves may also be affected over time."
+          ]},
+          { type: "subheading", text: "Factors That Raise the Risk" },
+          { type: "bullets", items: [
+            "Poorly controlled blood sugar.",
+            "High blood pressure.",
+            "High cholesterol or triglycerides.",
+            "Smoking or tobacco use.",
+            "Excess body weight and low physical activity.",
+            "Having diabetes for many years."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Diabetes Complications",
+        content: [
+          { type: "subheading", text: "1. Heart Disease and Stroke" },
+          { type: "bullets", items: [
+            "Diabetes raises the risk of heart attack and stroke.",
+            "High blood pressure and cholesterol add to this risk.",
+            "Chest pain, breathlessness or sudden weakness need emergency care."
+          ]},
+          { type: "subheading", text: "2. Kidney Disease" },
+          { type: "bullets", items: [
+            "High blood sugar can damage the kidney&apos;s filters.",
+            "Early damage usually causes no symptoms.",
+            "Urine albumin and eGFR tests help detect it."
+          ]},
+          { type: "subheading", text: "3. Eye Damage" },
+          { type: "bullets", items: [
+            "Diabetes can harm the retina, known as diabetic retinopathy.",
+            "It also raises the risk of cataract and glaucoma.",
+            "Blurred vision, dark spots or sudden vision loss need prompt attention."
+          ]},
+          { type: "subheading", text: "4. Nerve Damage" },
+          { type: "bullets", items: [
+            "Known as diabetic neuropathy.",
+            "Often causes tingling, burning, pain or numbness in the feet and hands.",
+            "It can also affect digestion, bladder function and sexual health."
+          ]},
+          { type: "subheading", text: "5. Foot Problems" },
+          { type: "bullets", items: [
+            "Numbness can stop you from noticing a cut or blister.",
+            "Poor blood flow can slow healing.",
+            "An untreated wound may turn into an ulcer or serious infection."
+          ]},
+          { type: "subheading", text: "6. Gum Disease and Infections" },
+          { type: "bullets", items: [
+            "Bleeding or swollen gums may occur.",
+            "Skin and urine infections may appear more often.",
+            "Infections can also push blood sugar higher."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How Lifestyle Care Can Help",
+        content: [
+          { type: "subheading", text: "Choose a Balanced Diet" },
+          { type: "bullets", items: [
+            "Fill half your plate with non-starchy vegetables.",
+            "Choose whole grains, millets and pulses in suitable portions.",
+            "Include protein such as dal, paneer or curd, as advised.",
+            "Limit sweets, sugary drinks, refined flour and fried foods.",
+            "Keep regular meal timings.",
+            "Ask your doctor about protein, potassium and fluids if you have kidney disease."
+          ]},
+          { type: "subheading", text: "Stay Physically Active" },
+          { type: "bullets", items: [
+            "Aim for about 150 minutes of moderate activity each week, if your doctor agrees.",
+            "Brisk walking, cycling and yoga are useful options.",
+            "Avoid sitting for long periods.",
+            "Check with your doctor first if you have heart, eye or foot problems."
+          ]},
+          { type: "subheading", text: "Maintain a Healthy Weight" },
+          { type: "bullets", items: [
+            "Weight loss, where needed, can improve blood sugar control.",
+            "Small and steady changes are easier to maintain.",
+            "Avoid crash diets."
+          ]},
+          { type: "subheading", text: "Manage Stress and Sleep" },
+          { type: "bullets", items: [
+            "Practise meditation or breathing exercises.",
+            "Try to get seven to eight hours of sleep.",
+            "Share your worries with family or a health professional."
+          ]},
+          { type: "subheading", text: "Stop Tobacco and Limit Risks" },
+          { type: "bullets", items: [
+            "Quit smoking and all forms of tobacco.",
+            "Avoid alcohol or discuss it with your doctor.",
+            "Do not use painkillers regularly without advice."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Daily Foot Care for People with Diabetes",
+        content: [
+          { type: "subheading", text: "Simple Steps" },
+          { type: "bullets", items: [
+            "Check your feet every day for cuts, blisters, redness or swelling.",
+            "Wash with lukewarm water and dry gently between the toes.",
+            "Test water temperature with your elbow before washing.",
+            "Wear comfortable, well-fitted footwear.",
+            "Do not walk barefoot, even indoors.",
+            "See a doctor quickly for any wound that is not healing."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Regular Tests You Should Not Miss",
+        content: [
+          { type: "subheading", text: "Blood Sugar and HbA1c" },
+          { type: "bullets", items: [
+            "Monitor blood sugar as your doctor advises.",
+            "HbA1c shows your average sugar level over about two to three months.",
+            "Your doctor will set a target suited to your age and health."
+          ]},
+          { type: "subheading", text: "Other Health Checks" },
+          { type: "bullets", items: [
+            "Blood pressure at regular visits.",
+            "Cholesterol profile, usually once a year or as advised.",
+            "Kidney function and urine albumin tests, at least yearly for many patients.",
+            "A dilated eye examination as advised by your eye specialist.",
+            "A detailed foot examination once a year or more often."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Warning Signs That Need Urgent Care",
+        content: [
+          { type: "subheading", text: "Do Not Delay" },
+          { type: "bullets", items: [
+            "Chest pain or difficulty breathing.",
+            "Face drooping, arm weakness or slurred speech.",
+            "Confusion, fainting or unusual drowsiness.",
+            "Very high sugar with vomiting, deep breathing or severe weakness.",
+            "A black, foul-smelling or rapidly worsening foot wound.",
+            "Go to the nearest hospital emergency department immediately in these cases."
+          ]},
+          { type: "subheading", text: "Low Blood Sugar" },
+          { type: "bullets", items: [
+            "Signs include sweating, shaking, hunger, palpitations and confusion.",
+            "It is more likely with insulin and some diabetes medicines.",
+            "If awake and able to swallow, take fast-acting sugar and recheck.",
+            "Seek emergency help if the person is unconscious, and give nothing by mouth."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic and Lifestyle Support at Balprada",
+        content: [
+          { type: "subheading", text: "About Balprada Ayurvedic Hospital &amp; Research Center" },
+          { type: "bullets", items: [
+            "Offering Ayurvedic care since 1991 in an ashram-based setting.",
+            "Built on the seva sankalp of Sw. Vaidya Vijay Pal Singh Ji.",
+            "Diabetes care focuses on blood sugar, energy, weight and metabolic balance.",
+            "Care includes consultation, report review, Ayurvedic medicines, diet discipline and follow-up."
+          ]},
+          { type: "subheading", text: "Supportive Facilities" },
+          { type: "bullets", items: [
+            "Yoga and meditation for activity and stress support.",
+            "Naturopathy and Panchakarma, where suitable after assessment.",
+            "Balprada Pathology Lab for blood and urine testing.",
+            "Do not stop insulin or prescribed medicines without your treating doctor&apos;s advice."
+          ]},
+          { type: "subheading", text: "Visit Us" },
+          { type: "bullets", items: [
+            "<strong>Main Branch:</strong> Mohalla Vijaynagar, Village Bhidwari, P.O. Guarau, Tehsil Bilari, District Moradabad, Uttar Pradesh 244415",
+            "<strong>Main Branch Timing:</strong> Daily, 10:00 AM to 2:00 PM",
+            "<strong>Main Branch Phone:</strong> <a href='tel:8126364606' style='color:#2563eb;'>8126364606</a>",
+            "<strong>Moradabad Branch:</strong> F-19, Sector-13, New Moradabad, Delhi Road, Moradabad, Uttar Pradesh 244001",
+            "<strong>Moradabad Branch Visit:</strong> Vaidya ji is available on Sundays; call before visiting on <a href='tel:9410447000' style='color:#2563eb;'>9410447000</a>",
+            "<strong>Free OPD:</strong> On the 15th of every month"
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Can diabetes complications be prevented?",
+      answer: "The risk can often be lowered or delayed with good control and regular care."
+    },
+    {
+      question: "Can lifestyle changes replace diabetes medicines?",
+      answer: "Do not assume so. Only your doctor should change your medicines."
+    },
+    {
+      question: "What is usually the first sign of nerve damage?",
+      answer: "Tingling, burning or numbness in the feet is common."
+    },
+    {
+      question: "How often should HbA1c be tested?",
+      answer: "Usually every three to six months, as advised."
+    },
+    {
+      question: "Is walking good for people with diabetes?",
+      answer: "Yes. It suits many people, with proper footwear and medical guidance."
+    },
+    {
+      question: "Can I have kidney damage without symptoms?",
+      answer: "Yes. This is why regular urine and blood tests matter."
+    },
+    {
+      question: "Are fruits allowed in diabetes?",
+      answer: "Whole fruits can be taken in suitable portions. Limit fruit juices."
+    }
+  ],
+
+  metaTags: {
+    title: "Diabetes Complications: Lifestyle Care Tips | Balprada",
+    description: "Learn the common diabetes complications and how diet, exercise, foot care and regular tests can help lower your risk. Ayurvedic support at Balprada.",
+    keywords: "diabetes complications, how to prevent diabetes complications, lifestyle care for diabetes, high blood sugar effects, diabetic neuropathy symptoms, diabetic retinopathy, diabetic kidney disease, diabetes and heart disease, diabetic foot care, HbA1c test, blood sugar control, diabetes diet plan, exercise for diabetes, yoga for diabetes, type 2 diabetes care, diabetes warning signs, Ayurvedic care for diabetes, naturopathy for diabetes, diabetes care in Moradabad, Ayurvedic hospital in Moradabad, Balprada pathology lab, Balprada Ayurvedic Hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/diabetes-complications-lifestyle-care-tips"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/diabetes-complications-lifestyle-care-tips",
+      title: "Diabetes Complications: Lifestyle Care Tips | Balprada",
+      description: "Learn the common diabetes complications and how diet, exercise, foot care and regular tests can help lower your risk. Ayurvedic support at Balprada.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Diabetes Complications: Lifestyle Care Tips — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Diabetes Complications: Lifestyle Care Tips | Balprada",
+      description: "Learn the common diabetes complications and how diet, exercise, foot care and regular tests can help lower your risk. Ayurvedic support at Balprada.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
 }
 
 ];
